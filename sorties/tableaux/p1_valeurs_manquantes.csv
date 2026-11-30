@@ -1,0 +1,14 @@
+﻿fichier,colonne,volume,pourcentage
+clients.csv,civilite,249,5.99
+clients.csv,email,212,5.1
+clients.csv,date_naissance,393,9.45
+clients.csv,ville,49,1.18
+clients.csv,opt_in_email,163,3.92
+commandes.csv,client_id,47,0.49
+commandes.csv,magasin_id,7473,77.98
+commandes.csv,mode_livraison,2110,22.02
+commandes.csv,code_promo,7260,75.76
+commandes.csv,montant_ttc,192,2.0
+lignes.csv,prix_unitaire,166,0.98
+produits.csv,categorie,4,3.33
+produits.csv,cout_revient,5,4.17

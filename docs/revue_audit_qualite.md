@@ -15,7 +15,7 @@ Mes remarques portent surtout sur la façon de lire certains chiffres et sur que
 
 Le notebook ne trouve pas les données dans le dépôt. La fonction `trouver_dossier_donnees()` cherche dans `donnees/`, `.` et `/mnt/data`, alors que les CSV sont dans `sources_de_donnees/`. Il plante donc dès la première cellule. Il suffit d'ajouter `Path("sources_de_donnees")` en tête de la liste des candidats. On pourrait aussi retirer `/mnt/data`, qui ne sert que dans l'environnement de ChatGPT.
 
-Pour les sorties, on s'est mis d'accord sur une arborescence commune, déjà créée dans le dépôt et définie dans la cellule de paramètres du notebook `NOVALAINE_pipeline.ipynb` :
+Pour les sorties, on s'est mis d'accord sur une arborescence commune. Elle existe à la fois dans le dépôt GitHub et dans le Drive « Data Processing Groupe 1 », et elle est définie dans la cellule de paramètres du notebook `NOVALAINE_pipeline.ipynb` :
 
 | Dossier | Contenu | Variable |
 |---|---|---|
@@ -97,6 +97,6 @@ Deux contrôles du bloc automatique (« volumétrie clients non nulle », « vol
 - La prudence est la bonne : les cas douteux sont signalés au lieu d'être supprimés.
 - La normalisation des statuts (accents et casse) est correcte : il ne reste bien que trois statuts.
 
-Si tu veux, on regarde les corrections ensemble avant la séance de travail encadré.
+Pour les corrections, on suit la règle du groupe : tu les fais dans ton notebook, qui est maintenant rangé dans `Archives/`, un autre membre relit, puis on intègre le code dans la phase 1 du notebook principal. Si tu veux, on regarde les corrections ensemble avant la séance de travail encadré.
 
 Pierre Quentin

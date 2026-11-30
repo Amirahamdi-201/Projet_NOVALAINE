@@ -1,0 +1,13 @@
+﻿anomalie,fichier,colonne,volume
+E-mails invalides,clients.csv,email,95
+E-mails manquants,clients.csv,email,212
+E-mails avec espaces,clients.csv,email,72
+E-mails avec majuscules,clients.csv,email,76
+Naissances futures,clients.csv,date_naissance,11
+Dates bouchons avant 1910,clients.csv,date_naissance,39
+Naissances avant 1910 hors bouchons,clients.csv,date_naissance,0
+Commandes avant inscription,commandes.csv,date_commande,300
+Prix unitaires nuls,lignes_commande.csv,prix_unitaire,541
+Quantités nulles ou négatives,lignes_commande.csv,quantite,51
+Montants de commande négatifs,commandes.csv,montant_ttc,28
+Montants de commande manquants,commandes.csv,montant_ttc,190

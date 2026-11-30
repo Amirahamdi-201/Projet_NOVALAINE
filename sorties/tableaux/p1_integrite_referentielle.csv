@@ -1,0 +1,7 @@
+﻿controle,volume
+Commandes sans client_id,47
+Commandes avec client_id inconnu,114
+Lignes avec commande_id inconnu,0
+Lignes avec produit_id inconnu,102
+Clients sans commande,140
+Commandes sans aucune ligne,94

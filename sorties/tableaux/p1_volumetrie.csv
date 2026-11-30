@@ -1,0 +1,5 @@
+﻿fichier,lignes,colonnes,doublons_exacts
+clients.csv,4160,13,0
+commandes.csv,9583,9,86
+lignes.csv,16868,5,81
+produits.csv,120,8,0

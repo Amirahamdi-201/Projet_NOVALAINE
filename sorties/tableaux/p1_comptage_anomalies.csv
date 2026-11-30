@@ -1,0 +1,10 @@
+﻿controle,volume_anomalies,gravite,traitement
+Montant multiplié par 100,18,Forte,"Corriger si le ratio montant déclaré / théorique vaut 100 ± 0,5"
+Naissance avant 1910,39,Moyenne,Mettre les valeurs bouchons en manquant ; vérifier les autres cas
+Commande avant inscription,300,Moyenne,Vérifier les doublons de fiches client avant correction
+Clés client manquantes/inconnues,161,Forte,Rapprochement avec référentiel client
+Produit inconnu dans les lignes,102,Forte,Rapprocher avec le catalogue
+Quantité nulle ou négative,51,Forte,Vérifier la ligne source
+Prix unitaire manquant ou nul,707,Forte,Compléter depuis catalogue si correspondance fiable
+Montant de commande manquant,190,Moyenne,Reconstituer uniquement depuis lignes complètes
+E-mail invalide,95,Moyenne,Corriger uniquement avec source fiable
