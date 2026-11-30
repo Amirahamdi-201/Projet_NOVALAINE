@@ -1,0 +1,8 @@
+﻿correction,volume,regle
+Doublons exacts commandes supprimés,86,Suppression des seules lignes de commandes strictement identiques
+E-mails espaces/casse normalisés,148,strip + minuscules ; invalides/manquants restent signalés
+Dates bouchons converties en manquant,39,01/01/1900 et 03/03/1850
+Prix unitaire nul remplacé par catalogue positif,0,Produit connu et prix catalogue strictement positif
+Montant multiplié par 100 corrigé,18,"Montant déclaré / montant théorique = 100 ± 0,5"
+Signe négatif inversé après rapprochement,27,Valeur absolue égale au montant théorique
+Montant manquant reconstitué,187,Uniquement si toutes les lignes sont calculables

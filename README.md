@@ -16,8 +16,18 @@ Projet_NOVALAINE/
 │   ├── tableaux/              tableaux d'audit, de réconciliation, de contrôles
 │   └── figures/               graphes .png pour le rapport et la soutenance
 ├── docs/                      brief, fiche de cadrage, revues de code
-└── Archives/                  anciennes versions de notebooks
+└── Archives/                  notebooks de travail avant intégration, anciennes versions
 ```
+
+## Avancement du pipeline
+
+| Phase | État | Sorties produites |
+|---|---|---|
+| 0. Cadrage | rendue | `docs/Rendu Projet - Cadrage - Groupe 3.docx` |
+| 1. Collecte et audit | intégrée au notebook principal | `sorties/tableaux/p1_*.csv` (9 tableaux), `sorties/donnees/p1_*_audite(e)s.csv` (4 tables de travail), `sorties/figures/p1_principales_anomalies.png` |
+| 2 à 7 | à faire | |
+
+Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`.
 
 ## Installer le projet sur sa machine
 
@@ -105,6 +115,7 @@ Si c'est le cas, l'installation est terminée.
 - Les CSV de `sources_de_donnees/` ne sont jamais modifiés, ni à la main ni par le code. Toute sortie va dans `sorties/`, via les variables `DOSSIER_DONNEES`, `DOSSIER_TABLEAUX` et `DOSSIER_FIGURES` de la cellule de paramètres.
 - Les chemins restent relatifs à la racine du dépôt. Aucun chemin du type `C:\Users\...`, et jamais `today()` : la date de référence est le 30/09/2026.
 - On préfixe les fichiers de sortie par leur phase : `p1_audit.csv`, `p6_ca_par_segment.png`.
+- On n'écrit pas directement dans `NOVALAINE_pipeline.ipynb`. Le code est d'abord développé dans un notebook de travail rangé dans `Archives/`, nommé par phase et par auteur (`Archives/p3_dedoublonnage_amira.ipynb`). Un autre membre le relit avec la grille de revue du brief et note ses remarques dans `docs/` et dans le ticket Jira. Le code n'est recopié dans le notebook principal qu'après les corrections, et on vérifie ensuite que « Restart & Run All » passe toujours. Le notebook de travail reste dans `Archives/` comme trace pour le journal de pairagogie.
 - Avant de commencer à travailler, on récupère les derniers changements (Fetch puis Pull dans GitHub Desktop).
 - Une branche par tâche, puis une pull request vers `main`. On ne pousse pas directement sur `main`.
 - Un notebook se fusionne mal quand deux personnes le modifient en même temps. On se prévient dans le groupe avant de toucher `NOVALAINE_pipeline.ipynb`, et on fait « Clear All Outputs » avant de commiter, ce qui réduit beaucoup les conflits.

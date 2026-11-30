@@ -1,0 +1,14 @@
+﻿anomalie,fichier,colonne,volume,pourcentage,gravite,traitement_envisage
+Montants multipliés par 100,commandes.csv,montant_ttc,18,0.19,Forte,"Corriger si ratio au théorique = 100 ± 0,5"
+Naissances futures (valeurs à interpréter),clients.csv,date_naissance,11,0.26,Moyenne,Parser les formats explicites ; ne pas corriger les 11 dates futures sans validation
+Dates bouchons de naissance,clients.csv,date_naissance,39,0.94,Moyenne,Convertir en valeurs manquantes
+Naissances avant 1910 hors bouchons,clients.csv,date_naissance,0,0.0,Moyenne,Vérifier les valeurs individuellement
+Lignes de commande en double exact (à conserver),lignes_commande.csv,ligne entière,81,0.48,Moyenne,Conserver : 74 commandes se réconcilient grâce à ces lignes
+Montants négatifs,commandes.csv,montant_ttc,28,0.29,Forte,Inverser le signe seulement si la valeur absolue égale le montant théorique
+Montants manquants,commandes.csv,montant_ttc,190,2.0,Moyenne,Reconstruire uniquement si toutes les lignes sont calculables
+Prix unitaires nuls,lignes_commande.csv,prix_unitaire,541,3.21,Forte,Utiliser le catalogue seulement si le prix catalogue est positif
+E-mails invalides,clients.csv,email,95,2.28,Moyenne,Corriger depuis une source fiable
+E-mails manquants,clients.csv,email,212,5.1,Faible,Ne pas inventer d'adresse
+Commandes avant inscription,commandes.csv,date_commande,300,3.16,Moyenne,Vérifier les doublons client
+Commandes sans client,commandes.csv,client_id,161,1.7,Forte,Rapprochement référentiel client
+Lignes avec produit inconnu,lignes_commande.csv,produit_id,102,0.6,Forte,Rapprocher catalogue

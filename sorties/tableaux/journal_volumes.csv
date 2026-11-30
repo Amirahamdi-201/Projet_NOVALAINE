@@ -1,0 +1,5 @@
+﻿etape,table,lignes_entree,lignes_sortie,ecart
+Chargement,clients,4160,4160,0
+Chargement,commandes,9583,9583,0
+Chargement,lignes,16868,16868,0
+Chargement,produits,120,120,0
