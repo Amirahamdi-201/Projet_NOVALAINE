@@ -1,0 +1,47 @@
+﻿table,colonne,regle,justification,volume,total,pourcentage
+clients,civilite,Civilité ramenée à Mme ou M.,"Mme., Madame, mme, M, Monsieur et Mr désignent les deux mêmes modalités. Les 249 civilités absentes ne sont pas déduites du prénom.",471,4160,11.32
+clients,prenom,Espaces en trop retirés,Une même personne ne doit pas apparaître sous deux écritures au dédoublonnage.,0,4160,0.0
+clients,nom,Espaces en trop retirés,Une même personne ne doit pas apparaître sous deux écritures au dédoublonnage.,0,4160,0.0
+clients,email,Espaces retirés et passage en minuscules,La casse ne change pas une adresse. Condition pour comparer les adresses au dédoublonnage.,148,4160,3.56
+clients,email,« at » remplacé par « @ » devant un domaine de référence,Ex. marie.girard480atlaposte.net. Le domaine est l'un des 8 domaines de la base : la correction est sans ambiguïté.,44,4160,1.06
+clients,email,Domaine corrigé quand il diffère d'une lettre d'un domaine de référence,"Ex. yahoo.f devient yahoo.fr, gmail.con devient gmail.com. Les 8 domaines de référence couvrent plus de 99 % des adresses ; aucune autre adresse n'est modifiée.",35,4160,0.84
+clients,email,Adresses invalides signalées (email_valide = False),"Adresses sans domaine (ex. romain.durand83@) : impossibles à réparer sans inventer. Gardées dans la table, exclues des listes de campagne.",33,4160,0.79
+clients,date_naissance,Formats jj/mm/aaaa et jj-mm-aa convertis en date,"Année à deux chiffres : 20aa, ou 19aa si 20aa dépasse la date de référence (21-07-60 donne 1960 et non 2060).",1253,4160,30.12
+clients,date_naissance,"Dates bouchons (01/01/1900, 03/03/1850) mises en manquant","Valeurs par défaut de saisie, pas de vraies dates.",39,4160,0.94
+clients,date_naissance,Naissances postérieures à la date de référence mises en manquant,"Toutes au 12/05/2031 : date impossible, traitée comme une valeur bouchon. Les fiches sont gardées.",11,4160,0.26
+clients,date_naissance,Naissances avant 1910 mises en manquant,Âge supérieur à 115 ans.,0,4160,0.0
+clients,date_inscription,Inscriptions postérieures à la date de référence signalées (inscription_future),Impossible pour un export du 30/09/2026. La date reste disponible pour le dédoublonnage (phase 3) mais ne doit pas servir à calculer l'ancienneté.,7,4160,0.17
+clients,pays,"Pays ramené à France, Belgique, Suisse ou Luxembourg","FR, FRANCE, Fr et « france » désignent le même pays ; même chose pour BE, CH et LU.",825,4160,19.83
+clients,code_postal,Zéro initial rétabli (ex. 6000 devient 06000),"Le code a été lu comme un nombre à l'export. En France un code postal a 5 chiffres, 4 en Belgique, Suisse et Luxembourg.",166,4160,3.99
+clients,code_postal,Codes postaux de longueur incorrecte signalés (code_postal_valide = False),Contrôle de format selon le pays.,0,4160,0.0
+clients,ville,Écriture de la ville harmonisée (forme la plus fréquente),"PARIS, paris et Paris désignent la même ville.",382,4160,9.18
+clients,ville,Ville manquante déduite du code postal,"Dans la base, chaque code postal correspond à une seule ville.",49,4160,1.18
+clients,canal_acquisition,Canal ramené aux 7 canaux de référence,"insta, Instagram et « Instagram » ; GoogleAds, google_ads et Google ads désignent le même canal.",887,4160,21.32
+clients,opt_in_email,Consentement converti en vrai / faux,"Oui, OUI, 1 et True valent vrai ; Non, NON, 0 et False valent faux.",3997,4160,96.08
+clients,opt_in_email,Consentement absent compté comme un refus (opt_in_renseigne = False),"RGPD : sans preuve de consentement, pas d'e-mail marketing.",163,4160,3.92
+produits,categorie,Catégorie manquante déduite du premier mot du libellé,"Dans le catalogue, le premier mot du libellé donne toujours la même catégorie (Robe donne Robes, Pantalon donne Pantalons…).",4,120,3.33
+produits,prix_catalogue,Prix catalogue à 0 € mis en manquant (prix_catalogue_inconnu),"P083, P092 : des robes avec un coût de revient positif. Un prix de vente nul est une erreur d'export, pas une gratuité. Le vrai prix n'est pas inventé.",2,120,1.67
+produits,cout_revient,Coût de revient manquant estimé : prix catalogue × taux de coût médian de la catégorie,"Taux médian entre 35% et 37% selon la catégorie. Sans coût, la marge brute de la phase 4 serait vide pour tous les achats de ces produits. Repérés par cout_revient_estime.",5,120,4.17
+commandes,ligne entière,Doublons exacts de commandes supprimés,"Même identifiant, même client, même date, même montant : double export de la même commande.",86,9583,0.9
+commandes,date_commande,Format jj/mm/aaaa hh:mm converti en date,Deux formats coexistent dans l'export ; l'heure est gardée quand elle existe.,1418,9497,14.93
+commandes,date_commande,Commandes postérieures à la date de référence signalées (commande_future),"Dates en 2027, impossibles pour un export du 30/09/2026. Gardées, mais à exclure des commandes valides.",47,9497,0.49
+commandes,statut,"Statut ramené à livree, annulee ou retournee","Livrée, LIVREE et livrée désignent le même statut.",2066,9497,21.75
+commandes,mode_livraison,Mode de livraison des achats en boutique mis à « achat_en_boutique »,"Le champ n'est vide que pour les achats en magasin, où il n'y a pas de livraison.",2093,9497,22.04
+commandes,code_promo,Code promo passé en majuscules,bienvenue10 et BIENVENUE10 sont le même code. Un code vide veut dire « pas de code ».,241,9497,2.54
+lignes_commande,produit_id,Produits absents du catalogue signalés (produit_inconnu),"Identifiants P9xx : ni catégorie ni coût connus. Lignes gardées, leurs montants comptent dans le CA.",102,16868,0.6
+lignes_commande,prix_unitaire,Prix unitaire manquant remplacé par le prix catalogue,"Partout où les deux existent, le prix unitaire est égal au prix catalogue.",162,16868,0.96
+lignes_commande,prix_unitaire,Prix unitaire nul remplacé par le prix catalogue,Même règle quand le catalogue donne un prix positif.,0,16868,0.0
+lignes_commande,prix_unitaire,Prix nul sans prix catalogue mis en manquant (prix_inconnu),"Lignes de P083 et P092. Le montant déclaré de ces commandes reprend la même erreur (souvent 4,90 €, les seuls frais de port). Leur CA est inconnu : limite à signaler.",541,16868,3.21
+lignes_commande,quantite,Quantité nulle ou négative remplacée par 1 quand le montant de la commande le confirme,"Avec 1, le montant déclaré de la commande est retrouvé au centime pour 42 lignes sur 51 (contre 19 avec la valeur absolue).",42,16868,0.25
+lignes_commande,quantite,Quantité nulle ou négative non confirmée mise en manquant (quantite_douteuse),Le montant de la commande ne permet pas de trancher : on n'invente pas de quantité.,9,16868,0.05
+commandes,montant_ttc,"Montants au format français (« 204,60 € ») convertis en nombre",Virgule décimale et symbole € venant d'un second système d'export.,373,9497,3.93
+commandes,montant_ttc,Montant multiplié par 100 remplacé par le montant des lignes,"Ratio montant déclaré / montant des lignes = 100 à 0,5 près : décimale perdue à l'export.",18,9497,0.19
+commandes,montant_ttc,Montant négatif remis en positif,"La valeur absolue est égale au montant des lignes, au centime : inversion de signe.",26,9497,0.27
+commandes,montant_ttc,Montant manquant reconstitué à partir des lignes,Uniquement quand toutes les lignes de la commande sont calculables.,176,9497,1.85
+commandes,montant_ttc,Montant différent du montant des lignes signalé (origine_montant = ecart_non_explique),"Écart non expliqué par les règles ci-dessus : montant déclaré gardé, à vérifier.",0,9497,0.0
+commandes,montant_ttc,Montant non vérifiable signalé (origine_montant = non_verifiable),"Commande sans ligne, ou avec une ligne au prix ou à la quantité inconnus.",630,9497,6.63
+commandes,client_id,Commandes sans client signalées (client_absent),À rattacher en phase 3 si possible.,47,9497,0.49
+commandes,client_id,Commandes à client inconnu signalées (client_inconnu),Identifiants C9xxxxx absents de clients.csv. Phase 3.,114,9497,1.2
+commandes,client_id,Identifiant de commande porté par deux fiches client signalé (commande_id_partage),"4 commandes, chacune sur deux fiches de la même personne : preuve de doublon pour la phase 3.",8,9497,0.08
+commandes,commande_id,Commandes sans aucune ligne signalées (sans_lignes),Montant non vérifiable ; catégories et marge inconnues.,94,9497,0.99
+commandes,client_id,Commandes antérieures à l'inscription du client signalées (avant_inscription),Souvent une seconde fiche créée après coup : à revoir après le dédoublonnage.,43,9497,0.45

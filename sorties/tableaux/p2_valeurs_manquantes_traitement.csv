@@ -1,0 +1,16 @@
+﻿table,colonne,manquants_avant,manquants_apres,traitement,justification
+clients,civilite,249,249,laisser vide,Pas utilisée dans les variables finales ; pas de déduction depuis le prénom.
+clients,email,212,212,laisser vide et signaler,Impossible à reconstituer. email_valide = False exclut ces fiches des listes e-mail.
+clients,date_naissance,393,443,laisser vide,Tranche d'âge « inconnue » en phase 4. Comprend les dates bouchons et impossibles.
+clients,ville,49,0,imputer,"Déduite du code postal, qui correspond toujours à une seule ville."
+clients,opt_in_email,163,0,imputer (refus),"RGPD : sans preuve de consentement, pas d'e-mail marketing. Repéré par opt_in_renseigne."
+commandes,client_id,47,47,signaler,Rattachement tenté en phase 3 (client_absent).
+commandes,magasin_id,7404,7404,laisser vide,Sans objet hors des achats en boutique.
+commandes,mode_livraison,2093,0,imputer,« achat_en_boutique » pour les achats en magasin.
+commandes,code_promo,7194,7194,laisser vide,Vide = pas de code promo ; a_code_promo le dit explicitement.
+commandes,montant_ttc,190,14,imputer,Reconstitué à partir des lignes quand elles sont toutes calculables.
+lignes_commande,prix_unitaire,166,545,"imputer, sinon signaler",Prix catalogue quand il est connu ; sinon prix_inconnu.
+lignes_commande,quantite,0,9,signaler,Quantités nulles ou négatives non confirmées par le montant (quantite_douteuse).
+produits,categorie,4,0,imputer,Déduite du premier mot du libellé.
+produits,cout_revient,5,0,imputer,Prix catalogue × taux de coût médian de la catégorie (cout_revient_estime).
+produits,prix_catalogue,0,2,laisser vide et signaler,Prix à 0 € de P083 et P092 : vrai prix inconnu (prix_catalogue_inconnu).
