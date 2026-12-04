@@ -25,9 +25,10 @@ Projet_NOVALAINE/
 |---|---|---|
 | 0. Cadrage | rendue | `docs/Rendu Projet - Cadrage - Groupe 3.docx` |
 | 1. Collecte et audit | intégrée au notebook principal | `sorties/tableaux/p1_*.csv` (9 tableaux), `sorties/donnees/p1_*_audite(e)s.csv` (4 tables de travail), `sorties/figures/p1_principales_anomalies.png` |
-| 2 à 7 | à faire | |
+| 2. Nettoyage et standardisation | intégrée au notebook principal, relecture à faire (NDP-8) | `sorties/donnees/p2_*_propres.csv` (4 tables nettoyées), `sorties/tableaux/p2_journal_regles.csv`, `p2_valeurs_manquantes_traitement.csv`, `p2_comparaison_phase1.csv`, `sorties/figures/p2_regles_nettoyage.png` |
+| 3 à 7 | à faire | |
 
-Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`.
+Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`. Celui de la phase 2 est dans `Archives/p2_nettoyage_pierre.ipynb`.
 
 ## Installer le projet sur sa machine
 
