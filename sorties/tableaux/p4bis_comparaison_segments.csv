@@ -1,0 +1,61 @@
+﻿k,segment_rfm,groupe_kmeans,nom_groupe,clients
+4,Champions,1,Petits acheteurs ponctuels,0
+4,Champions,2,Actifs récents,39
+4,Champions,3,Clients moyens éloignés,0
+4,Champions,4,Meilleurs clients,314
+4,Fidèles,1,Petits acheteurs ponctuels,2
+4,Fidèles,2,Actifs récents,86
+4,Fidèles,3,Clients moyens éloignés,78
+4,Fidèles,4,Meilleurs clients,281
+4,Nouveaux,1,Petits acheteurs ponctuels,246
+4,Nouveaux,2,Actifs récents,179
+4,Nouveaux,3,Clients moyens éloignés,79
+4,Nouveaux,4,Meilleurs clients,0
+4,À risque,1,Petits acheteurs ponctuels,0
+4,À risque,2,Actifs récents,0
+4,À risque,3,Clients moyens éloignés,118
+4,À risque,4,Meilleurs clients,174
+4,En sommeil,1,Petits acheteurs ponctuels,551
+4,En sommeil,2,Actifs récents,0
+4,En sommeil,3,Clients moyens éloignés,609
+4,En sommeil,4,Meilleurs clients,0
+4,Occasionnels,1,Petits acheteurs ponctuels,263
+4,Occasionnels,2,Actifs récents,216
+4,Occasionnels,3,Clients moyens éloignés,403
+4,Occasionnels,4,Meilleurs clients,0
+6,Champions,1,Petits paniers uniques,0
+6,Champions,2,Acheteurs uniques anciens,0
+6,Champions,3,Nouveaux récents,0
+6,Champions,4,Réguliers éloignés,3
+6,Champions,5,Meilleurs clients actifs,194
+6,Champions,6,Gros clients qui s'éloignent,156
+6,Fidèles,1,Petits paniers uniques,0
+6,Fidèles,2,Acheteurs uniques anciens,0
+6,Fidèles,3,Nouveaux récents,11
+6,Fidèles,4,Réguliers éloignés,186
+6,Fidèles,5,Meilleurs clients actifs,104
+6,Fidèles,6,Gros clients qui s'éloignent,146
+6,Nouveaux,1,Petits paniers uniques,137
+6,Nouveaux,2,Acheteurs uniques anciens,113
+6,Nouveaux,3,Nouveaux récents,253
+6,Nouveaux,4,Réguliers éloignés,1
+6,Nouveaux,5,Meilleurs clients actifs,0
+6,Nouveaux,6,Gros clients qui s'éloignent,0
+6,À risque,1,Petits paniers uniques,0
+6,À risque,2,Acheteurs uniques anciens,0
+6,À risque,3,Nouveaux récents,0
+6,À risque,4,Réguliers éloignés,130
+6,À risque,5,Meilleurs clients actifs,0
+6,À risque,6,Gros clients qui s'éloignent,162
+6,En sommeil,1,Petits paniers uniques,279
+6,En sommeil,2,Acheteurs uniques anciens,549
+6,En sommeil,3,Nouveaux récents,0
+6,En sommeil,4,Réguliers éloignés,332
+6,En sommeil,5,Meilleurs clients actifs,0
+6,En sommeil,6,Gros clients qui s'éloignent,0
+6,Occasionnels,1,Petits paniers uniques,165
+6,Occasionnels,2,Acheteurs uniques anciens,192
+6,Occasionnels,3,Nouveaux récents,189
+6,Occasionnels,4,Réguliers éloignés,298
+6,Occasionnels,5,Meilleurs clients actifs,38
+6,Occasionnels,6,Gros clients qui s'éloignent,0

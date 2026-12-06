@@ -27,9 +27,11 @@ Projet_NOVALAINE/
 | 1. Collecte et audit | intégrée au notebook principal | `sorties/tableaux/p1_*.csv` (9 tableaux), `sorties/donnees/p1_*_audite(e)s.csv` (4 tables de travail), `sorties/figures/p1_principales_anomalies.png` |
 | 2. Nettoyage et standardisation | intégrée au notebook principal, choix de nettoyage validés | `sorties/donnees/p2_*_propres.csv` (4 tables nettoyées), `sorties/tableaux/p2_journal_regles.csv`, `p2_valeurs_manquantes_traitement.csv`, `p2_comparaison_phase1.csv`, `sorties/figures/p2_regles_nettoyage.png` |
 | 3. Intégration et dédoublonnage | intégrée au notebook principal | `sorties/donnees/table_correspondance_clients.csv` (livrable), `p3_clients_uniques.csv`, `p3_commandes_rattachees.csv`, `sorties/tableaux/p3_journal_regles.csv`, `p3_paires_rapprochement.csv`, `p3_bilan_rattachement.csv`, `p3_pont_ca.csv`, `sorties/figures/p3_dedoublonnage.png`, `p3_pont_ca.png` |
-| 4 à 7 | à faire | |
+| 4. Vue client 360 | intégrée au notebook principal | `sorties/donnees/clients_360.csv` (livrable), `sorties/tableaux/p4_journal_regles.csv`, `p4_analyse_seuil_retour.csv`, `sorties/figures/p4_segments.png` |
+| 4 bis. Segmentation K-means (bonus) | intégrée au notebook principal, section optionnelle | `sorties/tableaux/p4bis_comparaison_segments.csv`, `p4bis_poids_axes.csv`, `sorties/figures/p4bis_*.png` (5 figures) |
+| 5 à 7 | à faire (contrôles automatiques déjà codés : 11 sur 13 passent) | |
 
-Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`. Celui de la phase 2 est dans `Archives/p2_nettoyage_pierre.ipynb`. Celui de la phase 3 est dans `Archives/p3_dedoublonnage_pierre.ipynb`.
+Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`. Celui de la phase 2 est dans `Archives/p2_nettoyage_pierre.ipynb`. Celui de la phase 3 est dans `Archives/p3_dedoublonnage_pierre.ipynb`. Ceux de la phase 4 sont dans `Archives/p4_features_pierre.ipynb` et `Archives/p4bis_kmeans_pierre.ipynb`.
 
 ## Installer le projet sur sa machine
 

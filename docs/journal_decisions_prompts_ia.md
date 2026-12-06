@@ -2,7 +2,7 @@
 
 Projet NOVALAINE, groupe 3. Ce journal suit le format demandé par le brief : pour chaque décision, les alternatives et la justification ; pour chaque prompt, l'outil, le texte, la réponse obtenue, ce qui a été corrigé ou rejeté et pourquoi.
 
-Cette première version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques et dédoublonnage avec réconciliation du CA (phase 3). Les parties des autres membres et les phases 4 à 7 restent à ajouter.
+Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4) et segmentation K-means en bonus (section 4 bis). Les parties des autres membres et les phases 5 à 7 restent à ajouter.
 
 Outils utilisés :
 - **Claude (Anthropic), dans l'application Claude** : revue de code, écriture et exécution du code pandas des phases 2 et 3, rédaction des tickets Jira et des notes. Le code a été exécuté et vérifié à chaque étape avant d'être intégré au notebook principal.
@@ -25,6 +25,18 @@ Outils utilisés :
 | D11 | Règle de survie champ par champ : prénom bien écrit, date de naissance connue, inscription la plus ancienne, refus d'opt-in prioritaire | Garder la fiche la plus récente en bloc | Fondée sur l'analyse des champs qui diffèrent dans les paires. Garder l'inscription la plus ancienne corrige au passage les 7 inscriptions futures | 64 prénoms, 57 dates, 154 inscriptions |
 | D12 | 161 commandes orphelines gardées et signalées, sans créer de client | Créer un client par identifiant inconnu ; supprimer les commandes | 114 faux clients à une seule commande, sans contact ni consentement, fausseraient la RFM. Ces commandes restent dans le pont du CA comme limite | 161 commandes, 21 688 € |
 | D13 | Dans le pont du CA, une commande écartée pour plusieurs raisons est comptée à la première raison (statut, date, montant, client) | Compter chaque raison séparément | Sinon le pont ne boucle pas : 235 € auraient été retirés deux fois | pont bouclé au centime |
+| D14 | Une commande annulée ne compte ni dans la récence ni dans la fréquence ; une commande retournée y compte, à 0 € dans le montant | (a) toutes les commandes valides comptent ; (b) seules les livrées comptent | Une commande annulée n'a jamais été honorée : l'intérêt est retombé avant la livraison. Un retour montre un intérêt réel pour le produit (souvent un problème de taille) | 420 annulées écartées, 486 retours comptés |
+| D15 | Les retours ne comptent plus comme achats si le client renvoie plus de 50 % de ses commandes reçues | Seuils de 25 %, 33 %, 75 %, ou pas de seuil | Analyse d'impact dans le notebook (4.1.1) : sous 50 %, la règle pénalise des clients fidèles (412 touchés à 25 %) ; à 50 %, elle vise surtout les 131 clients qui ont tout renvoyé. Taux calculé à la date de coupure (pas de fuite) | 165 retours écartés, 145 clients |
+| D16 | Âge remplacé par une tranche (18-24 à 65 et +, « inconnue ») ; nom, prénom, e-mail, ville et code postal absents de clients_360 | Garder l'âge exact ou la date de naissance | Variable utile au marketing sans donnée identifiante (exigence RGPD du brief) | 369 âges inconnus |
+| D17 | Clients sans achat gardés dans clients_360, avec une récence vide, une fréquence et un montant à 0, segment « Sans achat » | Les exclure ; leur donner une récence arbitraire | Une ligne par client réel ; on n'invente pas de valeur | 368 clients |
+| D18 | Panier moyen = montant / commandes livrées | Montant / fréquence | Diviser par la fréquence ferait baisser le panier à chaque retour ; les retours se lisent dans le taux de retour | 3 638 clients |
+| D19 | Scores R et M par quintiles ; F par seuils fixes (1, 2, 3, 4-5, 6 et plus) | F par quintiles | 44 % des acheteurs n'ont qu'un achat : les bornes des quintiles de F se confondraient. Les seuils fixes se lisent directement | 3 638 clients notés |
+| D20 | Segments par une règle ordonnée sur R et F (Champions, Fidèles, Nouveaux, À risque, En sommeil, Occasionnels, Sans achat) ; M hors de la règle | Règle sur R, F et M ; règle sur toutes les variables | Lisible par le métier ; M suit en grande partie F ; une règle sur dix variables serait illisible et ses seuils arbitraires | 7 segments |
+| D21 | Catégorie et matière préférées comptées en quantité d'articles | En montant | Le montant favoriserait les produits chers (une robe pèserait plus que trois écharpes) | 3 633 clients |
+| D22 | Marge brute estimée en HT (prix payé ÷ 1,2 moins coût de revient), lignes livrées seulement | En TTC | Le coût de revient est hors taxe : en TTC, la marge serait gonflée de la TVA | marge totale 586 060 € |
+| D23 | VIP : F ≥ 4, M = 5 et dernier achat il y a un an au plus. Listes cibles exclusives, priorité VIP, puis réactivation, puis nouveau client, contactables seulement | VIP sans condition de récence (468 éligibles) ; top 10 % du montant ; listes qui se recoupent | Un client absent depuis deux ans n'est plus un VIP. Un client ne reçoit qu'une campagne et le budget se répartit sans double compte | 180 VIP, 337 réactivation, 112 nouveaux clients |
+| D24 | Réactivation selon la fiche de cadrage (181 à 365 jours) ; les clients « À risque » sont présentés dans les recommandations | Élargir la fenêtre de réactivation | Respecter la définition votée par le groupe ; les À risque (292 clients, 190 028 € de CA) méritent une campagne de reconquête à part | 292 clients |
+| D25 | Segmentation K-means en bonus, hors de clients_360 ; essais à 4 et 6 groupes, sur R, F, M puis sur R, F, M et comportement | Remplacer la règle par le K-means ; ajouter une colonne de groupe à clients_360 | La règle est lisible et stable d'un export à l'autre ; les groupes du K-means changent à chaque export. Le K-means enrichi à 4 groupes est instable et n'est pas interprété | 3 638 acheteurs |
 
 ## 2. Prompts et analyse critique
 
@@ -99,6 +111,50 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - **Corrigé ou rejeté** : dans la figure, un remplacement de virgules avait fait disparaître une virgule du titre, et des valeurs manquantes s'affichaient `NaN` au lieu de `<NA>`. Les deux points ont été corrigés après relecture des sorties. Pour les commandes écartées pour plusieurs raisons (235 € sont à la fois datés de 2027 et non vérifiables), une règle d'attribution a été fixée pour ne rien compter deux fois (D13).
 - **Analyse** : un pont qui ne boucle qu'à quelques euros près cache un double comptage ou un oubli. Le contrôle au centime oblige à expliquer chaque euro.
 
+### P10. Quelles commandes comptent comme un achat (phase 4)
+
+- **Outil** : Claude
+- **Prompt** : « Je pense qu'une commande retournée doit compter dans la fréquence et la récence, mais une commande annulée ne doit pas compter. » Puis : « Pour une commande retournée, j'aimerais possiblement définir un threshold : en dessous de ce pourcentage de commandes retournées, elles sont comptées dans la récence et la fréquence, au-dessus, non. » Puis : « Il faudra juste mettre un code d'analyse dans le notebook qui montre comment le 50 % a été analysé et choisi. »
+- **Réponse** : Claude avait proposé de ne compter que les commandes livrées. L'équipe a choisi une autre règle, et l'idée du seuil vient de l'équipe. Claude a ensuite mesuré la répartition des taux de retour et l'effet de cinq seuils, puis a codé cette analyse dans le notebook.
+- **Analyse** : l'IA a proposé une règle simple ; la règle retenue est plus juste métier et vient d'une décision humaine, chiffrée ensuite.
+
+### P11. Comprendre un tableau avant de le valider
+
+- **Outil** : Claude
+- **Prompt** : « Avant ça, que représente ce tableau ? » (tableau des scores R, F, M sans titre)
+- **Réponse** : explication (nombre d'acheteurs par note, environ 20 % par note pour R et M, seuils fixes pour F).
+- **Corrigé** : le tableau a reçu un titre et des noms de colonnes explicites.
+- **Analyse** : une sortie sans titre n'est pas lisible par un relecteur ; ce sont les questions de l'équipe qui ont fait corriger la présentation.
+
+### P12. Segmenter sur d'autres variables que la RFM
+
+- **Outil** : Claude
+- **Prompt** : « Pour la segmentation RFM, non seulement rien n'oblige à la baser uniquement sur le RFM, mais en plus elle n'utilise pas toutes les variables calculées avant : les groupes d'âge, le web et autres. »
+- **Réponse** : Claude a rappelé ce que demande le brief (un segment RFM lisible), montré à quoi servent les autres variables (décrire les segments, personnaliser les campagnes, prédire le rachat) et proposé de les tester dans un K-means plutôt que dans la règle.
+- **Analyse** : la remarque était juste ; elle a mené au K-means enrichi, qui a fait apparaître deux groupes que la RFM ne voit pas (chasseurs de promos, retourneurs).
+
+### P13. Stabilité du K-means
+
+- **Outil** : Claude
+- **Prompt** : « On est d'accord qu'il y a moyen de relancer le K-means pour d'autres résultats, ou là ce sont nos meilleurs résultats ? »
+- **Réponse** : Claude a expliqué le rôle du départ aléatoire et des 10 lancements, puis a relancé l'algorithme avec 20 graines et comparé les groupes (indice de Rand ajusté).
+- **Corrigé ou rejeté** : ce test a montré que le K-means enrichi à 4 groupes est instable (ARI jusqu'à 0,44) : ce découpage n'est pas interprété.
+- **Analyse** : sans la question, un résultat instable aurait pu être présenté comme une conclusion.
+
+### P14. Poids des axes dans le K-means enrichi
+
+- **Outil** : Claude
+- **Prompt** : « Tu peux faire le K-means enrichi, et dans ce cas il faudrait analyser le poids de ces axes sur la segmentation. »
+- **Réponse** : trois mesures (part des écarts expliquée par les groupes, effet du retrait de chaque variable, profil des centres). Le taux de retour et la part promo pèsent le plus ; l'âge ne joue aucun rôle.
+- **Analyse** : Claude a ajouté une limite de méthode : les variables très concentrées (beaucoup de 0) attirent naturellement un groupe dans un K-means, ce qui gonfle en partie leur poids.
+
+### P15. Sorties introuvables
+
+- **Outil** : Claude
+- **Prompt** : « Par contre je ne vois pas où tu as exporté la fin de l'étape 4. »
+- **Réponse** : les fichiers étaient écrits par le notebook exécuté dans l'environnement de Claude, mais seul le notebook avait été copié sur le PC.
+- **Corrigé** : les sorties sont copiées à chaque étape, en plus du notebook.
+
 ## 3. Erreurs de l'IA relevées
 
 - Lecture des années à deux chiffres (ChatGPT, audit) : 91 dates fausses.
@@ -108,7 +164,12 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - Nom de colonne trompeur (`fiches_dans_un_groupe`).
 - Défauts d'affichage dans les figures et tableaux (virgule supprimée dans un titre, `NaN` au lieu de `<NA>`).
 
-Toutes ont été repérées par une relecture humaine ou par un contrôle chiffré, puis corrigées.
+- Commandes valides mal comptées en phase 3 : une commande annulée ou retournée était déclarée valide sans vérifier sa date, son client ni son montant (8 763 au lieu de 8 668). Repérée en préparant la phase 4 ; le CA net n'était pas touché.
+- Comparaison de dates avec les heures : « date ≤ 30/09/2026 » excluait les commandes passées dans la journée du 30/09. Corrigée en comparant des jours.
+- Sorties de la phase 4 produites dans l'environnement de l'IA mais pas copiées sur le PC.
+- Tableau de scores affiché sans titre ; même erreur de format qu'en phase 3 (remplacement de virgules qui supprimait une virgule dans un texte), répétée une fois.
+
+Toutes ont été repérées par une relecture humaine, une question de l'équipe ou un contrôle chiffré, puis corrigées.
 
 ## 4. Revue de code croisée
 

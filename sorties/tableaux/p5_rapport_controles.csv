@@ -9,6 +9,6 @@ C07,Intégrité référentielle,OK,"0 ligne sans commande ; 102 lignes à produi
 C08,Modalités dans les référentiels,OK,modalités hors référentiel : aucune
 C09,Contactabilité e-mail cohérente,OK,"2259 fiches contactables sur 4160, avant dédoublonnage"
 C10,Réconciliation du CA au centime,OK,écart du pont : 0.00 €
-C11,Un client réel = une ligne,EN ATTENTE,table de correspondance prête ; attend clients_360 (phase 4)
-C12,Aucune donnée identifiante dans les tables finales,EN ATTENTE,attend clients_360 et dataset_rachat (phases 4 et 5)
+C11,Un client réel = une ligne,OK,4006 clients réels pour 4160 fiches
+C12,Aucune donnée identifiante dans les tables finales,EN ATTENTE,clients_360 prêt ; attend dataset_rachat
 C13,Pas de fuite temporelle,EN ATTENTE,attend dataset_rachat (phase 5)

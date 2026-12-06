@@ -11,7 +11,7 @@ CMD-2022-000009,C002554,2022-02-22 00:00:00,magasin,M05,achat_en_boutique,livree
 CMD-2022-000010,C002967,2022-02-27 00:00:00,web,,point_relais,livree,,271.8,False,False,271.8,declare_verifie,True,False,False,False,False,False,UC002967,True,True
 CMD-2022-000011,C000617,2022-03-02 00:00:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC000617,True,True
 CMD-2022-000012,C000179,2022-03-19 00:00:00,magasin,M04,achat_en_boutique,livree,,184.7,False,False,,non_verifiable,False,False,False,False,True,False,UC000179,True,False
-CMD-2022-000013,C002492,2022-03-22 00:00:00,web,,point_relais,annulee,,38.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002492,True,True
+CMD-2022-000013,C002492,2022-03-22 00:00:00,web,,point_relais,annulee,,38.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002492,True,False
 CMD-2022-000014,C002014,2022-03-26 17:27:00,web,,domicile,livree,BIENVENUE10,66.91,False,True,66.91,declare_verifie,True,False,False,False,False,False,UC002014,True,True
 CMD-2022-000015,C002658,2022-03-28 00:00:00,web,,domicile,livree,BIENVENUE10,36.31,False,True,36.31,declare_verifie,True,False,False,False,False,False,UC002658,True,True
 CMD-2022-000016,C001576,2022-03-29 00:00:00,web,,domicile,livree,BIENVENUE10,94.23,False,True,94.23,declare_verifie,True,False,False,False,False,False,UC001576,True,True
@@ -310,7 +310,7 @@ CMD-2022-000308,C004029,2022-11-26 00:00:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2022-000309,C000735,2022-11-26 20:22:00,web,,domicile,livree,BIENVENUE10,96.12,False,True,96.12,declare_verifie,True,False,False,False,False,False,UC000735,True,True
 CMD-2022-000310,C000108,2022-11-27 00:00:00,web,,domicile,livree,,322.7,False,False,322.7,declare_verifie,True,False,False,False,False,False,UC000108,True,True
 CMD-2022-000311,C000131,2022-11-28 21:48:00,web,,point_relais,livree,,47.8,False,False,47.8,declare_verifie,True,False,False,False,False,False,UC000131,True,True
-CMD-2022-000312,C003416,2022-11-29 00:00:00,web,,domicile,annulee,,62.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003416,True,True
+CMD-2022-000312,C003416,2022-11-29 00:00:00,web,,domicile,annulee,,62.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003416,True,False
 CMD-2022-000313,C001445,2022-11-29 00:00:00,web,,point_relais,livree,,151.8,False,False,151.8,declare_verifie,True,False,False,False,False,False,UC001445,True,True
 CMD-2022-000314,C000269,2022-11-29 00:00:00,web,,domicile,annulee,,225.8,False,False,225.8,declare_verifie,True,False,False,False,False,False,UC000269,True,True
 CMD-2022-000315,C000021,2022-11-30 00:00:00,magasin,M06,achat_en_boutique,livree,BIENVENUE10,42.21,False,True,42.21,declare_verifie,True,False,False,False,False,False,UC000021,True,True
@@ -536,7 +536,7 @@ CMD-2023-000534,C000112,2023-03-06 00:00:00,magasin,M06,achat_en_boutique,livree
 CMD-2023-000535,C001395,2023-03-06 12:18:00,web,,domicile,livree,,113.9,False,False,113.9,declare_verifie,True,False,False,False,False,False,UC001395,True,True
 CMD-2023-000536,C002378,2023-03-06 00:00:00,magasin,M02,achat_en_boutique,livree,BIENVENUE10,110.61,False,True,110.61,declare_verifie,True,False,False,False,False,False,UC002378,True,True
 CMD-2023-000537,C000218,2023-03-06 00:00:00,web,,domicile,livree,,168.8,False,False,168.8,declare_verifie,True,False,False,False,False,False,UC000218,True,True
-CMD-2023-000538,C949677,2023-03-06 00:00:00,magasin,M01,achat_en_boutique,retournee,,186.8,False,False,186.8,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2023-000538,C949677,2023-03-06 00:00:00,magasin,M01,achat_en_boutique,retournee,,186.8,False,False,186.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2023-000539,C000062,2023-03-07 05:54:00,magasin,M05,achat_en_boutique,livree,,19.9,False,False,19.9,declare_verifie,True,False,False,False,False,False,UC000062,True,True
 CMD-2023-000540,C000722,2023-03-07 08:32:00,web,,domicile,livree,,275.7,False,False,275.7,declare_verifie,True,False,False,False,False,False,UC000722,True,True
 CMD-2023-000541,C002351,2023-03-07 00:00:00,magasin,M05,achat_en_boutique,livree,FIDELE15,150.28,False,True,150.28,declare_verifie,True,False,False,False,False,False,UC002351,True,True
@@ -550,7 +550,7 @@ CMD-2023-000548,C003961,2023-03-10 00:00:00,web,,domicile,livree,,92.9,False,Fal
 CMD-2023-000549,C003227,2023-03-10 00:00:00,web,,point_relais,livree,,152.8,False,False,152.8,declare_verifie,True,False,False,False,False,False,UC003227,True,True
 CMD-2023-000550,C002156,2023-03-10 00:00:00,magasin,M01,achat_en_boutique,livree,,110.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002156,True,False
 CMD-2023-000551,C000226,2023-03-10 00:00:00,web,,retrait_magasin,livree,,255.7,False,False,255.7,declare_verifie,True,False,False,False,False,False,UC000226,True,True
-CMD-2023-000552,C000695,2023-03-11 00:00:00,web,,domicile,annulee,BIENVENUE10,331.83,False,True,,non_verifiable,False,False,False,False,True,False,UC000695,True,True
+CMD-2023-000552,C000695,2023-03-11 00:00:00,web,,domicile,annulee,BIENVENUE10,331.83,False,True,,non_verifiable,False,False,False,False,True,False,UC000695,True,False
 CMD-2023-000553,C000048,2023-03-11 00:00:00,web,,retrait_magasin,livree,,331.7,False,False,331.7,declare_verifie,True,False,False,False,False,False,UC000048,True,True
 CMD-2023-000554,C002238,2023-03-11 00:00:00,magasin,M05,achat_en_boutique,livree,,114.8,False,False,114.8,declare_verifie,True,False,False,False,False,False,UC002238,True,True
 CMD-2023-000555,C003130,2023-03-11 21:08:00,web,,domicile,livree,BIENVENUE10,41.71,False,True,41.71,declare_verifie,True,False,False,False,False,False,UC003130,True,True
@@ -683,7 +683,7 @@ CMD-2023-000681,C002555,2023-04-27 00:00:00,web,,domicile,retournee,,394.6,False
 CMD-2023-000682,C002271,2023-04-27 13:53:00,web,,point_relais,livree,,379.7,False,False,379.7,declare_verifie,True,False,False,False,False,False,UC002271,True,True
 CMD-2023-000683,C002056,2023-04-28 00:00:00,web,,retrait_magasin,livree,,281.8,False,False,281.8,declare_verifie,True,False,False,False,False,False,UC002056,True,True
 CMD-2023-000684,C003263,2023-04-28 00:00:00,magasin,M04,achat_en_boutique,livree,,105.9,False,False,105.9,declare_verifie,True,False,False,False,False,False,UC003263,True,True
-CMD-2023-000685,C001240,2023-04-28 00:00:00,web,,domicile,annulee,,125.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001240,True,True
+CMD-2023-000685,C001240,2023-04-28 00:00:00,web,,domicile,annulee,,125.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001240,True,False
 CMD-2023-000686,C003836,2023-04-29 00:00:00,web,,point_relais,livree,,416.6,False,False,416.6,declare_verifie,True,False,False,False,False,False,UC003836,True,True
 CMD-2023-000687,C001097,2023-04-30 00:00:00,web,,domicile,livree,,92.8,False,False,92.8,declare_verifie,True,False,False,False,False,False,UC001097,True,True
 CMD-2023-000688,C003588,2023-04-30 00:00:00,web,,domicile,livree,,47.8,False,False,47.8,declare_verifie,True,False,False,False,False,False,UC003588,True,True
@@ -767,7 +767,7 @@ CMD-2023-000765,C000772,2023-05-31 10:13:00,web,,retrait_magasin,livree,,62.8,Fa
 CMD-2023-000766,C003405,2023-05-31 00:00:00,web,,domicile,livree,,211.6,False,False,211.6,declare_verifie,True,False,False,False,False,False,UC003405,True,True
 CMD-2023-000767,C003031,2023-05-31 00:00:00,magasin,M04,achat_en_boutique,livree,,194.8,False,False,194.8,declare_verifie,True,False,False,False,False,False,UC003031,True,True
 CMD-2023-000768,C001414,2023-05-31 00:00:00,web,,point_relais,annulee,,83.8,False,False,83.8,declare_verifie,True,False,False,False,False,False,UC001414,True,True
-CMD-2023-000769,C000689,2023-05-31 00:00:00,web,,domicile,annulee,,97.9,False,False,,non_verifiable,False,False,False,False,True,False,UC000689,True,True
+CMD-2023-000769,C000689,2023-05-31 00:00:00,web,,domicile,annulee,,97.9,False,False,,non_verifiable,False,False,False,False,True,False,UC000689,True,False
 CMD-2023-000770,C001765,2023-06-01 00:00:00,magasin,M03,achat_en_boutique,livree,BIENVENUE10,27.81,False,True,27.81,declare_verifie,True,False,False,False,False,False,UC001765,True,True
 CMD-2023-000771,C001343,2023-06-02 00:00:00,web,,domicile,livree,,216.8,False,False,216.8,declare_verifie,True,False,False,False,False,False,UC001343,True,True
 CMD-2023-000772,C003379,2023-06-02 00:00:00,web,,point_relais,livree,,51.8,False,False,51.8,declare_verifie,True,False,False,False,False,False,UC003379,True,True
@@ -811,7 +811,7 @@ CMD-2023-000809,C002859,2023-06-16 00:00:00,web,,domicile,livree,,166.9,False,Fa
 CMD-2023-000810,C001332,2023-06-17 00:00:00,web,,point_relais,livree,,202.8,False,False,202.8,declare_verifie,True,False,False,False,False,False,UC001332,True,True
 CMD-2023-000811,C002468,2023-06-18 01:21:00,magasin,M01,achat_en_boutique,livree,BIENVENUE10,73.71,False,True,73.71,declare_verifie,True,False,False,False,False,False,UC002468,True,True
 CMD-2023-000812,C003696,2023-06-18 00:00:00,web,,domicile,livree,,132.9,False,False,132.9,declare_verifie,True,False,False,False,False,False,UC003696,True,True
-CMD-2023-000813,C000468,2023-06-18 00:00:00,web,,retrait_magasin,annulee,,150.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000468,True,True
+CMD-2023-000813,C000468,2023-06-18 00:00:00,web,,retrait_magasin,annulee,,150.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000468,True,False
 CMD-2023-000814,C002690,2023-06-18 00:00:00,magasin,M01,achat_en_boutique,livree,BIENVENUE10,44.91,False,True,44.91,declare_verifie,True,False,False,False,False,False,UC002690,True,True
 CMD-2023-000815,C003964,2023-06-18 00:00:00,web,,domicile,livree,,219.8,False,False,219.8,declare_verifie,True,False,False,False,False,False,UC003964,True,True
 CMD-2023-000816,C003543,2023-06-18 00:00:00,web,,domicile,livree,,150.6,False,False,150.6,declare_verifie,True,False,False,False,False,False,UC003543,True,True
@@ -821,7 +821,7 @@ CMD-2023-000819,C000783,2023-06-19 00:00:00,web,,domicile,livree,,160.8,False,Fa
 CMD-2023-000820,C003428,2023-06-19 00:00:00,magasin,M02,achat_en_boutique,livree,,116.8,False,False,116.8,declare_verifie,True,False,False,False,False,False,UC003428,True,True
 CMD-2023-000821,C001249,2023-06-19 00:00:00,web,,point_relais,livree,,177.6,False,False,177.6,declare_verifie,True,False,False,False,False,False,UC001249,True,True
 CMD-2023-000822,C001741,2023-06-19 00:00:00,marketplace,,retrait_magasin,livree,,86.7,False,False,86.7,declare_verifie,True,False,False,False,False,False,UC001741,True,True
-CMD-2023-000823,C000694,2023-06-20 00:00:00,web,,point_relais,retournee,BIENVENUE10,443.25,False,True,,non_verifiable,False,False,False,False,False,False,UC000694,True,True
+CMD-2023-000823,C000694,2023-06-20 00:00:00,web,,point_relais,retournee,BIENVENUE10,443.25,False,True,,non_verifiable,False,False,False,False,False,False,UC000694,True,False
 CMD-2023-000824,C003063,2023-06-20 00:00:00,magasin,M06,achat_en_boutique,livree,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC003063,True,False
 CMD-2023-000825,C001704,2023-06-20 00:00:00,web,,domicile,livree,,115.8,False,False,115.8,declare_verifie,True,False,False,False,False,False,UC001704,True,True
 CMD-2023-000826,C003690,2023-06-20 00:00:00,web,,domicile,livree,,161.9,False,False,161.9,declare_verifie,True,False,False,False,False,False,UC003690,True,True
@@ -1341,7 +1341,7 @@ CMD-2023-001339,C000910,2023-11-03 19:14:00,magasin,M05,achat_en_boutique,livree
 CMD-2023-001340,C003625,2023-11-03 00:00:00,web,,domicile,livree,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003625,True,False
 CMD-2023-001341,C002867,2023-11-04 00:00:00,web,,point_relais,livree,,184.9,False,False,184.9,declare_verifie,True,False,False,False,False,False,UC002867,True,True
 CMD-2023-001342,C001158,2023-11-04 00:00:00,web,,domicile,livree,,258.7,False,False,258.7,declare_verifie,True,False,False,False,False,False,UC001158,True,True
-CMD-2023-001343,C002087,2023-11-04 00:00:00,web,,point_relais,retournee,,38.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002087,True,True
+CMD-2023-001343,C002087,2023-11-04 00:00:00,web,,point_relais,retournee,,38.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002087,True,False
 CMD-2023-001344,C002784,2023-11-05 00:00:00,magasin,M01,achat_en_boutique,livree,,311.6,False,False,311.6,declare_verifie,True,False,False,False,False,False,UC002784,True,True
 CMD-2023-001345,C000300,2023-11-05 00:00:00,magasin,M06,achat_en_boutique,annulee,,257.7,False,False,257.7,declare_verifie,True,False,False,False,False,False,UC000300,True,True
 CMD-2023-001346,C003090,2023-11-05 00:00:00,magasin,M04,achat_en_boutique,livree,,178.8,False,False,178.8,declare_verifie,True,False,False,False,False,False,UC003090,True,True
@@ -1362,7 +1362,7 @@ CMD-2023-001360,C000866,2023-11-07 00:00:00,web,,domicile,livree,,171.6,False,Fa
 CMD-2023-001361,C000048,2023-11-07 00:00:00,web,,domicile,annulee,,44.7,False,False,44.7,declare_verifie,True,False,False,False,False,False,UC000048,True,True
 CMD-2023-001362,C000497,2023-11-08 00:00:00,web,,domicile,livree,,273.7,False,False,273.7,declare_verifie,True,False,False,False,False,False,UC000497,True,True
 CMD-2023-001363,C001181,2023-11-08 00:00:00,web,,point_relais,livree,,190.7,False,False,190.7,declare_verifie,True,False,False,False,False,False,UC001181,True,True
-CMD-2023-001364,C938269,2023-11-08 23:19:00,web,,retrait_magasin,annulee,,176.8,False,False,176.8,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2023-001364,C938269,2023-11-08 23:19:00,web,,retrait_magasin,annulee,,176.8,False,False,176.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2023-001365,C002917,2023-11-09 00:00:00,magasin,M04,achat_en_boutique,livree,,41.9,False,False,41.9,declare_verifie,True,False,False,False,False,False,UC002917,True,True
 CMD-2023-001366,C000217,2023-11-09 02:36:00,web,,point_relais,livree,,107.9,False,False,107.9,declare_verifie,True,False,False,False,False,False,UC000217,True,True
 CMD-2023-001367,C001865,2023-11-09 00:00:00,magasin,M01,achat_en_boutique,livree,,108.9,False,False,108.9,declare_verifie,True,False,False,False,False,False,UC001865,True,True
@@ -1414,7 +1414,7 @@ CMD-2023-001412,C002366,2023-11-21 06:56:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2023-001413,C003308,2023-11-21 22:09:00,web,,domicile,retournee,BIENVENUE10,107.01,False,True,107.01,declare_verifie,True,False,False,False,False,False,UC003308,True,True
 CMD-2023-001414,C002679,2023-11-21 22:59:00,web,,point_relais,annulee,,187.8,False,False,187.8,declare_verifie,True,False,False,False,False,False,UC002679,True,True
 CMD-2023-001415,C000160,2023-11-22 02:20:00,web,,domicile,livree,,217.7,False,False,217.7,declare_verifie,True,False,False,False,False,False,UC000160,True,True
-CMD-2023-001416,C002185,2023-11-22 00:00:00,web,,domicile,annulee,,107.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002185,True,True
+CMD-2023-001416,C002185,2023-11-22 00:00:00,web,,domicile,annulee,,107.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002185,True,False
 CMD-2023-001417,C000185,2023-11-22 00:00:00,web,,domicile,retournee,,524.5,False,False,524.5,declare_verifie,True,False,False,False,False,False,UC000185,True,True
 CMD-2023-001418,C001507,2023-11-22 00:00:00,web,,domicile,livree,,142.8,False,False,142.8,declare_verifie,True,False,False,False,False,False,UC001507,True,True
 CMD-2023-001419,C002795,2023-11-23 01:47:00,magasin,M06,achat_en_boutique,livree,BIENVENUE10,291.33,False,True,291.33,declare_verifie,True,False,False,False,False,False,UC002795,True,True
@@ -1499,7 +1499,7 @@ CMD-2023-001497,C001645,2023-12-13 00:00:00,web,,point_relais,livree,,91.8,False
 CMD-2023-001498,C003243,2023-12-13 00:00:00,web,,domicile,livree,,367.6,False,False,367.6,declare_verifie,True,False,False,False,False,False,UC003243,True,True
 CMD-2023-001499,C003781,2023-12-13 00:00:00,web,,domicile,livree,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003781,True,False
 CMD-2023-001500,C003024,2023-12-14 00:00:00,marketplace,,domicile,livree,,198.8,False,False,198.8,declare_verifie,True,False,False,False,False,False,UC003024,True,True
-CMD-2023-001501,C001630,2023-12-14 00:00:00,web,,point_relais,annulee,,123.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001630,True,True
+CMD-2023-001501,C001630,2023-12-14 00:00:00,web,,point_relais,annulee,,123.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001630,True,False
 CMD-2023-001502,C000108,2023-12-14 00:00:00,magasin,M05,achat_en_boutique,livree,,211.6,False,False,211.6,declare_verifie,True,False,False,False,False,False,UC000108,True,True
 CMD-2023-001503,C004103,2023-12-15 00:00:00,web,,domicile,livree,,427.5,False,False,427.5,declare_verifie,True,False,False,False,False,False,UC002407,True,True
 CMD-2023-001504,C003086,2023-12-15 00:00:00,web,,domicile,livree,,144.8,False,False,144.8,declare_verifie,True,False,False,False,False,False,UC003086,True,True
@@ -1543,7 +1543,7 @@ CMD-2023-001541,C000282,2023-12-27 00:00:00,web,,point_relais,livree,,24.8,False
 CMD-2023-001542,C001801,2023-12-27 00:00:00,web,,domicile,livree,BIENVENUE10,128.61,False,True,128.61,declare_verifie,True,False,False,False,False,False,UC001801,True,True
 CMD-2023-001543,C002301,2023-12-28 00:00:00,web,,point_relais,livree,FIDELE15,239.53,False,True,239.53,declare_verifie,True,False,False,False,False,False,UC002301,True,True
 CMD-2023-001544,C000131,2023-12-28 00:00:00,web,,point_relais,livree,FIDELE15,169.83,False,True,169.83,declare_verifie,True,False,False,False,False,False,UC000131,True,True
-CMD-2023-001545,C002480,2023-12-28 00:00:00,web,,domicile,annulee,,161.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002480,True,True
+CMD-2023-001545,C002480,2023-12-28 00:00:00,web,,domicile,annulee,,161.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002480,True,False
 CMD-2023-001546,C001761,2023-12-28 00:00:00,web,,point_relais,livree,,172.7,False,False,172.7,declare_verifie,True,False,False,False,False,False,UC001761,True,True
 CMD-2023-001547,C002871,2023-12-28 00:00:00,magasin,M03,achat_en_boutique,livree,,262.8,False,False,262.8,declare_verifie,True,False,False,False,False,False,UC002871,True,True
 CMD-2023-001548,C001499,2023-12-28 00:00:00,web,,point_relais,livree,,395.7,False,False,395.7,declare_verifie,True,False,False,False,False,False,UC001499,True,True
@@ -1557,7 +1557,7 @@ CMD-2023-001555,C001611,2023-12-30 00:48:00,web,,point_relais,livree,,100.7,Fals
 CMD-2023-001556,C003795,2023-12-30 00:00:00,marketplace,,point_relais,livree,,874.3,False,False,874.3,declare_verifie,True,False,False,False,False,False,UC003795,True,True
 CMD-2023-001557,C003656,2023-12-30 00:00:00,magasin,M02,achat_en_boutique,livree,,374.5,False,False,374.5,declare_verifie,True,False,False,False,False,False,UC003656,True,True
 CMD-2023-001558,C000543,2023-12-30 00:00:00,magasin,M01,achat_en_boutique,livree,,63.9,False,False,63.9,declare_verifie,True,False,False,False,False,False,UC000543,True,True
-CMD-2023-001559,C000945,2023-12-31 13:32:00,web,,point_relais,annulee,BIENVENUE10,94.81,False,True,,non_verifiable,False,False,False,False,False,False,UC000945,True,True
+CMD-2023-001559,C000945,2023-12-31 13:32:00,web,,point_relais,annulee,BIENVENUE10,94.81,False,True,,non_verifiable,False,False,False,False,False,False,UC000945,True,False
 CMD-2023-001560,C000185,2023-12-31 00:00:00,marketplace,,point_relais,livree,,322.6,False,False,322.6,declare_verifie,True,False,False,False,False,False,UC000185,True,True
 CMD-2024-001561,C000903,2024-01-01 00:00:00,web,,domicile,livree,SOLDES20,198.24,False,True,198.24,declare_verifie,True,False,False,False,False,False,UC000903,True,True
 CMD-2024-001562,C003343,2024-01-01 00:00:00,magasin,M01,achat_en_boutique,livree,SOLDES20,84.64,False,True,84.64,declare_verifie,True,False,False,False,False,False,UC003343,True,True
@@ -1574,7 +1574,7 @@ CMD-2024-001572,C001068,2024-01-03 00:00:00,web,,domicile,livree,,192.7,False,Fa
 CMD-2024-001573,C002464,2024-01-04 00:00:00,web,,domicile,retournee,SOLDES20,120.72,False,True,120.72,declare_verifie,True,False,False,False,False,False,UC002464,True,True
 CMD-2024-001574,C000200,2024-01-04 00:00:00,web,,domicile,livree,,131.8,False,False,131.8,declare_verifie,True,False,False,False,False,False,UC000200,True,True
 CMD-2024-001575,C001659,2024-01-05 00:00:00,web,,retrait_magasin,retournee,,146.8,False,False,146.8,declare_verifie,True,False,False,False,False,False,UC001659,True,True
-CMD-2024-001576,C003067,2024-01-05 16:54:00,magasin,M06,achat_en_boutique,retournee,,156.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003067,True,True
+CMD-2024-001576,C003067,2024-01-05 16:54:00,magasin,M06,achat_en_boutique,retournee,,156.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003067,True,False
 CMD-2024-001577,C001975,2024-01-06 00:00:00,web,,domicile,livree,SOLDES20,202.16,False,True,202.16,declare_verifie,True,False,False,False,False,False,UC001975,True,True
 CMD-2024-001578,C000801,2024-01-06 00:00:00,web,,point_relais,livree,SOLDES20,163.76,False,True,163.76,declare_verifie,True,False,False,False,False,False,UC000801,True,True
 CMD-2024-001579,C000915,2024-01-06 00:00:00,web,,domicile,livree,SOLDES20,137.44,False,True,137.44,declare_verifie,True,False,False,False,False,False,UC000915,True,True
@@ -1628,7 +1628,7 @@ CMD-2024-001626,C000682,2024-01-17 00:00:00,web,,point_relais,livree,SOLDES20,88
 CMD-2024-001627,C003707,2024-01-17 00:00:00,web,,domicile,annulee,SOLDES20,142.96,False,True,142.96,corrige_x100,True,False,False,False,False,False,UC003707,True,True
 CMD-2024-001628,C002677,2024-01-17 00:00:00,marketplace,,point_relais,livree,,143.8,False,False,143.8,declare_verifie,True,False,False,False,False,False,UC002677,True,True
 CMD-2024-001629,C002946,2024-01-18 00:00:00,magasin,M03,achat_en_boutique,livree,SOLDES20,151.68,False,True,151.68,declare_verifie,True,False,False,False,False,False,UC002946,True,True
-CMD-2024-001630,C002035,2024-01-18 00:00:00,web,,domicile,annulee,,96.7,False,False,,non_verifiable,False,False,False,False,False,False,UC002035,True,True
+CMD-2024-001630,C002035,2024-01-18 00:00:00,web,,domicile,annulee,,96.7,False,False,,non_verifiable,False,False,False,False,False,False,UC002035,True,False
 CMD-2024-001631,C001399,2024-01-18 00:00:00,magasin,M02,achat_en_boutique,retournee,SOLDES20,168.64,False,True,168.64,declare_verifie,True,False,False,False,False,False,UC001399,True,True
 CMD-2024-001632,C001737,2024-01-18 00:00:00,magasin,M01,achat_en_boutique,annulee,,84.9,False,False,84.9,declare_verifie,True,False,False,False,False,False,UC001737,True,True
 CMD-2024-001633,C002783,2024-01-18 00:00:00,web,,domicile,livree,SOLDES20,20.82,False,True,20.82,declare_verifie,True,False,False,False,False,False,UC002783,True,True
@@ -1656,7 +1656,7 @@ CMD-2024-001654,C003358,2024-01-21 00:00:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2024-001655,C002730,2024-01-22 04:19:00,web,,point_relais,livree,SOLDES20,132.64,False,True,132.64,declare_verifie,True,False,False,False,False,False,UC002730,True,True
 CMD-2024-001656,C002245,2024-01-22 00:00:00,web,,retrait_magasin,livree,SOLDES20,165.36,False,True,165.36,declare_verifie,True,False,False,False,False,False,UC002245,True,True
 CMD-2024-001657,C002765,2024-01-22 04:50:00,web,,domicile,livree,,311.6,False,False,311.6,declare_verifie,True,False,False,False,False,False,UC002765,True,True
-CMD-2024-001658,C952643,2024-01-22 07:48:00,magasin,M06,achat_en_boutique,annulee,BIENVENUE10,151.83,False,True,151.83,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2024-001658,C952643,2024-01-22 07:48:00,magasin,M06,achat_en_boutique,annulee,BIENVENUE10,151.83,False,True,151.83,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2024-001659,C003434,2024-01-22 00:00:00,web,,point_relais,livree,FIDELE15,31.16,False,True,,non_verifiable,False,False,False,False,False,False,UC003434,True,False
 CMD-2024-001660,C002283,2024-01-22 00:00:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC002283,True,True
 CMD-2024-001661,C000226,2024-01-22 00:00:00,web,,domicile,livree,,132.9,False,False,132.9,declare_verifie,True,False,False,False,False,False,UC000226,True,True
@@ -1739,7 +1739,7 @@ CMD-2024-001737,C003354,2024-02-09 10:17:00,web,,point_relais,livree,,92.9,False
 CMD-2024-001738,C001437,2024-02-09 00:00:00,magasin,M04,achat_en_boutique,livree,BIENVENUE10,108.81,False,True,108.81,declare_verifie,True,False,False,False,False,False,UC001437,True,True
 CMD-2024-001739,C001092,2024-02-09 16:32:00,web,,retrait_magasin,livree,,107.9,False,False,107.9,declare_verifie,True,False,False,False,False,False,UC001092,True,True
 CMD-2024-001740,C001314,2024-02-09 00:00:00,web,,domicile,livree,,197.7,False,False,197.7,declare_verifie,True,False,False,False,False,False,UC001314,True,True
-CMD-2024-001741,C000098,2024-02-10 00:00:00,magasin,M04,achat_en_boutique,retournee,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC000098,True,True
+CMD-2024-001741,C000098,2024-02-10 00:00:00,magasin,M04,achat_en_boutique,retournee,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC000098,True,False
 CMD-2024-001742,C003885,2024-02-10 00:00:00,web,,retrait_magasin,livree,,254.7,False,False,254.7,declare_verifie,True,False,False,False,False,False,UC003885,True,True
 CMD-2024-001743,C004136,2024-02-11 04:28:00,web,,point_relais,livree,BIENVENUE10,66.01,False,True,66.01,declare_verifie,True,False,False,False,False,False,UC003258,True,True
 CMD-2024-001744,C000759,2024-02-11 00:00:00,web,,domicile,livree,,161.7,False,False,161.7,declare_verifie,True,False,False,False,False,False,UC000759,True,True
@@ -1825,7 +1825,7 @@ CMD-2024-001823,C001661,2024-02-28 00:00:00,web,,point_relais,livree,BIENVENUE10
 CMD-2024-001824,C000986,2024-02-28 00:00:00,magasin,M01,achat_en_boutique,livree,,79.9,False,False,79.9,declare_verifie,True,False,False,False,False,False,UC000986,True,True
 CMD-2024-001825,C001801,2024-02-28 00:00:00,web,,point_relais,livree,,211.8,False,False,211.8,declare_verifie,True,False,False,False,False,False,UC001801,True,True
 CMD-2024-001826,C001788,2024-02-28 00:00:00,web,,domicile,livree,,664.5,False,False,664.5,declare_verifie,True,False,False,False,False,False,UC001788,True,True
-CMD-2024-001827,C000649,2024-02-28 00:00:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000649,True,True
+CMD-2024-001827,C000649,2024-02-28 00:00:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000649,True,False
 CMD-2024-001828,C002499,2024-02-28 00:00:00,web,,domicile,livree,,130.9,False,False,130.9,declare_verifie,True,False,False,False,False,False,UC002499,True,True
 CMD-2024-001829,C000024,2024-02-28 00:00:00,web,,domicile,livree,BIENVENUE10,255.42,False,True,255.42,declare_verifie,True,False,False,False,False,False,UC000024,True,True
 CMD-2024-001830,C003393,2024-02-28 00:00:00,web,,domicile,livree,,74.7,False,False,74.7,declare_verifie,True,False,False,False,False,False,UC003393,True,True
@@ -1850,7 +1850,7 @@ CMD-2024-001848,C000579,2024-03-04 00:00:00,web,,point_relais,livree,,213.8,Fals
 CMD-2024-001849,C001437,2024-03-04 03:32:00,web,,domicile,livree,,120.9,False,False,120.9,declare_verifie,True,False,False,False,False,False,UC001437,True,True
 CMD-2024-001850,C001975,2024-03-04 00:00:00,web,,point_relais,livree,,39.8,False,False,39.8,declare_verifie,True,False,False,False,False,False,UC001975,True,True
 CMD-2024-001851,C002602,2024-03-04 00:00:00,web,,domicile,livree,,86.8,False,False,86.8,declare_verifie,True,False,False,False,False,False,UC002602,True,True
-CMD-2024-001852,C000468,2024-03-04 00:00:00,web,,domicile,annulee,FIDELE15,285.35,False,True,,non_verifiable,False,False,False,False,False,False,UC000468,True,True
+CMD-2024-001852,C000468,2024-03-04 00:00:00,web,,domicile,annulee,FIDELE15,285.35,False,True,,non_verifiable,False,False,False,False,False,False,UC000468,True,False
 CMD-2024-001853,C003262,2024-03-05 00:00:00,web,,point_relais,livree,,111.9,False,False,111.9,declare_verifie,True,False,False,False,False,False,UC003262,True,True
 CMD-2024-001854,C002792,2024-03-05 00:00:00,web,,point_relais,livree,,150.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002792,True,False
 CMD-2024-001855,C002097,2024-03-06 00:00:00,web,,retrait_magasin,livree,,107.9,False,False,107.9,declare_verifie,True,False,False,False,False,False,UC002097,True,True
@@ -2042,7 +2042,7 @@ CMD-2024-002040,C001511,2024-04-17 00:00:00,marketplace,,point_relais,livree,,49
 CMD-2024-002041,C003923,2024-04-17 00:00:00,magasin,M03,achat_en_boutique,livree,,129.8,False,False,129.8,declare_verifie,True,False,False,False,False,False,UC003923,True,True
 CMD-2024-002042,C001276,2024-04-17 00:00:00,web,,point_relais,livree,,159.8,False,False,159.8,declare_verifie,True,False,False,False,False,False,UC001276,True,True
 CMD-2024-002043,C003849,2024-04-18 00:00:00,web,,domicile,livree,,314.7,False,False,314.7,declare_verifie,True,False,False,False,False,False,UC003849,True,True
-CMD-2024-002044,C000547,2024-04-18 00:00:00,web,,point_relais,retournee,BIENVENUE10,48.91,False,True,,non_verifiable,False,False,False,False,False,False,UC000547,True,True
+CMD-2024-002044,C000547,2024-04-18 00:00:00,web,,point_relais,retournee,BIENVENUE10,48.91,False,True,,non_verifiable,False,False,False,False,False,False,UC000547,True,False
 CMD-2024-002045,C000475,2024-04-18 00:00:00,web,,point_relais,livree,,25.8,False,False,25.8,declare_verifie,True,False,False,False,False,False,UC000475,True,True
 CMD-2024-002046,C000367,2024-04-18 00:00:00,web,,retrait_magasin,livree,,58.8,False,False,58.8,declare_verifie,True,False,False,False,False,False,UC000367,True,True
 CMD-2024-002047,C003956,2024-04-19 00:00:00,web,,point_relais,livree,,51.8,False,False,51.8,declare_verifie,True,False,False,False,False,False,UC003956,True,True
@@ -2055,7 +2055,7 @@ CMD-2024-002053,C002076,2024-04-20 00:00:00,web,,retrait_magasin,livree,FIDELE15
 CMD-2024-002054,C001198,2024-04-21 00:00:00,magasin,M01,achat_en_boutique,livree,,251.7,False,False,251.7,declare_verifie,True,False,False,False,False,False,UC001198,True,True
 CMD-2024-002055,C003836,2024-04-21 12:16:00,magasin,M02,achat_en_boutique,livree,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC003836,True,False
 CMD-2024-002056,C003746,2024-04-21 14:06:00,web,,domicile,livree,,312.7,False,False,312.7,declare_verifie,True,False,False,False,False,False,UC003746,True,True
-CMD-2024-002057,C002587,2024-04-21 00:00:00,web,,point_relais,retournee,,86.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002587,True,True
+CMD-2024-002057,C002587,2024-04-21 00:00:00,web,,point_relais,retournee,,86.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002587,True,False
 CMD-2024-002058,C001359,2024-04-21 00:00:00,magasin,M01,achat_en_boutique,livree,,46.9,False,False,46.9,declare_verifie,True,False,False,False,False,False,UC001359,True,True
 CMD-2024-002059,C001797,2024-04-22 00:00:00,web,,point_relais,livree,,333.7,False,False,333.7,declare_verifie,True,False,False,False,False,False,UC001797,True,True
 CMD-2024-002060,C000465,2024-04-22 17:38:00,marketplace,,domicile,livree,BIENVENUE10,272.34,False,True,272.34,declare_verifie,True,False,False,False,False,False,UC000465,True,True
@@ -2202,7 +2202,7 @@ CMD-2024-002200,C001134,2024-05-21 00:00:00,web,,point_relais,livree,BIENVENUE10
 CMD-2024-002201,C003715,2024-05-21 00:00:00,web,,retrait_magasin,livree,,90.7,False,False,90.7,declare_verifie,True,False,False,False,False,False,UC003715,True,True
 CMD-2024-002202,C000486,2024-05-21 00:00:00,web,,domicile,livree,,120.8,False,False,120.8,declare_verifie,True,False,False,False,False,False,UC000486,True,True
 CMD-2024-002203,C003670,2024-05-21 13:55:00,magasin,M03,achat_en_boutique,livree,,177.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003670,True,False
-CMD-2024-002204,C003286,2024-05-21 19:38:00,web,,point_relais,retournee,,145.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003286,True,True
+CMD-2024-002204,C003286,2024-05-21 19:38:00,web,,point_relais,retournee,,145.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003286,True,False
 CMD-2024-002205,C003198,2024-05-22 00:00:00,web,,domicile,livree,,237.7,False,False,237.7,declare_verifie,True,False,False,False,False,False,UC003198,True,True
 CMD-2024-002206,C000642,2024-05-22 00:00:00,web,,domicile,livree,BIENVENUE10,254.34,False,True,254.34,declare_verifie,True,False,False,False,False,False,UC000642,True,True
 CMD-2024-002207,C001242,2024-05-22 21:39:00,magasin,M05,achat_en_boutique,livree,,186.8,False,False,186.8,declare_verifie,True,False,False,False,False,False,UC001242,True,True
@@ -2225,7 +2225,7 @@ CMD-2024-002223,C000892,2024-05-25 00:00:00,web,,retrait_magasin,livree,,193.8,F
 CMD-2024-002224,C001822,2024-05-25 00:00:00,web,,domicile,livree,,251.8,False,False,251.8,declare_verifie,True,False,False,False,False,False,UC001822,True,True
 CMD-2024-002225,C001510,2024-05-25 00:00:00,web,,domicile,livree,,123.9,False,False,123.9,declare_verifie,True,False,False,False,False,False,UC001510,True,True
 CMD-2024-002226,C000108,2024-05-25 00:00:00,marketplace,,domicile,livree,,204.8,False,False,204.8,declare_verifie,True,False,False,False,False,False,UC000108,True,True
-CMD-2024-002227,C002754,2024-05-26 00:00:00,magasin,M02,achat_en_boutique,retournee,FIDELE15,45.82,False,True,,non_verifiable,False,False,False,False,False,False,UC002754,True,True
+CMD-2024-002227,C002754,2024-05-26 00:00:00,magasin,M02,achat_en_boutique,retournee,FIDELE15,45.82,False,True,,non_verifiable,False,False,False,False,False,False,UC002754,True,False
 CMD-2024-002228,C002605,2024-05-26 04:59:00,web,,domicile,annulee,,92.9,False,False,92.9,declare_verifie,True,False,False,False,False,False,UC002605,True,True
 CMD-2024-002229,C002560,2024-05-26 00:00:00,web,,domicile,livree,,288.6,False,False,288.6,declare_verifie,True,False,False,False,False,False,UC002560,True,True
 CMD-2024-002230,C001640,2024-05-26 00:00:00,magasin,M02,achat_en_boutique,livree,FIDELE15,107.02,False,True,107.02,declare_verifie,True,False,False,False,False,False,UC001640,True,True
@@ -2308,7 +2308,7 @@ CMD-2024-002306,C000190,2024-06-11 00:00:00,web,,point_relais,livree,,91.9,False
 CMD-2024-002307,C001901,2024-06-11 00:00:00,web,,domicile,livree,,238.7,False,False,238.7,declare_verifie,True,False,False,False,False,False,UC001901,True,True
 CMD-2024-002308,C001389,2024-06-11 00:00:00,web,,point_relais,livree,,320.7,False,False,,non_verifiable,False,False,False,False,True,False,UC001389,True,False
 CMD-2024-002309,C001474,2024-06-12 00:00:00,web,,point_relais,livree,,289.6,False,False,289.6,declare_verifie,True,False,False,False,False,False,UC001474,True,True
-CMD-2024-002310,C002830,2024-06-12 00:00:00,web,,domicile,retournee,,418.7,False,False,,non_verifiable,False,False,False,False,False,False,UC002830,True,True
+CMD-2024-002310,C002830,2024-06-12 00:00:00,web,,domicile,retournee,,418.7,False,False,,non_verifiable,False,False,False,False,False,False,UC002830,True,False
 CMD-2024-002311,C003221,2024-06-12 00:00:00,web,,point_relais,livree,,186.8,False,False,186.8,declare_verifie,True,False,False,False,False,False,UC003221,True,True
 CMD-2024-002312,C003567,2024-06-13 00:56:00,marketplace,,point_relais,livree,,113.9,False,False,113.9,declare_verifie,True,False,False,False,False,False,UC003567,True,True
 CMD-2024-002313,C000685,2024-06-13 00:00:00,magasin,M03,achat_en_boutique,livree,ETE30,59.43,False,True,59.43,declare_verifie,True,False,False,False,False,False,UC000685,True,True
@@ -2387,7 +2387,7 @@ CMD-2024-002385,C000811,2024-06-27 15:59:00,web,,domicile,livree,,102.9,False,Fa
 CMD-2024-002386,C003968,2024-06-27 00:00:00,web,,point_relais,annulee,BIENVENUE10,131.31,False,True,131.31,declare_verifie,True,False,False,False,False,False,UC003968,True,True
 CMD-2024-002387,C003281,2024-06-27 00:00:00,web,,point_relais,livree,,99.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003281,True,False
 CMD-2024-002388,C002847,2024-06-28 00:00:00,magasin,M02,achat_en_boutique,livree,,223.8,False,False,223.8,declare_verifie,True,False,False,False,False,False,UC002847,True,True
-CMD-2024-002389,,2024-06-28 00:00:00,web,,domicile,annulee,,278.8,False,False,278.8,reconstitue,True,True,False,False,False,False,,False,True
+CMD-2024-002389,,2024-06-28 00:00:00,web,,domicile,annulee,,278.8,False,False,278.8,reconstitue,True,True,False,False,False,False,,False,False
 CMD-2024-002390,C001092,2024-06-28 00:00:00,magasin,M06,achat_en_boutique,livree,,279.7,False,False,279.7,declare_verifie,True,False,False,False,False,False,UC001092,True,True
 CMD-2024-002391,C003576,2024-06-29 00:00:00,web,,domicile,livree,,79.8,False,False,79.8,declare_verifie,True,False,False,False,False,False,UC003576,True,True
 CMD-2024-002392,C003262,2024-06-29 00:00:00,web,,domicile,livree,,236.7,False,False,236.7,declare_verifie,True,False,False,False,False,False,UC003262,True,True
@@ -2434,7 +2434,7 @@ CMD-2024-002432,C003777,2024-07-06 00:00:00,magasin,M04,achat_en_boutique,livree
 CMD-2024-002433,C001455,2024-07-06 00:00:00,web,,domicile,livree,,59.8,False,False,59.8,declare_verifie,True,False,False,False,False,False,UC001455,True,True
 CMD-2024-002434,C003194,2024-07-06 03:25:00,marketplace,,domicile,livree,SOLDES20,42.42,False,True,42.42,declare_verifie,True,False,False,False,False,False,UC003194,True,True
 CMD-2024-002435,C002740,2024-07-06 00:00:00,marketplace,,point_relais,livree,,185.8,False,False,185.8,declare_verifie,True,False,False,False,False,False,UC002740,True,True
-CMD-2024-002436,C002008,2024-07-06 12:04:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002008,True,True
+CMD-2024-002436,C002008,2024-07-06 12:04:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002008,True,False
 CMD-2024-002437,C000395,2024-07-06 17:33:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC000395,True,True
 CMD-2024-002438,C002062,2024-07-06 00:00:00,marketplace,,domicile,livree,,181.8,False,False,181.8,declare_verifie,True,False,False,False,False,False,UC002062,True,True
 CMD-2024-002439,C002591,2024-07-07 00:00:00,web,,domicile,livree,,93.9,False,False,93.9,declare_verifie,True,False,False,False,False,False,UC002591,True,True
@@ -2506,13 +2506,13 @@ CMD-2024-002504,C003916,2024-07-19 11:41:00,web,,domicile,livree,BIENVENUE10,95.
 CMD-2024-002505,C002064,2024-07-19 00:00:00,web,,domicile,livree,,86.8,False,False,86.8,declare_verifie,True,False,False,False,False,False,UC002064,True,True
 CMD-2024-002506,C002760,2024-07-19 00:00:00,web,,point_relais,livree,,141.9,False,False,141.9,declare_verifie,True,False,False,False,False,False,UC002760,True,True
 CMD-2024-002507,C001539,2024-07-19 22:14:00,magasin,M06,achat_en_boutique,livree,SOLDES20,66.24,False,True,66.24,declare_verifie,True,False,False,False,False,False,UC001539,True,True
-CMD-2024-002508,C001353,2024-07-20 04:05:00,magasin,M05,achat_en_boutique,retournee,SOLDES20,84.72,False,True,,non_verifiable,False,False,False,False,False,False,UC001353,True,True
+CMD-2024-002508,C001353,2024-07-20 04:05:00,magasin,M05,achat_en_boutique,retournee,SOLDES20,84.72,False,True,,non_verifiable,False,False,False,False,False,False,UC001353,True,False
 CMD-2024-002509,C000749,2024-07-20 00:00:00,web,,point_relais,livree,BIENVENUE10,156.42,False,True,156.42,declare_verifie,True,False,False,False,False,False,UC000749,True,True
 CMD-2024-002510,C000726,2024-07-20 00:00:00,magasin,M04,achat_en_boutique,livree,SOLDES20,83.12,False,True,83.12,declare_verifie,True,False,False,False,False,False,UC000726,True,True
 CMD-2024-002511,C000089,2024-07-20 00:00:00,marketplace,,point_relais,annulee,,47.8,False,False,47.8,declare_verifie,True,False,False,False,False,False,UC000089,True,True
 CMD-2024-002512,C000250,2024-07-20 00:00:00,web,,domicile,livree,SOLDES20,91.94,False,True,91.94,declare_verifie,True,False,False,False,False,False,UC000250,True,True
 CMD-2024-002513,C003626,2024-07-20 00:00:00,web,,domicile,livree,SOLDES20,49.62,False,True,49.62,declare_verifie,True,False,False,False,False,False,UC003626,True,True
-CMD-2024-002514,C992561,2024-07-21 00:00:00,web,,retrait_magasin,annulee,BIENVENUE10,89.41,False,True,89.41,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2024-002514,C992561,2024-07-21 00:00:00,web,,retrait_magasin,annulee,BIENVENUE10,89.41,False,True,89.41,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2024-002515,C002460,2024-07-21 02:52:00,web,,domicile,livree,,90.8,False,False,90.8,declare_verifie,True,False,False,False,False,False,UC002460,True,True
 CMD-2024-002516,C000924,2024-07-21 05:07:00,magasin,M06,achat_en_boutique,livree,FIDELE15,138.38,False,True,138.38,declare_verifie,True,False,False,False,False,False,UC000924,True,True
 CMD-2024-002517,C001359,2024-07-21 00:00:00,magasin,M05,achat_en_boutique,livree,SOLDES20,154.24,False,True,154.24,declare_verifie,True,False,False,False,False,False,UC001359,True,True
@@ -2542,7 +2542,7 @@ CMD-2024-002540,C001932,2024-07-26 00:00:00,web,,point_relais,annulee,,62.8,Fals
 CMD-2024-002541,C002581,2024-07-27 00:52:00,web,,domicile,livree,,199.7,False,False,199.7,declare_verifie,True,False,False,False,False,False,UC002581,True,True
 CMD-2024-002542,C002349,2024-07-27 00:00:00,web,,domicile,livree,,171.8,False,False,171.8,declare_verifie,True,False,False,False,False,False,UC002349,True,True
 CMD-2024-002543,C000130,2024-07-27 00:00:00,magasin,M03,achat_en_boutique,livree,SOLDES20,168.48,False,True,168.48,declare_verifie,True,False,False,False,False,False,UC000130,True,True
-CMD-2024-002544,C003790,2024-07-27 06:18:00,web,,domicile,retournee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,True,False,UC003790,True,True
+CMD-2024-002544,C003790,2024-07-27 06:18:00,web,,domicile,retournee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,True,False,UC003790,True,False
 CMD-2024-002545,C002094,2024-07-27 00:00:00,web,,domicile,livree,SOLDES20,149.44,False,True,149.44,declare_verifie,True,False,False,False,False,False,UC002094,True,True
 CMD-2024-002546,C003335,2024-07-27 00:00:00,magasin,M05,achat_en_boutique,annulee,,165.8,False,False,165.8,declare_verifie,True,False,False,False,False,False,UC003335,True,True
 CMD-2024-002547,C003909,2024-07-27 00:00:00,web,,domicile,livree,,24.8,False,False,24.8,declare_verifie,True,False,False,False,False,False,UC003909,True,True
@@ -2634,7 +2634,7 @@ CMD-2024-002632,C003916,2024-08-12 03:57:00,web,,point_relais,livree,,132.8,Fals
 CMD-2024-002633,C000934,2024-08-12 00:00:00,marketplace,,domicile,retournee,,233.8,False,False,233.8,declare_verifie,True,False,False,False,False,False,UC000934,True,True
 CMD-2024-002634,C003930,2024-08-12 00:00:00,marketplace,,domicile,livree,,709.5,False,False,709.5,declare_verifie,True,False,False,False,False,False,UC003930,True,True
 CMD-2024-002635,C001141,2024-08-12 00:00:00,marketplace,,domicile,annulee,,202.8,False,False,202.8,declare_verifie,True,False,False,False,False,False,UC001141,True,True
-CMD-2024-002636,C003310,2024-08-12 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003310,True,True
+CMD-2024-002636,C003310,2024-08-12 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003310,True,False
 CMD-2024-002637,C001780,2024-08-12 00:00:00,magasin,M03,achat_en_boutique,livree,,458.6,False,False,458.6,declare_verifie,True,False,False,False,False,False,UC001780,True,True
 CMD-2024-002638,C003364,2024-08-12 00:00:00,web,,domicile,livree,,325.7,False,False,325.7,declare_verifie,True,False,False,False,False,False,UC003364,True,True
 CMD-2024-002639,C001474,2024-08-12 00:00:00,magasin,M01,achat_en_boutique,annulee,,169.8,False,False,169.8,declare_verifie,True,False,False,False,False,False,UC001474,True,True
@@ -2653,7 +2653,7 @@ CMD-2024-002651,C001453,2024-08-14 00:00:00,web,,domicile,livree,,214.8,False,Fa
 CMD-2024-002652,C003639,2024-08-14 00:00:00,magasin,M05,achat_en_boutique,livree,BIENVENUE10,289.53,False,True,289.53,declare_verifie,True,False,False,False,False,False,UC003639,True,True
 CMD-2024-002653,C000923,2024-08-15 08:03:00,web,,point_relais,livree,,125.9,False,False,125.9,declare_verifie,True,False,False,False,False,False,UC000923,True,True
 CMD-2024-002654,C000892,2024-08-15 00:00:00,web,,point_relais,livree,,135.9,False,False,135.9,declare_verifie,True,False,False,False,False,False,UC000892,True,True
-CMD-2024-002655,C978520,2024-08-15 00:00:00,web,,domicile,retournee,BIENVENUE10,23.71,False,True,23.71,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2024-002655,C978520,2024-08-15 00:00:00,web,,domicile,retournee,BIENVENUE10,23.71,False,True,23.71,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2024-002656,C000696,2024-08-15 00:00:00,magasin,M01,achat_en_boutique,livree,,84.9,False,False,84.9,declare_verifie,True,False,False,False,False,False,UC000696,True,True
 CMD-2024-002657,C000713,2024-08-16 01:55:00,web,,domicile,livree,,116.8,False,False,116.8,declare_verifie,True,False,False,False,False,False,UC000713,True,True
 CMD-2024-002658,C000970,2024-08-16 00:00:00,marketplace,,domicile,livree,,308.7,False,False,308.7,declare_verifie,True,False,False,False,False,False,UC000970,True,True
@@ -2860,7 +2860,7 @@ CMD-2024-002858,C001975,2024-09-17 00:00:00,web,,point_relais,livree,,42.8,False
 CMD-2024-002859,C000928,2024-09-18 00:00:00,magasin,M01,achat_en_boutique,livree,,329.7,False,False,329.7,reconstitue,True,False,False,False,False,False,UC000928,True,True
 CMD-2024-002860,C002910,2024-09-18 00:00:00,web,,domicile,livree,,46.7,False,False,46.7,declare_verifie,True,False,False,False,False,False,UC002910,True,True
 CMD-2024-002861,C960639,2024-09-18 00:00:00,web,,domicile,livree,,91.9,False,False,91.9,declare_verifie,True,False,True,False,False,False,,False,False
-CMD-2024-002862,C001411,2024-09-18 00:00:00,web,,domicile,annulee,FIDELE15,303.2,False,True,,non_verifiable,False,False,False,False,False,False,UC001411,True,True
+CMD-2024-002862,C001411,2024-09-18 00:00:00,web,,domicile,annulee,FIDELE15,303.2,False,True,,non_verifiable,False,False,False,False,False,False,UC001411,True,False
 CMD-2024-002863,C000238,2024-09-18 00:00:00,web,,domicile,livree,,55.8,False,False,55.8,declare_verifie,True,False,False,False,False,False,UC000238,True,True
 CMD-2024-002864,C002190,2027-07-10 00:00:00,web,,domicile,livree,,111.9,True,False,111.9,declare_verifie,True,False,False,False,False,False,UC002190,True,False
 CMD-2024-002865,C000751,2024-09-19 00:54:00,web,,point_relais,livree,,123.8,False,False,123.8,declare_verifie,True,False,False,False,False,False,UC000751,True,True
@@ -2914,7 +2914,7 @@ CMD-2024-002912,C003015,2024-09-26 21:43:00,web,,domicile,livree,BIENVENUE10,188
 CMD-2024-002913,C000777,2024-09-27 01:50:00,marketplace,,point_relais,livree,BIENVENUE10,112.41,False,True,112.41,declare_verifie,True,False,False,False,False,False,UC000777,True,True
 CMD-2024-002914,C002661,2024-09-27 00:00:00,web,,domicile,livree,FIDELE15,313.4,False,True,313.4,declare_verifie,True,False,False,False,False,False,UC002661,True,True
 CMD-2024-002915,C001830,2024-09-27 00:00:00,web,,point_relais,livree,,361.6,False,False,361.6,declare_verifie,True,False,False,False,False,False,UC001830,True,True
-CMD-2024-002916,C003742,2024-09-27 13:21:00,web,,retrait_magasin,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003742,True,True
+CMD-2024-002916,C003742,2024-09-27 13:21:00,web,,retrait_magasin,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003742,True,False
 CMD-2024-002917,C003576,2024-09-27 00:00:00,web,,domicile,livree,,182.8,False,False,182.8,declare_verifie,True,False,False,False,False,False,UC003576,True,True
 CMD-2024-002918,C002411,2024-09-28 00:00:00,marketplace,,domicile,livree,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002411,True,False
 CMD-2024-002919,C002916,2024-09-28 00:00:00,web,,retrait_magasin,livree,,201.7,False,False,201.7,declare_verifie,True,False,False,False,False,False,UC002916,True,True
@@ -2980,7 +2980,7 @@ CMD-2024-002978,C002661,2024-10-06 00:00:00,web,,point_relais,livree,,188.8,Fals
 CMD-2024-002979,C003205,2024-10-07 00:00:00,magasin,M02,achat_en_boutique,livree,,436.5,False,False,436.5,declare_verifie,True,False,False,False,False,False,UC003205,True,True
 CMD-2024-002980,C001017,2024-10-07 00:00:00,web,,point_relais,livree,,202.8,False,False,202.8,declare_verifie,True,False,False,False,False,False,UC001017,True,True
 CMD-2024-002981,C003069,2024-10-07 00:00:00,web,,domicile,livree,,310.6,False,False,310.6,declare_verifie,True,False,False,False,False,False,UC003069,True,True
-CMD-2024-002982,C000427,2024-10-09 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000427,True,True
+CMD-2024-002982,C000427,2024-10-09 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000427,True,False
 CMD-2024-002983,C000267,2024-10-09 03:25:00,web,,point_relais,livree,FIDELE15,22.66,False,True,22.66,declare_verifie,True,False,False,False,False,False,UC000267,True,True
 CMD-2024-002984,C001092,2024-10-09 00:00:00,magasin,M01,achat_en_boutique,livree,,203.7,False,False,203.7,declare_verifie,True,False,False,False,False,False,UC001092,True,True
 CMD-2024-002985,C000859,2024-10-09 17:25:00,marketplace,,point_relais,livree,,26.8,False,False,26.8,declare_verifie,True,False,False,False,False,False,UC000859,True,True
@@ -3039,7 +3039,7 @@ CMD-2024-003037,C000582,2024-10-17 00:00:00,web,,domicile,livree,BIENVENUE10,241
 CMD-2024-003038,C000801,2024-10-17 00:00:00,web,,retrait_magasin,livree,,161.9,False,False,161.9,declare_verifie,True,False,False,False,False,False,UC000801,True,True
 CMD-2024-003039,C000117,2024-10-17 00:00:00,web,,point_relais,annulee,BIENVENUE10,465.84,False,True,465.84,declare_verifie,True,False,False,False,False,False,UC000117,True,True
 CMD-2024-003040,C003764,2024-10-17 00:00:00,web,,domicile,livree,,540.5,False,False,540.5,declare_verifie,True,False,False,False,False,False,UC003764,True,True
-CMD-2024-003041,C000788,2024-10-17 00:00:00,web,,domicile,annulee,,166.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000788,True,True
+CMD-2024-003041,C000788,2024-10-17 00:00:00,web,,domicile,annulee,,166.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000788,True,False
 CMD-2024-003042,C003359,2024-10-17 00:00:00,magasin,M04,achat_en_boutique,livree,BIENVENUE10,167.22,False,True,,non_verifiable,False,False,False,False,False,False,UC003359,True,False
 CMD-2024-003043,C002072,2024-10-18 00:00:00,magasin,M03,achat_en_boutique,retournee,,256.6,False,False,256.6,declare_verifie,True,False,False,False,False,False,UC002072,True,True
 CMD-2024-003044,C003549,2024-10-18 00:00:00,web,,domicile,livree,,79.8,False,False,79.8,declare_verifie,True,False,False,False,False,False,UC003549,True,True
@@ -3097,7 +3097,7 @@ CMD-2024-003095,C001543,2024-10-25 00:00:00,web,,point_relais,livree,,39.8,False
 CMD-2024-003096,C001204,2024-10-25 00:00:00,magasin,M04,achat_en_boutique,livree,,343.6,False,False,343.6,declare_verifie,True,False,False,False,False,False,UC001204,True,True
 CMD-2024-003097,C001018,2024-10-26 00:00:00,web,,domicile,livree,,25.8,False,False,25.8,declare_verifie,True,False,False,False,False,False,UC001018,True,True
 CMD-2024-003098,C002854,2024-10-26 00:00:00,magasin,M01,achat_en_boutique,livree,,189.7,False,False,189.7,declare_verifie,True,False,False,False,False,False,UC002854,True,True
-CMD-2024-003099,C000061,2024-10-26 00:00:00,web,,domicile,retournee,,229.7,False,False,,non_verifiable,False,False,False,False,True,False,UC000061,True,True
+CMD-2024-003099,C000061,2024-10-26 00:00:00,web,,domicile,retournee,,229.7,False,False,,non_verifiable,False,False,False,False,True,False,UC000061,True,False
 CMD-2024-003100,C000407,2024-10-26 00:00:00,web,,point_relais,livree,,39.8,False,False,39.8,declare_verifie,True,False,False,False,False,False,UC000407,True,True
 CMD-2024-003101,C002813,2024-10-26 00:00:00,marketplace,,retrait_magasin,livree,,266.8,False,False,266.8,declare_verifie,True,False,False,False,False,False,UC002813,True,True
 CMD-2024-003102,C003057,2024-10-26 00:00:00,web,,domicile,livree,,131.9,False,False,131.9,declare_verifie,True,False,False,False,False,False,UC003057,True,True
@@ -3136,7 +3136,7 @@ CMD-2024-003134,C000694,2024-10-31 00:00:00,web,,point_relais,livree,,150.6,Fals
 CMD-2024-003135,C001465,2024-11-01 00:00:00,web,,retrait_magasin,livree,,174.8,False,False,174.8,declare_verifie,True,False,False,False,False,False,UC001465,True,True
 CMD-2024-003136,C000973,2024-11-01 00:00:00,web,,domicile,livree,BIENVENUE10,138.42,False,True,138.42,declare_verifie,True,False,False,False,False,False,UC000973,True,True
 CMD-2024-003137,C001201,2024-11-01 00:00:00,web,,domicile,retournee,,93.9,False,False,93.9,declare_verifie,True,False,False,False,False,False,UC001201,True,True
-CMD-2024-003138,C002082,2024-11-01 00:00:00,web,,domicile,retournee,,,False,False,,non_verifiable,False,False,False,False,False,False,UC002082,True,True
+CMD-2024-003138,C002082,2024-11-01 00:00:00,web,,domicile,retournee,,,False,False,,non_verifiable,False,False,False,False,False,False,UC002082,True,False
 CMD-2024-003139,C002010,2024-11-01 00:00:00,web,,domicile,livree,,102.9,False,False,102.9,declare_verifie,True,False,False,False,False,False,UC002010,True,True
 CMD-2024-003140,C000647,2024-11-01 00:00:00,magasin,M05,achat_en_boutique,livree,,104.8,False,False,104.8,declare_verifie,True,False,False,False,False,False,UC000647,True,True
 CMD-2024-003141,C002567,2024-11-02 00:00:00,marketplace,,domicile,livree,,247.8,False,False,247.8,declare_verifie,True,False,False,False,False,False,UC002567,True,True
@@ -3195,13 +3195,13 @@ CMD-2024-003193,C001886,2024-11-11 00:00:00,magasin,M01,achat_en_boutique,livree
 CMD-2024-003194,C003746,2024-11-12 03:23:00,magasin,M04,achat_en_boutique,livree,,152.8,False,False,152.8,declare_verifie,True,False,False,False,False,False,UC003746,True,True
 CMD-2024-003195,C000713,2024-11-12 00:00:00,web,,domicile,retournee,,411.6,False,False,411.6,declare_verifie,True,False,False,False,False,False,UC000713,True,True
 CMD-2024-003196,C002303,2024-11-12 00:00:00,marketplace,,domicile,livree,BIENVENUE10,129.42,False,True,129.42,declare_verifie,True,False,False,False,False,False,UC002303,True,True
-CMD-2024-003197,C003065,2024-11-12 00:00:00,web,,retrait_magasin,retournee,,118.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003065,True,True
+CMD-2024-003197,C003065,2024-11-12 00:00:00,web,,retrait_magasin,retournee,,118.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003065,True,False
 CMD-2024-003198,C001094,2024-11-12 00:00:00,magasin,M06,achat_en_boutique,retournee,FIDELE15,146.03,False,True,146.03,declare_verifie,True,False,False,False,False,False,UC001094,True,True
 CMD-2024-003199,C003588,2024-11-12 23:15:00,magasin,M05,achat_en_boutique,livree,,54.9,False,False,54.9,reconstitue,True,False,False,False,False,False,UC003588,True,True
 CMD-2024-003200,C000018,2024-11-13 00:00:00,web,,domicile,livree,,79.8,False,False,79.8,corrige_signe,True,False,False,False,False,False,UC000018,True,True
 CMD-2024-003201,C000920,2024-11-13 08:40:00,magasin,M01,achat_en_boutique,livree,,68.8,False,False,68.8,declare_verifie,True,False,False,False,False,False,UC000920,True,True
 CMD-2024-003202,C001561,2024-11-13 00:00:00,marketplace,,point_relais,livree,BIENVENUE10,128.52,False,True,128.52,declare_verifie,True,False,False,False,False,False,UC001561,True,True
-CMD-2024-003203,C003634,2024-11-13 00:00:00,web,,point_relais,annulee,,354.5,False,False,,non_verifiable,False,False,False,False,False,False,UC003634,True,True
+CMD-2024-003203,C003634,2024-11-13 00:00:00,web,,point_relais,annulee,,354.5,False,False,,non_verifiable,False,False,False,False,False,False,UC003634,True,False
 CMD-2024-003204,C000406,2024-11-13 00:00:00,web,,domicile,livree,,145.9,False,False,,non_verifiable,False,False,False,False,True,False,UC000406,True,False
 CMD-2024-003205,C003415,2024-11-13 16:45:00,web,,retrait_magasin,retournee,,156.9,False,False,156.9,declare_verifie,True,False,False,False,False,False,UC003415,True,True
 CMD-2024-003206,C001202,2024-11-13 00:00:00,magasin,M02,achat_en_boutique,livree,BIENVENUE10,100.71,False,True,100.71,declare_verifie,True,False,False,False,False,False,UC001202,True,True
@@ -3240,7 +3240,7 @@ CMD-2024-003238,C003659,2024-11-19 00:00:00,magasin,M04,achat_en_boutique,livree
 CMD-2024-003239,C002171,2024-11-19 00:00:00,marketplace,,point_relais,livree,,80.7,False,False,80.7,declare_verifie,True,False,False,False,False,False,UC002171,True,True
 CMD-2024-003240,C000103,2024-11-20 04:01:00,web,,domicile,livree,BIENVENUE10,95.31,False,True,95.31,declare_verifie,True,False,False,False,False,False,UC000103,True,True
 CMD-2024-003241,C000284,2024-11-20 00:00:00,magasin,M03,achat_en_boutique,livree,,147.9,False,False,147.9,declare_verifie,True,False,False,False,False,False,UC000284,True,True
-CMD-2024-003242,,2024-11-20 00:00:00,web,,point_relais,annulee,BIENVENUE10,184.32,False,True,184.32,declare_verifie,True,True,False,False,False,False,,False,True
+CMD-2024-003242,,2024-11-20 00:00:00,web,,point_relais,annulee,BIENVENUE10,184.32,False,True,184.32,declare_verifie,True,True,False,False,False,False,,False,False
 CMD-2024-003243,C001548,2024-11-21 00:00:00,web,,point_relais,livree,,59.8,False,False,59.8,declare_verifie,True,False,False,False,False,False,UC001548,True,True
 CMD-2024-003244,C003015,2024-11-21 09:34:00,web,,domicile,livree,FIDELE15,107.78,False,True,107.78,declare_verifie,True,False,False,False,False,False,UC003015,True,True
 CMD-2024-003245,C003685,2024-11-21 13:58:00,web,,domicile,livree,BIENVENUE10,88.51,False,True,88.51,declare_verifie,True,False,False,False,False,False,UC003685,True,True
@@ -3533,7 +3533,7 @@ CMD-2025-003531,C001473,2025-01-06 00:00:00,magasin,M06,achat_en_boutique,livree
 CMD-2025-003532,C002119,2025-01-06 15:48:00,web,,retrait_magasin,livree,BIENVENUE10,219.42,False,True,219.42,declare_verifie,True,False,False,False,False,False,UC002119,True,True
 CMD-2025-003533,C003192,2025-01-06 16:05:00,web,,domicile,livree,BIENVENUE10,158.22,False,True,158.22,corrige_signe,True,False,False,False,False,False,UC003192,True,True
 CMD-2025-003534,C001245,2025-01-06 00:00:00,marketplace,,point_relais,livree,,116.9,False,False,116.9,declare_verifie,True,False,False,False,False,False,UC001245,True,True
-CMD-2025-003535,C964342,2025-01-07 00:00:00,marketplace,,domicile,retournee,BIENVENUE10,175.32,False,True,175.32,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-003535,C964342,2025-01-07 00:00:00,marketplace,,domicile,retournee,BIENVENUE10,175.32,False,True,175.32,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-003536,C003167,2025-01-07 00:00:00,marketplace,,point_relais,livree,,86.8,False,False,86.8,declare_verifie,True,False,False,False,False,False,UC003167,True,True
 CMD-2025-003537,C000799,2025-01-07 00:00:00,web,,point_relais,livree,SOLDES20,161.44,False,True,161.44,declare_verifie,True,False,False,False,False,False,UC000799,True,True
 CMD-2025-003538,C003835,2025-01-07 17:14:00,web,,point_relais,livree,SOLDES20,126.24,False,True,126.24,declare_verifie,True,False,False,False,False,False,UC003835,True,True
@@ -3635,7 +3635,7 @@ CMD-2025-003633,C002396,2025-01-21 00:00:00,web,,domicile,livree,,84.8,False,Fal
 CMD-2025-003634,C001382,2025-01-21 00:00:00,web,,domicile,livree,,156.7,False,False,156.7,declare_verifie,True,False,False,False,False,False,UC001382,True,True
 CMD-2025-003635,C000309,2025-01-21 00:00:00,magasin,M01,achat_en_boutique,livree,FIDELE15,270.98,False,True,270.98,declare_verifie,True,False,False,False,False,False,UC000309,True,True
 CMD-2025-003636,C002562,2025-01-21 00:00:00,magasin,M06,achat_en_boutique,annulee,,343.6,False,False,343.6,declare_verifie,True,False,False,False,False,False,UC002562,True,True
-CMD-2025-003637,C003015,2025-01-22 00:00:00,web,,domicile,annulee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,False,False,UC003015,True,True
+CMD-2025-003637,C003015,2025-01-22 00:00:00,web,,domicile,annulee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,False,False,UC003015,True,False
 CMD-2025-003638,C001369,2025-01-22 00:00:00,web,,point_relais,livree,,86.8,False,False,86.8,declare_verifie,True,False,False,False,False,False,UC001369,True,True
 CMD-2025-003639,C003950,2025-01-22 00:00:00,web,,domicile,livree,,375.6,False,False,375.6,declare_verifie,True,False,False,False,False,False,UC003950,True,True
 CMD-2025-003640,C002050,2025-01-22 20:38:00,web,,domicile,livree,SOLDES20,68.02,False,True,,non_verifiable,False,False,False,False,False,False,UC002050,True,False
@@ -3840,7 +3840,7 @@ CMD-2025-003838,C001314,2025-02-22 00:00:00,magasin,M06,achat_en_boutique,livree
 CMD-2025-003839,C003424,2025-02-22 00:00:00,web,,domicile,livree,,38.8,False,False,38.8,declare_verifie,True,False,False,False,False,False,UC003424,True,True
 CMD-2025-003840,C002993,2025-02-22 00:00:00,web,,point_relais,livree,,637.3,False,False,637.3,declare_verifie,True,False,False,False,False,False,UC002993,True,True
 CMD-2025-003841,C002425,2025-02-22 00:00:00,web,,point_relais,livree,,138.9,False,False,138.9,declare_verifie,True,False,False,False,False,False,UC002425,True,True
-CMD-2025-003842,C000950,2025-02-22 00:00:00,web,,domicile,annulee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000950,True,True
+CMD-2025-003842,C000950,2025-02-22 00:00:00,web,,domicile,annulee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000950,True,False
 CMD-2025-003843,C003021,2025-02-22 00:00:00,web,,retrait_magasin,livree,,35.8,False,False,35.8,declare_verifie,True,False,False,False,False,False,UC003021,True,True
 CMD-2025-003844,C002625,2025-02-23 00:36:00,magasin,M05,achat_en_boutique,livree,BIENVENUE10,50.31,False,True,50.31,declare_verifie,True,False,False,False,False,False,UC002625,True,True
 CMD-2025-003845,C003630,2025-02-23 00:00:00,web,,domicile,livree,,167.8,False,False,167.8,declare_verifie,True,False,False,False,False,False,UC003630,True,True
@@ -3865,7 +3865,7 @@ CMD-2025-003863,C000011,2025-02-25 00:00:00,web,,point_relais,livree,BIENVENUE10
 CMD-2025-003864,C002130,2025-02-26 00:00:00,web,,domicile,livree,,53.8,False,False,53.8,declare_verifie,True,False,False,False,False,False,UC002130,True,True
 CMD-2025-003865,C003950,2025-02-26 00:00:00,magasin,M01,achat_en_boutique,livree,,41.9,False,False,41.9,declare_verifie,True,False,False,False,False,False,UC003950,True,True
 CMD-2025-003866,C000648,2025-02-26 00:00:00,magasin,M01,achat_en_boutique,livree,BIENVENUE10,131.22,False,True,131.22,declare_verifie,True,False,False,False,False,False,UC000648,True,True
-CMD-2025-003867,C001088,2025-02-26 17:28:00,magasin,M05,achat_en_boutique,annulee,,102.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001088,True,True
+CMD-2025-003867,C001088,2025-02-26 17:28:00,magasin,M05,achat_en_boutique,annulee,,102.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001088,True,False
 CMD-2025-003868,C002034,2025-02-26 00:00:00,web,,domicile,livree,,42.8,False,False,42.8,declare_verifie,True,False,False,False,False,False,UC002034,True,True
 CMD-2025-003869,C001846,2025-02-26 00:00:00,magasin,M04,achat_en_boutique,livree,BIENVENUE10,173.43,False,True,173.43,declare_verifie,True,False,False,False,False,False,UC001846,True,True
 CMD-2025-003870,C000228,2025-02-27 00:00:00,web,,point_relais,livree,,322.7,False,False,322.7,declare_verifie,True,False,False,False,False,False,UC000228,True,True
@@ -3892,7 +3892,7 @@ CMD-2025-003890,C003499,2025-03-02 00:00:00,magasin,M02,achat_en_boutique,livree
 CMD-2025-003891,C000267,2025-03-02 00:00:00,web,,domicile,livree,,218.7,False,False,218.7,declare_verifie,True,False,False,False,False,False,UC000267,True,True
 CMD-2025-003892,C002855,2025-03-02 00:00:00,marketplace,,domicile,livree,,273.8,False,False,273.8,declare_verifie,True,False,False,False,False,False,UC002855,True,True
 CMD-2025-003893,C003463,2025-03-02 00:00:00,magasin,M02,achat_en_boutique,livree,,304.7,False,False,304.7,declare_verifie,True,False,False,False,False,False,UC003463,True,True
-CMD-2025-003894,C001553,2027-08-12 00:00:00,web,,domicile,annulee,,73.7,True,False,73.7,declare_verifie,True,False,False,False,False,False,UC001553,True,True
+CMD-2025-003894,C001553,2027-08-12 00:00:00,web,,domicile,annulee,,73.7,True,False,73.7,declare_verifie,True,False,False,False,False,False,UC001553,True,False
 CMD-2025-003895,C001673,2025-03-03 00:00:00,web,,domicile,livree,,149.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001673,True,False
 CMD-2025-003896,C000261,2025-03-03 00:00:00,magasin,M06,achat_en_boutique,livree,,85.8,False,False,85.8,declare_verifie,True,False,False,False,False,False,UC000261,True,True
 CMD-2025-003897,C003561,2025-03-03 00:00:00,marketplace,,domicile,livree,,111.8,False,False,111.8,declare_verifie,True,False,False,False,False,False,UC003561,True,True
@@ -3987,7 +3987,7 @@ CMD-2025-003985,C001990,2025-03-16 00:00:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2025-003986,C000375,2025-03-16 00:00:00,web,,point_relais,livree,,149.8,False,False,149.8,declare_verifie,True,False,False,False,False,False,UC000375,True,True
 CMD-2025-003987,C002662,2025-03-16 00:00:00,web,,domicile,livree,,370.6,False,False,370.6,declare_verifie,True,False,False,False,False,False,UC002662,True,True
 CMD-2025-003988,C004111,2025-03-16 00:00:00,web,,domicile,livree,BIENVENUE10,30.01,False,True,30.01,declare_verifie,True,False,False,False,False,False,UC000495,True,True
-CMD-2025-003989,C000271,2025-03-16 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000271,True,True
+CMD-2025-003989,C000271,2025-03-16 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000271,True,False
 CMD-2025-003990,C001450,2025-03-16 00:00:00,web,,domicile,retournee,,407.6,False,False,407.6,declare_verifie,True,False,False,False,False,False,UC001450,True,True
 CMD-2025-003991,C001950,2025-03-17 00:00:00,marketplace,,point_relais,livree,,230.7,False,False,230.7,declare_verifie,True,False,False,False,False,False,UC001950,True,True
 CMD-2025-003992,C003952,2025-03-17 08:39:00,web,,point_relais,livree,,127.8,False,False,127.8,declare_verifie,True,False,False,False,False,False,UC003952,True,True
@@ -4179,7 +4179,7 @@ CMD-2025-004177,C002779,2025-04-14 00:00:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2025-004178,C002192,2025-04-14 00:00:00,web,,domicile,livree,,339.5,False,False,339.5,declare_verifie,True,False,False,False,False,False,UC002192,True,True
 CMD-2025-004179,C001909,2025-04-14 00:00:00,marketplace,,retrait_magasin,livree,,42.8,False,False,42.8,declare_verifie,True,False,False,False,False,False,UC001909,True,True
 CMD-2025-004180,C001043,2025-04-15 00:00:00,magasin,M04,achat_en_boutique,livree,,127.9,False,False,127.9,declare_verifie,True,False,False,False,False,False,UC001043,True,True
-CMD-2025-004181,C000489,2025-04-15 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000489,True,True
+CMD-2025-004181,C000489,2025-04-15 00:00:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000489,True,False
 CMD-2025-004182,C000183,2025-04-15 00:00:00,web,,domicile,livree,,185.7,False,False,185.7,declare_verifie,True,False,False,False,False,False,UC000183,True,True
 CMD-2025-004183,C002066,2025-04-15 00:00:00,marketplace,,domicile,livree,,203.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002066,True,False
 CMD-2025-004184,C000120,2025-04-15 13:36:00,magasin,M06,achat_en_boutique,livree,,238.8,False,False,238.8,declare_verifie,True,False,False,False,False,False,UC000120,True,True
@@ -4604,7 +4604,7 @@ CMD-2025-004602,C002287,2025-06-15 04:39:00,magasin,M06,achat_en_boutique,annule
 CMD-2025-004603,C911789,2025-06-15 00:00:00,web,,domicile,livree,FIDELE15,105.23,False,True,105.23,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-004604,C003997,2025-06-15 00:00:00,web,,domicile,livree,,116.9,False,False,116.9,declare_verifie,True,False,False,False,False,False,UC003997,True,True
 CMD-2025-004605,C001269,2025-06-15 00:00:00,web,,retrait_magasin,retournee,,127.8,False,False,127.8,declare_verifie,True,False,False,False,False,False,UC001269,True,True
-CMD-2025-004606,C941329,2025-06-15 00:00:00,web,,point_relais,retournee,,102.9,False,False,102.9,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-004606,C941329,2025-06-15 00:00:00,web,,point_relais,retournee,,102.9,False,False,102.9,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-004607,C003632,2025-06-15 00:00:00,web,,domicile,livree,BIENVENUE10,365.94,False,True,365.94,declare_verifie,True,False,False,False,False,False,UC003632,True,True
 CMD-2025-004608,C001643,2025-06-15 00:00:00,web,,domicile,livree,,210.6,False,False,210.6,declare_verifie,True,False,False,False,False,False,UC001643,True,True
 CMD-2025-004609,C000134,2025-06-16 00:00:00,web,,domicile,livree,,272.8,False,False,272.8,declare_verifie,True,False,False,False,False,False,UC000134,True,True
@@ -5007,7 +5007,7 @@ CMD-2025-005005,C002612,2025-08-06 00:00:00,web,,domicile,livree,ETE30,49.63,Fal
 CMD-2025-005006,C002124,2025-08-06 00:00:00,magasin,M05,achat_en_boutique,livree,,141.9,False,False,,non_verifiable,False,False,False,False,True,False,UC002124,True,False
 CMD-2025-005007,C000075,2025-08-07 00:00:00,magasin,M06,achat_en_boutique,livree,FIDELE15,87.38,False,True,87.38,declare_verifie,True,False,False,False,False,False,UC000075,True,True
 CMD-2025-005008,C002287,2025-08-07 00:00:00,web,,point_relais,livree,,49.8,False,False,49.8,declare_verifie,True,False,False,False,False,False,UC002287,True,True
-CMD-2025-005009,C000014,2025-08-07 00:00:00,web,,point_relais,annulee,,265.6,False,False,,non_verifiable,False,False,False,False,False,False,UC000014,True,True
+CMD-2025-005009,C000014,2025-08-07 00:00:00,web,,point_relais,annulee,,265.6,False,False,,non_verifiable,False,False,False,False,False,False,UC000014,True,False
 CMD-2025-005010,C001308,2025-08-07 00:00:00,web,,retrait_magasin,livree,,205.8,False,False,205.8,declare_verifie,True,False,False,False,False,False,UC001308,True,True
 CMD-2025-005011,C003451,2025-08-07 00:00:00,marketplace,,point_relais,livree,,59.8,False,False,59.8,declare_verifie,True,False,False,False,False,False,UC003451,True,True
 CMD-2025-005012,C003535,2025-08-07 00:00:00,web,,point_relais,retournee,,109.8,False,False,109.8,declare_verifie,True,False,False,False,False,False,UC003535,True,True
@@ -5072,7 +5072,7 @@ CMD-2025-005070,C000694,2025-08-14 00:00:00,web,,domicile,livree,,91.8,False,Fal
 CMD-2025-005071,C003393,2025-08-14 00:00:00,magasin,M02,achat_en_boutique,livree,,84.9,False,False,84.9,declare_verifie,True,False,False,False,False,False,UC003393,True,True
 CMD-2025-005072,C002875,2025-08-15 00:00:00,magasin,M06,achat_en_boutique,livree,,365.6,False,False,365.6,declare_verifie,True,False,False,False,False,False,UC002875,True,True
 CMD-2025-005073,C001579,2025-08-15 00:00:00,web,,domicile,livree,BIENVENUE10,43.51,False,True,43.51,declare_verifie,True,False,False,False,False,False,UC001579,True,True
-CMD-2025-005074,C001613,2025-08-15 04:16:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001613,True,True
+CMD-2025-005074,C001613,2025-08-15 04:16:00,web,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001613,True,False
 CMD-2025-005075,C003471,2025-08-15 00:00:00,web,,domicile,livree,,488.6,False,False,,non_verifiable,False,False,False,False,False,False,UC003471,True,False
 CMD-2025-005076,C002493,2025-08-15 00:00:00,web,,domicile,livree,,294.7,False,False,294.7,declare_verifie,True,False,False,False,False,False,UC002493,True,True
 CMD-2025-005077,C002577,2025-08-15 00:00:00,web,,point_relais,livree,,634.5,False,False,634.5,declare_verifie,True,False,False,False,False,False,UC002577,True,True
@@ -5145,7 +5145,7 @@ CMD-2025-005143,C002557,2025-08-25 00:00:00,web,,domicile,livree,,169.8,False,Fa
 CMD-2025-005144,C000077,2025-08-25 00:00:00,web,,domicile,livree,BIENVENUE10,130.32,False,True,130.32,declare_verifie,True,False,False,False,False,False,UC000077,True,True
 CMD-2025-005145,C002150,2025-08-25 00:00:00,web,,domicile,livree,,109.9,False,False,109.9,declare_verifie,True,False,False,False,False,False,UC002150,True,True
 CMD-2025-005146,C001129,2025-08-25 00:00:00,magasin,M01,achat_en_boutique,livree,,362.7,False,False,362.7,declare_verifie,True,False,False,False,False,False,UC001129,True,True
-CMD-2025-005147,C002925,2025-08-25 00:00:00,web,,point_relais,annulee,,171.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002925,True,True
+CMD-2025-005147,C002925,2025-08-25 00:00:00,web,,point_relais,annulee,,171.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002925,True,False
 CMD-2025-005148,C002625,2025-08-25 00:00:00,web,,domicile,livree,,24.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002625,True,False
 CMD-2025-005149,C000326,2025-08-25 00:00:00,magasin,M06,achat_en_boutique,livree,,65.9,False,False,65.9,declare_verifie,True,False,False,False,False,False,UC000326,True,True
 CMD-2025-005150,C000952,2025-08-25 00:00:00,magasin,M04,achat_en_boutique,livree,FIDELE15,184.28,False,True,184.28,declare_verifie,True,False,False,False,False,False,UC000952,True,True
@@ -5267,7 +5267,7 @@ CMD-2025-005265,C001893,2025-09-10 17:35:00,web,,domicile,livree,,236.7,False,Fa
 CMD-2025-005266,C002212,2025-09-10 00:00:00,marketplace,,domicile,livree,BIENVENUE10,310.23,False,True,310.23,declare_verifie,True,False,False,False,False,False,UC002212,True,True
 CMD-2025-005267,C003232,2025-09-10 20:09:00,web,,domicile,livree,,150.9,False,False,150.9,declare_verifie,True,False,False,False,False,False,UC003232,True,True
 CMD-2025-005268,C001809,2025-09-11 00:00:00,web,,domicile,retournee,BIENVENUE10,190.62,False,True,190.62,declare_verifie,True,False,False,False,False,False,UC001809,True,True
-CMD-2025-005269,C915243,2025-09-11 00:00:00,web,,point_relais,retournee,,81.7,False,False,81.7,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-005269,C915243,2025-09-11 00:00:00,web,,point_relais,retournee,,81.7,False,False,81.7,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-005270,C001050,2025-09-11 00:00:00,magasin,M06,achat_en_boutique,livree,,115.7,False,False,115.7,declare_verifie,True,False,False,False,False,False,UC001050,True,True
 CMD-2025-005271,C001546,2025-09-11 00:00:00,web,,domicile,livree,,151.8,False,False,151.8,declare_verifie,True,False,False,False,False,False,UC001546,True,True
 CMD-2025-005272,C003956,2025-09-11 00:00:00,marketplace,,point_relais,livree,,172.8,False,False,172.8,declare_verifie,True,False,False,False,False,False,UC003956,True,True
@@ -5435,7 +5435,7 @@ CMD-2025-005433,C001235,2025-09-30 00:00:00,web,,domicile,livree,,136.9,False,Fa
 CMD-2025-005434,C003190,2025-09-30 00:00:00,web,,domicile,livree,,122.9,False,False,122.9,declare_verifie,True,False,False,False,False,False,UC003190,True,True
 CMD-2025-005435,C002037,2025-09-30 00:00:00,web,,domicile,livree,,102.9,False,False,102.9,declare_verifie,True,False,False,False,False,False,UC002037,True,True
 CMD-2025-005436,C001058,2025-09-30 00:00:00,web,,domicile,livree,BIENVENUE10,52.51,False,True,52.51,declare_verifie,True,False,False,False,False,False,UC001058,True,True
-CMD-2025-005437,C003035,2025-09-30 00:00:00,magasin,M03,achat_en_boutique,annulee,,92.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003035,True,True
+CMD-2025-005437,C003035,2025-09-30 00:00:00,magasin,M03,achat_en_boutique,annulee,,92.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003035,True,False
 CMD-2025-005438,C002309,2025-09-30 00:00:00,web,,point_relais,livree,,145.9,False,False,145.9,declare_verifie,True,False,False,False,False,False,UC002309,True,True
 CMD-2025-005439,C000909,2025-09-30 16:49:00,magasin,M06,achat_en_boutique,livree,,281.8,False,False,281.8,declare_verifie,True,False,False,False,False,False,UC000909,True,True
 CMD-2025-005440,C001036,2025-09-30 00:00:00,web,,point_relais,livree,,365.7,False,False,,non_verifiable,False,False,False,False,True,False,UC001036,True,False
@@ -5444,7 +5444,7 @@ CMD-2025-005442,C002041,2025-10-01 00:00:00,magasin,M03,achat_en_boutique,livree
 CMD-2025-005443,C003527,2025-10-01 00:00:00,web,,domicile,livree,BIENVENUE10,243.54,False,True,243.54,declare_verifie,True,False,False,False,False,False,UC003527,True,True
 CMD-2025-005444,C003471,2025-10-02 00:00:00,web,,domicile,livree,,120.9,False,False,120.9,declare_verifie,True,False,False,False,False,False,UC003471,True,True
 CMD-2025-005445,C000010,2025-10-02 02:37:00,web,,point_relais,livree,,86.8,False,False,86.8,declare_verifie,True,False,False,False,False,False,UC000010,True,True
-CMD-2025-005446,C983121,2025-10-02 00:00:00,web,,domicile,annulee,,24.8,False,False,24.8,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-005446,C983121,2025-10-02 00:00:00,web,,domicile,annulee,,24.8,False,False,24.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-005447,C001592,2025-10-02 00:00:00,magasin,M01,achat_en_boutique,livree,,34.9,False,False,34.9,declare_verifie,True,False,False,False,False,False,UC001592,True,True
 CMD-2025-005448,C001852,2025-10-02 00:00:00,web,,domicile,livree,,145.9,False,False,145.9,declare_verifie,True,False,False,False,False,False,UC001852,True,True
 CMD-2025-005449,C003581,2025-10-02 00:00:00,marketplace,,domicile,retournee,,112.8,False,False,112.8,declare_verifie,True,False,False,False,False,False,UC003581,True,True
@@ -5465,7 +5465,7 @@ CMD-2025-005463,C002189,2025-10-03 00:00:00,web,,domicile,livree,,122.9,False,Fa
 CMD-2025-005464,C002618,2025-10-03 00:00:00,web,,point_relais,livree,,99.9,False,False,99.9,declare_verifie,True,False,False,False,False,False,UC002618,True,True
 CMD-2025-005465,C002231,2025-10-04 00:00:00,web,,domicile,livree,,67.6,False,False,67.6,declare_verifie,True,False,False,False,False,False,UC002231,True,True
 CMD-2025-005466,C003166,2025-10-04 00:00:00,web,,point_relais,livree,,273.6,False,False,273.6,declare_verifie,True,False,False,False,False,False,UC003166,True,True
-CMD-2025-005467,C003126,2025-10-04 16:25:00,web,,domicile,annulee,,92.9,False,False,,non_verifiable,False,False,False,False,True,False,UC003126,True,True
+CMD-2025-005467,C003126,2025-10-04 16:25:00,web,,domicile,annulee,,92.9,False,False,,non_verifiable,False,False,False,False,True,False,UC003126,True,False
 CMD-2025-005468,C000821,2025-10-04 00:00:00,magasin,M06,achat_en_boutique,livree,,244.7,False,False,244.7,declare_verifie,True,False,False,False,False,False,UC000821,True,True
 CMD-2025-005469,C000857,2025-10-04 00:00:00,web,,domicile,retournee,,125.9,False,False,125.9,declare_verifie,True,False,False,False,False,False,UC000857,True,True
 CMD-2025-005470,C003232,2025-10-04 00:00:00,web,,domicile,livree,,221.7,False,False,221.7,declare_verifie,True,False,False,False,False,False,UC003232,True,True
@@ -5492,7 +5492,7 @@ CMD-2025-005490,C002103,2025-10-07 02:40:00,web,,domicile,livree,,102.8,False,Fa
 CMD-2025-005491,C000487,2025-10-07 00:00:00,web,,domicile,livree,,83.8,False,False,83.8,declare_verifie,True,False,False,False,False,False,UC000487,True,True
 CMD-2025-005492,C001460,2025-10-07 00:00:00,web,,domicile,livree,,140.9,False,False,140.9,declare_verifie,True,False,False,False,False,False,UC001460,True,True
 CMD-2025-005493,C002084,2025-10-07 00:00:00,web,,domicile,livree,,354.6,False,False,354.6,declare_verifie,True,False,False,False,False,False,UC002084,True,True
-CMD-2025-005494,C003493,2025-10-07 00:00:00,magasin,M04,achat_en_boutique,retournee,,285.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003493,True,True
+CMD-2025-005494,C003493,2025-10-07 00:00:00,magasin,M04,achat_en_boutique,retournee,,285.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003493,True,False
 CMD-2025-005495,C915800,2025-10-07 00:00:00,web,,point_relais,livree,,107.9,False,False,107.9,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-005496,C977492,2025-10-07 14:01:00,marketplace,,domicile,livree,,196.8,False,False,196.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-005497,C000929,2025-10-07 19:23:00,magasin,M05,achat_en_boutique,livree,,78.9,False,False,78.9,declare_verifie,True,False,False,False,False,False,UC000929,True,True
@@ -5558,7 +5558,7 @@ CMD-2025-005556,C002645,2025-10-14 00:00:00,web,,point_relais,livree,,105.9,Fals
 CMD-2025-005557,C000253,2025-10-14 00:00:00,magasin,M06,achat_en_boutique,livree,BIENVENUE10,125.82,False,True,125.82,declare_verifie,True,False,False,False,False,False,UC000253,True,True
 CMD-2025-005558,C001565,2025-10-14 00:00:00,magasin,M06,achat_en_boutique,livree,,81.9,False,False,81.9,declare_verifie,True,False,False,False,False,False,UC001565,True,True
 CMD-2025-005559,C001673,2025-10-14 00:00:00,web,,domicile,livree,,310.6,False,False,310.6,declare_verifie,True,False,False,False,False,False,UC001673,True,True
-CMD-2025-005560,C941383,2025-10-14 00:00:00,web,,domicile,annulee,,51.8,False,False,51.8,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-005560,C941383,2025-10-14 00:00:00,web,,domicile,annulee,,51.8,False,False,51.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-005561,C003374,2025-10-14 00:00:00,web,,retrait_magasin,livree,,73.8,False,False,73.8,declare_verifie,True,False,False,False,False,False,UC003374,True,True
 CMD-2025-005562,C000457,2025-10-14 00:00:00,web,,domicile,livree,BIENVENUE10,648.36,False,True,648.36,declare_verifie,True,False,False,False,False,False,UC000457,True,True
 CMD-2025-005563,C000764,2025-10-14 00:00:00,magasin,M05,achat_en_boutique,livree,,99.9,False,False,99.9,declare_verifie,True,False,False,False,False,False,UC000764,True,True
@@ -5653,7 +5653,7 @@ CMD-2025-005651,C000952,2025-10-27 00:00:00,web,,point_relais,retournee,,188.8,F
 CMD-2025-005652,C000541,2025-10-27 00:00:00,web,,domicile,livree,,99.8,False,False,99.8,declare_verifie,True,False,False,False,False,False,UC000541,True,True
 CMD-2025-005653,C002021,2025-10-27 00:00:00,web,,domicile,livree,BIENVENUE10,24.61,False,True,24.61,declare_verifie,True,False,False,False,False,False,UC002021,True,True
 CMD-2025-005654,C000585,2025-10-27 00:00:00,web,,domicile,livree,,42.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000585,True,False
-CMD-2025-005655,C000249,2025-10-27 00:00:00,web,,domicile,retournee,,265.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000249,True,True
+CMD-2025-005655,C000249,2025-10-27 00:00:00,web,,domicile,retournee,,265.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000249,True,False
 CMD-2025-005656,C003355,2025-10-27 00:00:00,magasin,M06,achat_en_boutique,livree,BIENVENUE10,174.33,False,True,174.33,declare_verifie,True,False,False,False,False,False,UC003355,True,True
 CMD-2025-005657,C000971,2025-10-28 00:00:00,web,,domicile,retournee,,26.8,False,False,26.8,declare_verifie,True,False,False,False,False,False,UC000971,True,True
 CMD-2025-005658,C002041,2025-10-28 04:12:00,web,,point_relais,livree,,72.8,False,False,72.8,declare_verifie,True,False,False,False,False,False,UC002041,True,True
@@ -5819,7 +5819,7 @@ CMD-2025-005817,C000176,2025-11-17 00:00:00,magasin,M02,achat_en_boutique,livree
 CMD-2025-005818,C002050,2025-11-17 00:00:00,web,,point_relais,livree,,120.9,False,False,120.9,declare_verifie,True,False,False,False,False,False,UC002050,True,True
 CMD-2025-005819,C002299,2025-11-17 15:33:00,magasin,M05,achat_en_boutique,livree,,216.7,False,False,216.7,declare_verifie,True,False,False,False,False,False,UC002299,True,True
 CMD-2025-005820,C000409,2025-11-17 00:00:00,web,,domicile,livree,,78.7,False,False,78.7,declare_verifie,True,False,False,False,False,False,UC000409,True,True
-CMD-2025-005821,C001609,2025-11-17 17:17:00,web,,point_relais,annulee,,343.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001609,True,True
+CMD-2025-005821,C001609,2025-11-17 17:17:00,web,,point_relais,annulee,,343.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001609,True,False
 CMD-2025-005822,C000439,2025-11-17 00:00:00,web,,domicile,livree,,142.9,False,False,142.9,declare_verifie,True,False,False,False,False,False,UC000439,True,True
 CMD-2025-005823,C002745,2025-11-17 00:00:00,web,,domicile,livree,,39.8,False,False,39.8,declare_verifie,True,False,False,False,False,False,UC002745,True,True
 CMD-2025-005824,C003741,2025-11-18 00:00:00,web,,retrait_magasin,annulee,,300.7,False,False,300.7,declare_verifie,True,False,False,False,False,False,UC003741,True,True
@@ -5879,7 +5879,7 @@ CMD-2025-005877,C001064,2025-11-25 17:08:00,magasin,M06,achat_en_boutique,livree
 CMD-2025-005878,C003039,2025-11-25 00:00:00,magasin,M05,achat_en_boutique,livree,FIDELE15,121.46,False,True,121.46,declare_verifie,True,False,False,False,False,False,UC003039,True,True
 CMD-2025-005879,C001460,2025-11-26 00:00:00,web,,domicile,livree,,39.8,False,False,39.8,declare_verifie,True,False,False,False,False,False,UC001460,True,True
 CMD-2025-005880,C003778,2025-11-26 00:00:00,magasin,M03,achat_en_boutique,livree,,192.7,False,False,192.7,declare_verifie,True,False,False,False,False,False,UC003778,True,True
-CMD-2025-005881,C001499,2025-11-26 00:00:00,web,,domicile,retournee,,223.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001499,True,True
+CMD-2025-005881,C001499,2025-11-26 00:00:00,web,,domicile,retournee,,223.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001499,True,False
 CMD-2025-005882,C003279,2025-11-26 00:00:00,web,,domicile,livree,,49.8,False,False,49.8,declare_verifie,True,False,False,False,False,False,UC003279,True,True
 CMD-2025-005883,C001622,2025-11-26 00:00:00,web,,point_relais,livree,,127.9,False,False,127.9,declare_verifie,True,False,False,False,False,False,UC001622,True,True
 CMD-2025-005884,C002074,2025-11-26 00:00:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC002074,True,True
@@ -5932,7 +5932,7 @@ CMD-2025-005930,C002895,2025-12-01 00:00:00,magasin,M06,achat_en_boutique,livree
 CMD-2025-005931,C000610,2025-12-01 13:32:00,magasin,M04,achat_en_boutique,livree,,337.5,False,False,337.5,declare_verifie,True,False,False,False,False,False,UC000610,True,True
 CMD-2025-005932,C001363,2025-12-01 00:00:00,web,,point_relais,livree,,122.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001363,True,False
 CMD-2025-005933,C001460,2025-12-01 00:00:00,web,,retrait_magasin,livree,,855.4,False,False,855.4,declare_verifie,True,False,False,False,False,False,UC001460,True,True
-CMD-2025-005934,C002180,2025-12-01 00:00:00,magasin,M03,achat_en_boutique,annulee,BIENVENUE10,115.11,False,True,,non_verifiable,False,False,False,False,False,False,UC002180,True,True
+CMD-2025-005934,C002180,2025-12-01 00:00:00,magasin,M03,achat_en_boutique,annulee,BIENVENUE10,115.11,False,True,,non_verifiable,False,False,False,False,False,False,UC002180,True,False
 CMD-2025-005935,C000957,2025-12-02 00:00:00,web,,domicile,livree,,358.6,False,False,358.6,declare_verifie,True,False,False,False,False,False,UC000957,True,True
 CMD-2025-005936,C001669,2025-12-02 00:00:00,web,,domicile,livree,,146.7,False,False,146.7,declare_verifie,True,False,False,False,False,False,UC001669,True,True
 CMD-2025-005937,C003357,2025-12-02 00:00:00,web,,point_relais,livree,,409.6,False,False,409.6,declare_verifie,True,False,False,False,False,False,UC003357,True,True
@@ -6038,7 +6038,7 @@ CMD-2025-006036,C001299,2025-12-13 00:00:00,magasin,M01,achat_en_boutique,retour
 CMD-2025-006037,C003140,2025-12-13 00:00:00,magasin,M04,achat_en_boutique,livree,FIDELE15,237.66,False,True,237.66,declare_verifie,True,False,False,False,False,False,UC003140,True,True
 CMD-2025-006038,C003439,2025-12-13 08:05:00,magasin,M03,achat_en_boutique,livree,,132.9,False,False,132.9,declare_verifie,True,False,False,False,False,False,UC003439,True,True
 CMD-2025-006039,C003364,2025-12-13 09:40:00,web,,domicile,livree,,390.6,False,False,390.6,declare_verifie,True,False,False,False,False,False,UC003364,True,True
-CMD-2025-006040,C002898,2027-03-16 00:00:00,web,,domicile,annulee,,240.8,True,False,,non_verifiable,False,False,False,False,False,False,UC002898,True,True
+CMD-2025-006040,C002898,2027-03-16 00:00:00,web,,domicile,annulee,,240.8,True,False,,non_verifiable,False,False,False,False,False,False,UC002898,True,False
 CMD-2025-006041,C000367,2025-12-13 14:42:00,magasin,M06,achat_en_boutique,livree,,185.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000367,True,False
 CMD-2025-006042,C000765,2025-12-13 00:00:00,web,,domicile,livree,BIENVENUE10,36.31,False,True,36.31,declare_verifie,True,False,False,False,False,False,UC000765,True,True
 CMD-2025-006043,C000613,2025-12-13 00:00:00,web,,domicile,livree,,202.8,False,False,202.8,declare_verifie,True,False,False,False,False,False,UC000613,True,True
@@ -6136,7 +6136,7 @@ CMD-2025-006134,C001537,2025-12-23 00:00:00,web,,retrait_magasin,annulee,,72.8,F
 CMD-2025-006135,C001514,2025-12-23 00:00:00,magasin,M03,achat_en_boutique,livree,BIENVENUE10,240.03,False,True,240.03,declare_verifie,True,False,False,False,False,False,UC001514,True,True
 CMD-2025-006136,C000553,2025-12-24 00:00:00,magasin,M01,achat_en_boutique,livree,BIENVENUE10,183.42,False,True,183.42,declare_verifie,True,False,False,False,False,False,UC000553,True,True
 CMD-2025-006137,C003990,2025-12-24 00:00:00,web,,domicile,livree,,368.4,False,False,368.4,declare_verifie,True,False,False,False,False,False,UC003990,True,True
-CMD-2025-006138,C965913,2025-12-24 00:00:00,magasin,M05,achat_en_boutique,annulee,,127.9,False,False,127.9,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2025-006138,C965913,2025-12-24 00:00:00,magasin,M05,achat_en_boutique,annulee,,127.9,False,False,127.9,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2025-006139,C002976,2025-12-24 00:00:00,web,,domicile,livree,,24.8,False,False,24.8,declare_verifie,True,False,False,False,False,False,UC002976,True,True
 CMD-2025-006140,C003253,2025-12-24 23:47:00,web,,domicile,livree,,186.7,False,False,186.7,declare_verifie,True,False,False,False,False,False,UC003253,True,True
 CMD-2025-006141,C000177,2025-12-25 00:00:00,web,,point_relais,livree,,161.8,False,False,161.8,declare_verifie,True,False,False,False,False,False,UC000177,True,True
@@ -6252,14 +6252,14 @@ CMD-2026-006250,C003653,2026-01-05 00:00:00,web,,domicile,retournee,,419.5,False
 CMD-2026-006251,C000363,2026-01-05 21:54:00,web,,domicile,livree,,391.7,False,False,391.7,declare_verifie,True,False,False,False,False,False,UC000363,True,True
 CMD-2026-006252,C001914,2026-01-06 00:00:00,magasin,M03,achat_en_boutique,livree,SOLDES20,151.04,False,True,151.04,declare_verifie,True,False,False,False,False,False,UC001914,True,True
 CMD-2026-006253,C003120,2026-01-06 00:00:00,web,,domicile,livree,BIENVENUE10,95.22,False,True,95.22,declare_verifie,True,False,False,False,False,False,UC003120,True,True
-CMD-2026-006254,,2026-01-06 08:42:00,web,,domicile,retournee,SOLDES20,38.42,False,True,38.42,declare_verifie,True,True,False,False,False,False,,False,True
+CMD-2026-006254,,2026-01-06 08:42:00,web,,domicile,retournee,SOLDES20,38.42,False,True,38.42,declare_verifie,True,True,False,False,False,False,,False,False
 CMD-2026-006255,C003803,2026-01-06 12:42:00,web,,domicile,livree,SOLDES20,111.12,False,True,111.12,declare_verifie,True,False,False,False,False,False,UC003803,True,True
 CMD-2026-006256,C003380,2026-01-06 13:48:00,web,,retrait_magasin,retournee,SOLDES20,63.94,False,True,63.94,declare_verifie,True,False,False,False,False,False,UC003380,True,True
 CMD-2026-006257,C000915,2026-01-06 00:00:00,marketplace,,point_relais,livree,SOLDES20,243.76,False,True,243.76,declare_verifie,True,False,False,False,False,False,UC000915,True,True
 CMD-2026-006258,C000824,2026-01-06 00:00:00,magasin,M02,achat_en_boutique,livree,,307.7,False,False,307.7,declare_verifie,True,False,False,False,False,False,UC000824,True,True
 CMD-2026-006259,C966860,2026-01-07 00:00:00,web,,point_relais,livree,,38.8,False,False,38.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2026-006260,C004014,2026-01-07 00:00:00,web,,point_relais,livree,SOLDES20,223.84,False,True,223.84,declare_verifie,True,False,False,False,False,False,UC000488,True,True
-CMD-2026-006261,C002778,2026-01-07 11:48:00,web,,domicile,retournee,,266.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002778,True,True
+CMD-2026-006261,C002778,2026-01-07 11:48:00,web,,domicile,retournee,,266.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002778,True,False
 CMD-2026-006262,C002945,2026-01-07 00:00:00,web,,domicile,livree,BIENVENUE10,30.01,False,True,30.01,declare_verifie,True,False,False,False,False,False,UC002945,True,True
 CMD-2026-006263,C000242,2026-01-07 00:00:00,web,,point_relais,livree,,212.8,False,False,212.8,declare_verifie,True,False,False,False,False,False,UC000242,True,True
 CMD-2026-006264,C000102,2026-01-07 00:00:00,web,,domicile,livree,SOLDES20,20.82,False,True,20.82,declare_verifie,True,False,False,False,False,False,UC000102,True,True
@@ -6314,7 +6314,7 @@ CMD-2026-006312,C003243,2026-01-12 00:00:00,web,,domicile,livree,,39.8,False,Fal
 CMD-2026-006313,C002241,2026-01-12 06:50:00,web,,domicile,livree,SOLDES20,195.04,False,True,195.04,declare_verifie,True,False,False,False,False,False,UC002241,True,True
 CMD-2026-006314,C001303,2026-01-12 11:43:00,marketplace,,retrait_magasin,livree,SOLDES20,158.16,False,True,158.16,declare_verifie,True,False,False,False,False,False,UC001303,True,True
 CMD-2026-006315,C001642,2026-01-12 00:00:00,web,,domicile,livree,,53.8,False,False,53.8,declare_verifie,True,False,False,False,False,False,UC001642,True,True
-CMD-2026-006316,C003465,2026-01-12 00:00:00,web,,domicile,retournee,,57.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003465,True,True
+CMD-2026-006316,C003465,2026-01-12 00:00:00,web,,domicile,retournee,,57.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003465,True,False
 CMD-2026-006317,C003402,2026-01-12 00:00:00,web,,domicile,livree,,237.8,False,False,237.8,declare_verifie,True,False,False,False,False,False,UC003402,True,True
 CMD-2026-006318,C003966,2026-01-12 00:00:00,web,,domicile,livree,SOLDES20,99.12,False,True,99.12,declare_verifie,True,False,False,False,False,False,UC003966,True,True
 CMD-2026-006319,C002699,2027-02-13 00:00:00,web,,point_relais,livree,,339.6,True,False,339.6,declare_verifie,True,False,False,False,False,False,UC002699,True,False
@@ -6851,7 +6851,7 @@ CMD-2026-006849,C000006,2026-03-05 00:00:00,web,,point_relais,livree,,92.9,False
 CMD-2026-006850,C002508,2026-03-05 00:00:00,web,,domicile,livree,BIENVENUE10,145.71,False,True,145.71,declare_verifie,True,False,False,False,False,False,UC002508,True,True
 CMD-2026-006851,C002398,2026-03-05 00:00:00,web,,point_relais,livree,,128.9,False,False,128.9,declare_verifie,True,False,False,False,False,False,UC002398,True,True
 CMD-2026-006852,C003039,2026-03-05 00:00:00,web,,domicile,livree,,174.8,False,False,174.8,declare_verifie,True,False,False,False,False,False,UC003039,True,True
-CMD-2026-006853,C000898,2026-03-05 00:00:00,magasin,M02,achat_en_boutique,retournee,,107.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000898,True,True
+CMD-2026-006853,C000898,2026-03-05 00:00:00,magasin,M02,achat_en_boutique,retournee,,107.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000898,True,False
 CMD-2026-006854,C001228,2026-03-05 00:00:00,magasin,M05,achat_en_boutique,livree,,179.8,False,False,179.8,declare_verifie,True,False,False,False,False,False,UC001228,True,True
 CMD-2026-006855,C001314,2026-03-05 00:00:00,marketplace,,domicile,livree,,390.5,False,False,390.5,declare_verifie,True,False,False,False,False,False,UC001314,True,True
 CMD-2026-006856,C002035,2026-03-05 00:00:00,web,,domicile,livree,,58.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002035,True,False
@@ -6916,7 +6916,7 @@ CMD-2026-006914,C002652,2026-03-11 00:00:00,magasin,M05,achat_en_boutique,retour
 CMD-2026-006915,C002579,2026-03-11 22:38:00,web,,retrait_magasin,livree,,112.7,False,False,112.7,declare_verifie,True,False,False,False,False,False,UC002579,True,True
 CMD-2026-006916,C001785,2026-03-12 00:00:00,web,,point_relais,livree,,215.6,False,False,215.6,declare_verifie,True,False,False,False,False,False,UC001785,True,True
 CMD-2026-006917,C001338,2026-03-12 00:00:00,magasin,M04,achat_en_boutique,livree,,102.9,False,False,102.9,declare_verifie,True,False,False,False,False,False,UC001338,True,True
-CMD-2026-006918,C000889,2026-03-12 00:00:00,web,,point_relais,retournee,BIENVENUE10,84.01,False,True,,non_verifiable,False,False,False,False,True,False,UC000889,True,True
+CMD-2026-006918,C000889,2026-03-12 00:00:00,web,,point_relais,retournee,BIENVENUE10,84.01,False,True,,non_verifiable,False,False,False,False,True,False,UC000889,True,False
 CMD-2026-006919,C003946,2026-03-12 00:00:00,magasin,M06,achat_en_boutique,livree,,241.8,False,False,241.8,declare_verifie,True,False,False,False,False,False,UC003946,True,True
 CMD-2026-006920,C002256,2026-03-12 06:41:00,web,,domicile,livree,,58.8,False,False,58.8,declare_verifie,True,False,False,False,False,False,UC002256,True,True
 CMD-2026-006921,C001690,2026-03-12 00:00:00,web,,point_relais,retournee,,150.9,False,False,150.9,declare_verifie,True,False,False,False,False,False,UC001690,True,True
@@ -7054,7 +7054,7 @@ CMD-2026-007052,C003718,2026-03-25 00:00:00,magasin,M04,achat_en_boutique,livree
 CMD-2026-007053,C001684,2026-03-25 00:00:00,web,,domicile,livree,,35.8,False,False,35.8,declare_verifie,True,False,False,False,False,False,UC001684,True,True
 CMD-2026-007054,C000918,2026-03-25 00:00:00,web,,domicile,livree,,208.8,False,False,208.8,declare_verifie,True,False,False,False,False,False,UC000918,True,True
 CMD-2026-007055,C000248,2026-03-25 00:00:00,web,,domicile,livree,,163.8,False,False,163.8,declare_verifie,True,False,False,False,False,False,UC000248,True,True
-CMD-2026-007056,C003050,2026-03-25 04:08:00,web,,domicile,retournee,FIDELE15,90.02,False,True,,non_verifiable,False,False,False,False,True,False,UC003050,True,True
+CMD-2026-007056,C003050,2026-03-25 04:08:00,web,,domicile,retournee,FIDELE15,90.02,False,True,,non_verifiable,False,False,False,False,True,False,UC003050,True,False
 CMD-2026-007057,C004154,2026-03-25 00:00:00,web,,point_relais,annulee,FIDELE15,109.56,False,True,109.56,declare_verifie,True,False,False,False,False,False,UC000023,True,True
 CMD-2026-007058,C002578,2026-03-25 00:00:00,web,,point_relais,livree,BIENVENUE10,127.71,False,True,127.71,declare_verifie,True,False,False,False,False,False,UC002578,True,True
 CMD-2026-007059,C000507,2026-03-25 00:00:00,web,,domicile,livree,BIENVENUE10,94.41,False,True,94.41,declare_verifie,True,False,False,False,False,False,UC000507,True,True
@@ -7078,7 +7078,7 @@ CMD-2026-007076,C000724,2026-03-26 00:00:00,web,,domicile,livree,,128.9,False,Fa
 CMD-2026-007077,C003222,2026-03-26 00:00:00,web,,point_relais,livree,,210.8,False,False,210.8,declare_verifie,True,False,False,False,False,False,UC003222,True,True
 CMD-2026-007078,C001705,2026-03-26 00:00:00,magasin,M01,achat_en_boutique,livree,,53.9,False,False,53.9,declare_verifie,True,False,False,False,False,False,UC001705,True,True
 CMD-2026-007079,C000435,2026-03-27 00:00:00,web,,retrait_magasin,livree,,228.8,False,False,228.8,declare_verifie,True,False,False,False,False,False,UC000435,True,True
-CMD-2026-007080,C000693,2026-03-27 00:00:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000693,True,True
+CMD-2026-007080,C000693,2026-03-27 00:00:00,web,,point_relais,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000693,True,False
 CMD-2026-007081,C002232,2026-03-27 00:00:00,web,,domicile,livree,,329.7,False,False,329.7,declare_verifie,True,False,False,False,False,False,UC002232,True,True
 CMD-2026-007082,C001166,2026-03-27 08:57:00,web,,domicile,livree,,156.9,False,False,156.9,declare_verifie,True,False,False,False,False,False,UC001166,True,True
 CMD-2026-007083,C001156,2027-03-10 00:00:00,magasin,M01,achat_en_boutique,livree,FIDELE15,28.82,True,True,28.82,declare_verifie,True,False,False,False,False,False,UC001156,True,False
@@ -7159,7 +7159,7 @@ CMD-2026-007157,C000308,2026-04-03 09:57:00,magasin,M05,achat_en_boutique,livree
 CMD-2026-007158,C000626,2026-04-03 00:00:00,web,,domicile,livree,,97.9,False,False,97.9,declare_verifie,True,False,False,False,False,False,UC000626,True,True
 CMD-2026-007159,C004067,2026-04-03 00:00:00,web,,domicile,livree,,93.9,False,False,93.9,declare_verifie,True,False,False,False,False,False,UC003155,True,True
 CMD-2026-007160,C002594,2026-04-03 00:00:00,marketplace,,domicile,livree,,117.8,False,False,117.8,declare_verifie,True,False,False,False,False,False,UC002594,True,True
-CMD-2026-007161,C004066,2026-04-03 00:00:00,web,,domicile,annulee,,63.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001714,True,True
+CMD-2026-007161,C004066,2026-04-03 00:00:00,web,,domicile,annulee,,63.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001714,True,False
 CMD-2026-007162,C000887,2026-04-03 00:00:00,web,,point_relais,livree,,74.7,False,False,74.7,declare_verifie,True,False,False,False,False,False,UC000887,True,True
 CMD-2026-007163,C000123,2026-04-03 00:00:00,marketplace,,domicile,livree,,270.7,False,False,270.7,declare_verifie,True,False,False,False,False,False,UC000123,True,True
 CMD-2026-007164,C003513,2026-04-03 00:00:00,web,,point_relais,retournee,BIENVENUE10,148.32,False,True,148.32,declare_verifie,True,False,False,False,False,False,UC003513,True,True
@@ -7322,7 +7322,7 @@ CMD-2026-007320,C001081,2026-04-16 00:00:00,magasin,M03,achat_en_boutique,retour
 CMD-2026-007321,C003534,2026-04-16 00:00:00,web,,domicile,retournee,FIDELE15,230.94,False,True,230.94,declare_verifie,True,False,False,False,False,False,UC003534,True,True
 CMD-2026-007322,C002419,2026-04-17 00:00:00,web,,domicile,livree,,44.7,False,False,,non_verifiable,False,False,False,False,False,False,UC002419,True,False
 CMD-2026-007323,C003882,2026-04-17 00:00:00,web,,domicile,livree,FIDELE15,254.74,False,True,254.74,declare_verifie,True,False,False,False,False,False,UC003882,True,True
-CMD-2026-007324,C002673,2026-04-17 00:00:00,magasin,M03,achat_en_boutique,annulee,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC002673,True,True
+CMD-2026-007324,C002673,2026-04-17 00:00:00,magasin,M03,achat_en_boutique,annulee,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC002673,True,False
 CMD-2026-007325,C001397,2026-04-17 00:00:00,web,,domicile,livree,,163.9,False,False,163.9,declare_verifie,True,False,False,False,False,False,UC001397,True,True
 CMD-2026-007326,C003115,2026-04-17 14:40:00,web,,domicile,livree,,196.8,False,False,,non_verifiable,False,False,False,False,False,False,UC003115,True,False
 CMD-2026-007327,C001915,2026-04-17 00:00:00,magasin,M06,achat_en_boutique,retournee,FIDELE15,16.92,False,True,16.92,declare_verifie,True,False,False,False,False,False,UC001915,True,True
@@ -7368,7 +7368,7 @@ CMD-2026-007366,C000979,2026-04-22 00:00:00,web,,point_relais,livree,,154.8,Fals
 CMD-2026-007367,C002579,2026-04-22 00:00:00,web,,domicile,livree,,104.9,False,False,104.9,declare_verifie,True,False,False,False,False,False,UC002579,True,True
 CMD-2026-007368,C002589,2026-04-22 00:00:00,marketplace,,domicile,livree,,90.7,False,False,90.7,declare_verifie,True,False,False,False,False,False,UC002589,True,True
 CMD-2026-007369,C002037,2026-04-22 00:00:00,magasin,M02,achat_en_boutique,livree,,0.0,False,False,,non_verifiable,False,False,False,False,False,False,UC002037,True,False
-CMD-2026-007370,C000159,2026-04-22 00:00:00,magasin,M04,achat_en_boutique,retournee,,204.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000159,True,True
+CMD-2026-007370,C000159,2026-04-22 00:00:00,magasin,M04,achat_en_boutique,retournee,,204.8,False,False,,non_verifiable,False,False,False,False,False,False,UC000159,True,False
 CMD-2026-007371,C000315,2026-04-22 00:00:00,web,,domicile,livree,,458.5,False,False,458.5,declare_verifie,True,False,False,False,False,False,UC000315,True,True
 CMD-2026-007372,C003745,2026-04-22 00:00:00,web,,point_relais,livree,,135.9,False,False,135.9,declare_verifie,True,False,False,False,False,False,UC003745,True,True
 CMD-2026-007373,C001165,2026-04-22 00:00:00,magasin,M03,achat_en_boutique,livree,,249.8,False,False,249.8,declare_verifie,True,False,False,False,False,False,UC001165,True,True
@@ -7466,7 +7466,7 @@ CMD-2026-007464,C001402,2026-04-30 00:00:00,magasin,M01,achat_en_boutique,livree
 CMD-2026-007465,C001785,2026-04-30 00:00:00,web,,domicile,livree,,289.8,False,False,289.8,declare_verifie,True,False,False,False,False,False,UC001785,True,True
 CMD-2026-007466,C002981,2026-04-30 00:00:00,marketplace,,domicile,livree,,90.7,False,False,90.7,declare_verifie,True,False,False,False,False,False,UC002981,True,True
 CMD-2026-007467,C001770,2026-04-30 13:49:00,web,,domicile,livree,BIENVENUE10,117.81,False,True,117.81,declare_verifie,True,False,False,False,False,False,UC001770,True,True
-CMD-2026-007468,C002865,2026-04-30 00:00:00,marketplace,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002865,True,True
+CMD-2026-007468,C002865,2026-04-30 00:00:00,marketplace,,domicile,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC002865,True,False
 CMD-2026-007469,C003244,2026-04-30 00:00:00,magasin,M06,achat_en_boutique,livree,,248.8,False,False,248.8,declare_verifie,True,False,False,False,False,False,UC003244,True,True
 CMD-2026-007470,C001440,2026-04-30 00:00:00,web,,point_relais,livree,,105.9,False,False,105.9,declare_verifie,True,False,False,False,False,False,UC001440,True,True
 CMD-2026-007471,C002641,2026-04-30 23:28:00,marketplace,,domicile,livree,,175.7,False,False,175.7,declare_verifie,True,False,False,False,False,False,UC002641,True,True
@@ -7480,7 +7480,7 @@ CMD-2026-007478,C002720,2026-05-01 00:00:00,magasin,M01,achat_en_boutique,retour
 CMD-2026-007479,C002878,2026-05-01 00:00:00,web,,point_relais,livree,,136.9,False,False,136.9,declare_verifie,True,False,False,False,False,False,UC002878,True,True
 CMD-2026-007480,C002479,2026-05-01 00:00:00,magasin,M01,achat_en_boutique,livree,,259.8,False,False,259.8,declare_verifie,True,False,False,False,False,False,UC002479,True,True
 CMD-2026-007481,C002641,2026-05-01 00:00:00,web,,point_relais,livree,,192.8,False,False,192.8,declare_verifie,True,False,False,False,False,False,UC002641,True,True
-CMD-2026-007482,C003628,2026-05-01 00:00:00,web,,domicile,annulee,,44.7,False,False,,non_verifiable,False,False,False,False,True,False,UC003628,True,True
+CMD-2026-007482,C003628,2026-05-01 00:00:00,web,,domicile,annulee,,44.7,False,False,,non_verifiable,False,False,False,False,True,False,UC003628,True,False
 CMD-2026-007483,C001739,2026-05-01 00:00:00,web,,domicile,livree,,213.8,False,False,213.8,declare_verifie,True,False,False,False,False,False,UC001739,True,True
 CMD-2026-007484,C002940,2026-05-01 00:00:00,magasin,M04,achat_en_boutique,livree,,307.8,False,False,307.8,declare_verifie,True,False,False,False,False,False,UC002940,True,True
 CMD-2026-007485,C003681,2026-05-01 00:00:00,web,,domicile,livree,,51.8,False,False,51.8,declare_verifie,True,False,False,False,False,False,UC003681,True,True
@@ -7685,7 +7685,7 @@ CMD-2026-007683,C002050,2026-05-22 00:00:00,magasin,M02,achat_en_boutique,livree
 CMD-2026-007684,C944111,2026-05-22 07:29:00,marketplace,,point_relais,livree,,169.8,False,False,169.8,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2026-007685,C003109,2026-05-22 00:00:00,web,,point_relais,retournee,BIENVENUE10,82.21,False,True,82.21,declare_verifie,True,False,False,False,False,False,UC003109,True,True
 CMD-2026-007686,C001647,2026-05-22 00:00:00,magasin,M03,achat_en_boutique,retournee,,139.7,False,False,139.7,declare_verifie,True,False,False,False,False,False,UC001647,True,True
-CMD-2026-007687,C947257,2026-05-22 00:00:00,web,,point_relais,annulee,BIENVENUE10,139.14,False,True,139.14,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2026-007687,C947257,2026-05-22 00:00:00,web,,point_relais,annulee,BIENVENUE10,139.14,False,True,139.14,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2026-007688,C001647,2026-05-22 00:00:00,web,,point_relais,livree,,41.8,False,False,41.8,declare_verifie,True,False,False,False,False,False,UC001647,True,True
 CMD-2026-007689,C002865,2026-05-23 00:00:00,web,,domicile,livree,,143.7,False,False,143.7,declare_verifie,True,False,False,False,False,False,UC002865,True,True
 CMD-2026-007690,C000987,2026-05-23 00:00:00,web,,point_relais,livree,BIENVENUE10,52.51,False,True,52.51,declare_verifie,True,False,False,False,False,False,UC000987,True,True
@@ -7695,7 +7695,7 @@ CMD-2026-007693,C002368,2026-05-23 00:00:00,web,,point_relais,livree,,108.9,Fals
 CMD-2026-007694,C002641,2026-05-23 00:00:00,web,,domicile,livree,,124.8,False,False,124.8,declare_verifie,True,False,False,False,False,False,UC002641,True,True
 CMD-2026-007695,C001648,2026-05-23 00:00:00,web,,retrait_magasin,annulee,,116.9,False,False,116.9,declare_verifie,True,False,False,False,False,False,UC001648,True,True
 CMD-2026-007696,C001433,2026-05-23 00:00:00,web,,domicile,livree,,199.8,False,False,199.8,declare_verifie,True,False,False,False,False,False,UC001433,True,True
-CMD-2026-007697,C001333,2026-05-23 00:00:00,magasin,M02,achat_en_boutique,annulee,,300.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001333,True,True
+CMD-2026-007697,C001333,2026-05-23 00:00:00,magasin,M02,achat_en_boutique,annulee,,300.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001333,True,False
 CMD-2026-007698,C000692,2026-05-23 00:00:00,web,,domicile,livree,BIENVENUE10,223.83,False,True,223.83,declare_verifie,True,False,False,False,False,False,UC000692,True,True
 CMD-2026-007699,C000785,2026-05-23 00:00:00,web,,point_relais,livree,,340.7,False,False,340.7,declare_verifie,True,False,False,False,False,False,UC000785,True,True
 CMD-2026-007700,C001423,2026-05-23 00:00:00,marketplace,,domicile,livree,,309.7,False,False,309.7,declare_verifie,True,False,False,False,False,False,UC001423,True,True
@@ -7857,7 +7857,7 @@ CMD-2026-007855,C003001,2026-06-07 00:00:00,magasin,M03,achat_en_boutique,annule
 CMD-2026-007856,C002250,2026-06-07 00:00:00,web,,domicile,livree,FIDELE15,191.93,False,True,191.93,declare_verifie,True,False,False,False,False,False,UC002250,True,True
 CMD-2026-007857,C002888,2026-06-07 00:00:00,magasin,M03,achat_en_boutique,retournee,,200.8,False,False,200.8,declare_verifie,True,False,False,False,False,False,UC002888,True,True
 CMD-2026-007858,C002657,2026-06-07 00:00:00,web,,domicile,livree,BIENVENUE10,178.92,False,True,178.92,declare_verifie,True,False,False,False,False,False,UC002657,True,True
-CMD-2026-007859,C000801,2026-06-07 00:00:00,marketplace,,domicile,annulee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000801,True,True
+CMD-2026-007859,C000801,2026-06-07 00:00:00,marketplace,,domicile,annulee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000801,True,False
 CMD-2026-007860,C000078,2026-06-07 00:00:00,web,,domicile,livree,FIDELE15,98.43,False,True,98.43,declare_verifie,True,False,False,False,False,False,UC000078,True,True
 CMD-2026-007861,C001703,2026-06-07 00:00:00,magasin,M02,achat_en_boutique,livree,,34.9,False,False,34.9,declare_verifie,True,False,False,False,False,False,UC001703,True,True
 CMD-2026-007862,C003981,2026-06-07 00:00:00,magasin,M02,achat_en_boutique,annulee,,146.8,False,False,146.8,declare_verifie,True,False,False,False,False,False,UC003981,True,True
@@ -7899,14 +7899,14 @@ CMD-2026-007897,C001076,2026-06-10 00:00:00,web,,domicile,livree,,79.8,False,Fal
 CMD-2026-007898,C003725,2026-06-10 00:00:00,marketplace,,point_relais,livree,BIENVENUE10,110.61,False,True,110.61,declare_verifie,True,False,False,False,False,False,UC003725,True,True
 CMD-2026-007899,C003562,2026-06-10 00:00:00,web,,domicile,livree,,472.5,False,False,472.5,declare_verifie,True,False,False,False,False,False,UC003562,True,True
 CMD-2026-007900,C001715,2026-06-10 18:09:00,marketplace,,point_relais,livree,,223.6,False,False,223.6,declare_verifie,True,False,False,False,False,False,UC001715,True,True
-CMD-2026-007901,C000501,2026-06-10 00:00:00,web,,domicile,retournee,,113.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000501,True,True
+CMD-2026-007901,C000501,2026-06-10 00:00:00,web,,domicile,retournee,,113.9,False,False,,non_verifiable,False,False,False,False,False,False,UC000501,True,False
 CMD-2026-007902,C003028,2026-06-11 00:00:00,web,,point_relais,livree,,139.8,False,False,139.8,declare_verifie,True,False,False,False,False,False,UC003028,True,True
 CMD-2026-007903,C003324,2026-06-11 00:00:00,marketplace,,domicile,livree,,186.8,False,False,186.8,declare_verifie,True,False,False,False,False,False,UC003324,True,True
 CMD-2026-007904,C000764,2026-06-11 05:48:00,web,,domicile,livree,,72.7,False,False,72.7,corrige_x100,True,False,False,False,False,False,UC000764,True,True
 CMD-2026-007905,C001485,2026-06-11 00:00:00,web,,domicile,livree,,46.7,False,False,46.7,declare_verifie,True,False,False,False,False,False,UC001485,True,True
 CMD-2026-007906,C001081,2026-06-11 00:00:00,web,,point_relais,livree,,175.8,False,False,175.8,declare_verifie,True,False,False,False,False,False,UC001081,True,True
 CMD-2026-007907,C000591,2026-06-11 00:00:00,web,,point_relais,livree,FIDELE15,168.13,False,True,168.13,declare_verifie,True,False,False,False,False,False,UC000591,True,True
-CMD-2026-007908,C001646,2027-08-12 00:00:00,web,,domicile,retournee,,72.7,True,False,72.7,declare_verifie,True,False,False,False,False,False,UC001646,True,True
+CMD-2026-007908,C001646,2027-08-12 00:00:00,web,,domicile,retournee,,72.7,True,False,72.7,declare_verifie,True,False,False,False,False,False,UC001646,True,False
 CMD-2026-007909,C001690,2026-06-11 00:00:00,web,,domicile,livree,,173.8,False,False,173.8,declare_verifie,True,False,False,False,False,False,UC001690,True,True
 CMD-2026-007910,C001496,2026-06-11 00:00:00,magasin,M06,achat_en_boutique,retournee,,164.8,False,False,164.8,declare_verifie,True,False,False,False,False,False,UC001496,True,True
 CMD-2026-007911,C002963,2026-06-11 22:38:00,web,,point_relais,livree,FIDELE15,176.63,False,True,176.63,declare_verifie,True,False,False,False,False,False,UC002963,True,True
@@ -8148,7 +8148,7 @@ CMD-2026-008146,C001806,2026-06-30 01:58:00,web,,domicile,livree,,211.8,False,Fa
 CMD-2026-008147,C001275,2026-06-30 00:00:00,web,,domicile,livree,ETE30,186.06,False,True,186.06,declare_verifie,True,False,False,False,False,False,UC001275,True,True
 CMD-2026-008148,C003184,2026-06-30 00:00:00,web,,point_relais,livree,,213.8,False,False,213.8,declare_verifie,True,False,False,False,False,False,UC003184,True,True
 CMD-2026-008149,C001295,2026-06-30 00:00:00,web,,domicile,livree,ETE30,37.03,False,True,37.03,declare_verifie,True,False,False,False,False,False,UC001295,True,True
-CMD-2026-008150,C002790,2026-06-30 00:00:00,web,,point_relais,retournee,,32.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002790,True,True
+CMD-2026-008150,C002790,2026-06-30 00:00:00,web,,point_relais,retournee,,32.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002790,True,False
 CMD-2026-008151,C002577,2026-06-30 11:10:00,web,,domicile,livree,,79.8,False,False,79.8,declare_verifie,True,False,False,False,False,False,UC002577,True,True
 CMD-2026-008152,C000206,2026-06-30 00:00:00,web,,domicile,retournee,,124.9,False,False,124.9,declare_verifie,True,False,False,False,False,False,UC000206,True,True
 CMD-2026-008153,C001306,2026-06-30 00:00:00,web,,domicile,livree,,131.8,False,False,131.8,declare_verifie,True,False,False,False,False,False,UC001306,True,True
@@ -8222,7 +8222,7 @@ CMD-2026-008220,C004020,2026-07-06 00:00:00,web,,domicile,livree,SOLDES20,214.8,
 CMD-2026-008221,C002961,2026-07-06 08:07:00,magasin,M06,achat_en_boutique,livree,,148.8,False,False,148.8,declare_verifie,True,False,False,False,False,False,UC002961,True,True
 CMD-2026-008222,C000638,2026-07-06 00:00:00,web,,domicile,livree,,126.8,False,False,126.8,declare_verifie,True,False,False,False,False,False,UC000638,True,True
 CMD-2026-008223,C002572,2026-07-06 12:53:00,magasin,M06,achat_en_boutique,livree,,46.9,False,False,46.9,declare_verifie,True,False,False,False,False,False,UC002572,True,True
-CMD-2026-008224,C992691,2026-07-06 00:00:00,web,,point_relais,annulee,,85.7,False,False,85.7,declare_verifie,True,False,True,False,False,False,,False,True
+CMD-2026-008224,C992691,2026-07-06 00:00:00,web,,point_relais,annulee,,85.7,False,False,85.7,declare_verifie,True,False,True,False,False,False,,False,False
 CMD-2026-008225,C002073,2026-07-06 00:00:00,magasin,M02,achat_en_boutique,livree,SOLDES20,143.84,False,True,143.84,declare_verifie,True,False,False,False,False,False,UC002073,True,True
 CMD-2026-008226,C003904,2026-07-06 00:00:00,web,,domicile,livree,,117.9,False,False,117.9,declare_verifie,True,False,False,False,False,False,UC003904,True,True
 CMD-2026-008227,C002419,2026-07-06 00:00:00,web,,domicile,livree,FIDELE15,641.92,False,True,641.92,declare_verifie,True,False,False,False,False,False,UC002419,True,True
@@ -8358,7 +8358,7 @@ CMD-2026-008356,C003911,2026-07-17 01:32:00,magasin,M05,achat_en_boutique,livree
 CMD-2026-008357,C002669,2026-07-17 00:00:00,web,,retrait_magasin,livree,,162.7,False,False,162.7,declare_verifie,True,False,False,False,False,False,UC002669,True,True
 CMD-2026-008358,C003830,2026-07-17 00:00:00,web,,retrait_magasin,livree,,255.7,False,False,255.7,declare_verifie,True,False,False,False,False,False,UC003830,True,True
 CMD-2026-008359,C001533,2026-07-17 00:00:00,web,,domicile,livree,,72.8,False,False,72.8,declare_verifie,True,False,False,False,False,False,UC001533,True,True
-CMD-2026-008360,C002574,2026-07-17 00:00:00,marketplace,,domicile,retournee,SOLDES20,29.62,False,True,,non_verifiable,False,False,False,False,False,False,UC002574,True,True
+CMD-2026-008360,C002574,2026-07-17 00:00:00,marketplace,,domicile,retournee,SOLDES20,29.62,False,True,,non_verifiable,False,False,False,False,False,False,UC002574,True,False
 CMD-2026-008361,C003991,2026-07-17 00:00:00,web,,point_relais,livree,SOLDES20,170.96,False,True,170.96,declare_verifie,True,False,False,False,False,False,UC003991,True,True
 CMD-2026-008362,C003955,2026-07-17 00:00:00,web,,domicile,livree,,24.8,False,False,24.8,declare_verifie,True,False,False,False,False,False,UC003955,True,True
 CMD-2026-008363,C002991,2026-07-17 00:00:00,web,,domicile,livree,,99.9,False,False,99.9,declare_verifie,True,False,False,False,False,False,UC002991,True,True
@@ -8409,7 +8409,7 @@ CMD-2026-008407,C001211,2026-07-20 00:00:00,web,,domicile,livree,,565.5,False,Fa
 CMD-2026-008408,C001677,2026-07-20 00:00:00,magasin,M03,achat_en_boutique,livree,FIDELE15,67.06,False,True,67.06,declare_verifie,True,False,False,False,False,False,UC001677,True,True
 CMD-2026-008409,C002894,2026-07-20 00:00:00,web,,point_relais,retournee,BIENVENUE10,36.31,False,True,36.31,declare_verifie,True,False,False,False,False,False,UC002894,True,True
 CMD-2026-008410,C002459,2026-07-20 00:00:00,web,,point_relais,livree,,424.6,False,False,424.6,declare_verifie,True,False,False,False,False,False,UC002459,True,True
-CMD-2026-008411,C001785,2026-07-20 00:00:00,web,,retrait_magasin,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001785,True,True
+CMD-2026-008411,C001785,2026-07-20 00:00:00,web,,retrait_magasin,retournee,,4.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001785,True,False
 CMD-2026-008412,C003413,2026-07-20 00:00:00,web,,domicile,livree,,91.9,False,False,91.9,declare_verifie,True,False,False,False,False,False,UC003413,True,True
 CMD-2026-008413,C003916,2026-07-20 00:00:00,web,,domicile,retournee,,238.8,False,False,238.8,declare_verifie,True,False,False,False,False,False,UC003916,True,True
 CMD-2026-008414,C001677,2026-07-20 21:45:00,web,,point_relais,livree,,301.8,False,False,301.8,declare_verifie,True,False,False,False,False,False,UC001677,True,True
@@ -8445,7 +8445,7 @@ CMD-2026-008443,C002176,2026-07-23 00:00:00,marketplace,,domicile,livree,FIDELE1
 CMD-2026-008444,C000405,2026-07-23 00:00:00,web,,point_relais,retournee,BIENVENUE10,128.61,False,True,128.61,declare_verifie,True,False,False,False,False,False,UC000405,True,True
 CMD-2026-008445,C000016,2026-07-23 00:00:00,magasin,M02,achat_en_boutique,livree,BIENVENUE10,231.84,False,True,231.84,declare_verifie,True,False,False,False,False,False,UC000016,True,True
 CMD-2026-008446,C000659,2026-07-23 10:40:00,web,,point_relais,livree,,124.9,False,False,124.9,corrige_signe,True,False,False,False,False,False,UC000659,True,True
-CMD-2026-008447,C003808,2027-06-12 00:00:00,web,,point_relais,annulee,SOLDES20,89.54,True,True,89.54,declare_verifie,True,False,False,False,False,False,UC003808,True,True
+CMD-2026-008447,C003808,2027-06-12 00:00:00,web,,point_relais,annulee,SOLDES20,89.54,True,True,89.54,declare_verifie,True,False,False,False,False,False,UC003808,True,False
 CMD-2026-008448,C000245,2026-07-23 00:00:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC000245,True,True
 CMD-2026-008449,C002565,2026-07-23 00:00:00,web,,domicile,livree,BIENVENUE10,42.61,False,True,42.61,declare_verifie,True,False,False,False,False,False,UC002565,True,True
 CMD-2026-008450,C001379,2026-07-23 00:00:00,web,,point_relais,livree,,178.8,False,False,178.8,declare_verifie,True,False,False,False,False,False,UC001379,True,True
@@ -8493,7 +8493,7 @@ CMD-2026-008491,C002343,2026-07-26 00:00:00,magasin,M04,achat_en_boutique,retour
 CMD-2026-008492,C002009,2026-07-26 11:18:00,web,,domicile,livree,,391.7,False,False,391.7,declare_verifie,True,False,False,False,False,False,UC002009,True,True
 CMD-2026-008493,C000028,2026-07-26 00:00:00,web,,retrait_magasin,retournee,,174.8,False,False,174.8,declare_verifie,True,False,False,False,False,False,UC000028,True,True
 CMD-2026-008494,C003274,2026-07-26 00:00:00,web,,domicile,annulee,SOLDES20,60.02,False,True,60.02,declare_verifie,True,False,False,False,False,False,UC003274,True,True
-CMD-2026-008495,C003983,2026-07-26 00:00:00,web,,domicile,annulee,SOLDES20,178.24,False,True,,non_verifiable,False,False,False,False,False,False,UC003983,True,True
+CMD-2026-008495,C003983,2026-07-26 00:00:00,web,,domicile,annulee,SOLDES20,178.24,False,True,,non_verifiable,False,False,False,False,False,False,UC003983,True,False
 CMD-2026-008496,C002540,2026-07-26 00:00:00,magasin,M03,achat_en_boutique,livree,SOLDES20,266.08,False,True,,non_verifiable,False,False,False,False,False,False,UC002540,True,False
 CMD-2026-008497,C001533,2026-07-26 00:00:00,web,,point_relais,livree,,117.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001533,True,False
 CMD-2026-008498,C001913,2026-07-26 00:00:00,web,,domicile,livree,,162.7,False,False,162.7,declare_verifie,True,False,False,False,False,False,UC001913,True,True
@@ -8540,7 +8540,7 @@ CMD-2026-008538,C003163,2026-07-29 00:00:00,magasin,M04,achat_en_boutique,livree
 CMD-2026-008539,C003081,2026-07-29 00:00:00,web,,point_relais,livree,SOLDES20,94.42,False,True,94.42,declare_verifie,True,False,False,False,False,False,UC003081,True,True
 CMD-2026-008540,C003452,2026-07-29 00:00:00,web,,domicile,livree,SOLDES20,123.04,False,True,123.04,declare_verifie,True,False,False,False,False,False,UC003452,True,True
 CMD-2026-008541,C000753,2026-07-29 00:00:00,web,,domicile,livree,,260.8,False,False,260.8,declare_verifie,True,False,False,False,False,False,UC000753,True,True
-CMD-2026-008542,C003396,2026-07-29 00:00:00,marketplace,,domicile,retournee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,False,False,UC003396,True,True
+CMD-2026-008542,C003396,2026-07-29 00:00:00,marketplace,,domicile,retournee,SOLDES20,4.9,False,True,,non_verifiable,False,False,False,False,False,False,UC003396,True,False
 CMD-2026-008543,C001528,2026-07-29 23:50:00,web,,point_relais,livree,SOLDES20,78.34,False,True,78.34,declare_verifie,True,False,False,False,False,False,UC001528,True,True
 CMD-2026-008544,C003753,2026-07-30 00:00:00,web,,domicile,livree,SOLDES20,102.24,False,True,102.24,declare_verifie,True,False,False,False,False,False,UC003753,True,True
 CMD-2026-008545,C002424,2026-07-30 00:00:00,web,,domicile,livree,SOLDES20,131.84,False,True,131.84,declare_verifie,True,False,False,False,False,False,UC002424,True,True
@@ -8580,7 +8580,7 @@ CMD-2026-008578,C002138,2026-08-02 00:00:00,web,,domicile,livree,,105.8,False,Fa
 CMD-2026-008579,C000886,2026-08-02 00:00:00,magasin,M06,achat_en_boutique,livree,,78.9,False,False,78.9,declare_verifie,True,False,False,False,False,False,UC000886,True,True
 CMD-2026-008580,C000529,2026-08-02 00:00:00,web,,point_relais,livree,,186.7,False,False,186.7,declare_verifie,True,False,False,False,False,False,UC000529,True,True
 CMD-2026-008581,C000848,2026-08-02 00:00:00,web,,domicile,livree,,189.8,False,False,189.8,declare_verifie,True,False,False,False,False,False,UC000848,True,True
-CMD-2026-008582,C001208,2026-08-02 00:00:00,web,,point_relais,retournee,,327.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001208,True,True
+CMD-2026-008582,C001208,2026-08-02 00:00:00,web,,point_relais,retournee,,327.7,False,False,,non_verifiable,False,False,False,False,False,False,UC001208,True,False
 CMD-2026-008583,C003666,2026-08-02 00:00:00,magasin,M06,achat_en_boutique,livree,,107.9,False,False,,non_verifiable,False,False,False,False,True,False,UC003666,True,False
 CMD-2026-008584,C003772,2026-08-02 00:00:00,magasin,M02,achat_en_boutique,livree,,46.9,False,False,,non_verifiable,False,False,False,False,False,False,UC003772,True,False
 CMD-2026-008585,C002832,2026-08-02 00:00:00,web,,domicile,livree,,97.9,False,False,97.9,declare_verifie,True,False,False,False,False,False,UC002832,True,True
@@ -8832,7 +8832,7 @@ CMD-2026-008830,C000559,2026-08-20 00:00:00,web,,point_relais,livree,,123.9,Fals
 CMD-2026-008831,C002340,2026-08-20 00:00:00,web,,domicile,livree,,341.6,False,False,341.6,declare_verifie,True,False,False,False,False,False,UC002340,True,True
 CMD-2026-008832,C001160,2026-08-20 00:00:00,web,,domicile,livree,,127.9,False,False,127.9,declare_verifie,True,False,False,False,False,False,UC001160,True,True
 CMD-2026-008833,C001280,2026-08-20 00:00:00,web,,domicile,livree,,282.7,False,False,282.7,declare_verifie,True,False,False,False,False,False,UC001280,True,True
-CMD-2026-008834,C003503,2026-08-20 00:00:00,web,,point_relais,retournee,,252.7,False,False,,non_verifiable,False,False,False,False,False,False,UC003503,True,True
+CMD-2026-008834,C003503,2026-08-20 00:00:00,web,,point_relais,retournee,,252.7,False,False,,non_verifiable,False,False,False,False,False,False,UC003503,True,False
 CMD-2026-008835,C003650,2026-08-20 00:00:00,magasin,M05,achat_en_boutique,livree,,205.8,False,False,205.8,declare_verifie,True,False,False,False,False,False,UC003650,True,True
 CMD-2026-008836,C002679,2026-08-20 00:00:00,magasin,M01,achat_en_boutique,livree,,174.7,False,False,174.7,declare_verifie,True,False,False,False,False,False,UC002679,True,True
 CMD-2026-008837,C000825,2026-08-20 00:00:00,web,,domicile,livree,,364.7,False,False,364.7,declare_verifie,True,False,False,False,False,False,UC000825,True,True
@@ -8915,7 +8915,7 @@ CMD-2026-008913,C004104,2026-08-25 00:00:00,web,,point_relais,livree,,171.8,Fals
 CMD-2026-008914,C003901,2026-08-26 00:00:00,web,,retrait_magasin,livree,,90.7,False,False,90.7,declare_verifie,True,False,False,False,False,False,UC003901,True,True
 CMD-2026-008915,C000968,2026-08-26 00:00:00,web,,retrait_magasin,livree,,307.7,False,False,307.7,declare_verifie,True,False,False,False,False,False,UC000968,True,True
 CMD-2026-008916,C003122,2026-08-26 00:00:00,web,,domicile,retournee,,194.8,False,False,194.8,declare_verifie,True,False,False,False,False,False,UC003122,True,True
-CMD-2026-008917,C003503,2026-08-26 00:00:00,magasin,M04,achat_en_boutique,annulee,,21.9,False,False,,non_verifiable,False,False,False,False,True,False,UC003503,True,True
+CMD-2026-008917,C003503,2026-08-26 00:00:00,magasin,M04,achat_en_boutique,annulee,,21.9,False,False,,non_verifiable,False,False,False,False,True,False,UC003503,True,False
 CMD-2026-008918,C003269,2026-08-26 00:00:00,web,,domicile,livree,FIDELE15,34.56,False,True,34.56,declare_verifie,True,False,False,False,False,False,UC003269,True,True
 CMD-2026-008919,C003119,2026-08-26 12:36:00,web,,domicile,livree,,93.8,False,False,93.8,reconstitue,True,False,False,False,False,False,UC003119,True,True
 CMD-2026-008920,C003904,2026-08-26 00:00:00,web,,domicile,livree,,197.8,False,False,197.8,declare_verifie,True,False,False,False,False,False,UC003904,True,True
@@ -9039,7 +9039,7 @@ CMD-2026-009037,C002604,2026-09-02 17:43:00,web,,point_relais,retournee,,68.8,Fa
 CMD-2026-009038,C002614,2026-09-02 00:00:00,web,,domicile,livree,,147.9,False,False,,non_verifiable,False,False,False,False,True,False,UC002614,True,False
 CMD-2026-009039,C002393,2026-09-02 00:00:00,magasin,M02,achat_en_boutique,livree,BIENVENUE10,94.23,False,True,94.23,declare_verifie,True,False,False,False,False,False,UC002393,True,True
 CMD-2026-009040,C002614,2026-09-02 00:00:00,web,,domicile,livree,,163.9,False,False,163.9,reconstitue,True,False,False,False,False,False,UC002614,True,True
-CMD-2026-009041,C002884,2026-09-02 23:02:00,web,,point_relais,annulee,,235.8,False,False,,non_verifiable,False,False,False,False,True,False,UC002884,True,True
+CMD-2026-009041,C002884,2026-09-02 23:02:00,web,,point_relais,annulee,,235.8,False,False,,non_verifiable,False,False,False,False,True,False,UC002884,True,False
 CMD-2026-009042,C001764,2026-09-03 00:19:00,web,,domicile,annulee,,45.8,False,False,45.8,declare_verifie,True,False,False,False,False,False,UC001764,True,True
 CMD-2026-009043,C002700,2026-09-03 00:00:00,magasin,M06,achat_en_boutique,livree,,250.6,False,False,250.6,declare_verifie,True,False,False,False,False,False,UC002700,True,True
 CMD-2026-009044,C002475,2026-09-03 00:00:00,web,,point_relais,retournee,,199.8,False,False,199.8,declare_verifie,True,False,False,False,False,False,UC002475,True,True
@@ -9051,7 +9051,7 @@ CMD-2026-009049,C002340,2026-09-03 00:00:00,web,,domicile,livree,,90.7,False,Fal
 CMD-2026-009050,C002237,2026-09-03 00:00:00,web,,point_relais,livree,BIENVENUE10,127.71,False,True,127.71,declare_verifie,True,False,False,False,False,False,UC002237,True,True
 CMD-2026-009051,C001444,2026-09-03 11:46:00,web,,point_relais,livree,FIDELE15,131.58,False,True,131.58,declare_verifie,True,False,False,False,False,False,UC001444,True,True
 CMD-2026-009052,C001578,2026-09-03 00:00:00,web,,domicile,livree,,104.9,False,False,,non_verifiable,False,False,False,False,False,False,UC001578,True,False
-CMD-2026-009053,C002622,2026-09-03 00:00:00,web,,domicile,retournee,,39.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002622,True,True
+CMD-2026-009053,C002622,2026-09-03 00:00:00,web,,domicile,retournee,,39.8,False,False,,non_verifiable,False,False,False,False,False,False,UC002622,True,False
 CMD-2026-009054,C002631,2026-09-03 00:00:00,web,,retrait_magasin,livree,,107.9,False,False,107.9,declare_verifie,True,False,False,False,False,False,UC002631,True,True
 CMD-2026-009055,C002270,2026-09-03 00:00:00,web,,domicile,livree,,54.8,False,False,54.8,declare_verifie,True,False,False,False,False,False,UC002270,True,True
 CMD-2026-009056,C000165,2026-09-03 00:00:00,magasin,M06,achat_en_boutique,livree,,219.8,False,False,219.8,declare_verifie,True,False,False,False,False,False,UC000165,True,True
@@ -9255,7 +9255,7 @@ CMD-2026-009253,C000877,2026-09-15 00:57:00,web,,domicile,livree,,147.9,False,Fa
 CMD-2026-009254,C000130,2026-09-15 02:36:00,web,,retrait_magasin,retournee,,128.7,False,False,128.7,declare_verifie,True,False,False,False,False,False,UC000130,True,True
 CMD-2026-009255,C000609,2026-09-15 00:00:00,web,,domicile,livree,FIDELE15,109.56,False,True,109.56,declare_verifie,True,False,False,False,False,False,UC000609,True,True
 CMD-2026-009256,C001672,2026-09-15 00:00:00,web,,domicile,livree,,66.7,False,False,66.7,declare_verifie,True,False,False,False,False,False,UC001672,True,True
-CMD-2026-009257,,2026-09-15 00:00:00,marketplace,,domicile,annulee,,157.8,False,False,157.8,reconstitue,True,True,False,False,False,False,,False,True
+CMD-2026-009257,,2026-09-15 00:00:00,marketplace,,domicile,annulee,,157.8,False,False,157.8,reconstitue,True,True,False,False,False,False,,False,False
 CMD-2026-009258,C002047,2026-09-15 00:00:00,web,,domicile,livree,,62.8,False,False,62.8,declare_verifie,True,False,False,False,False,False,UC002047,True,True
 CMD-2026-009259,C003440,2026-09-15 00:00:00,web,,point_relais,livree,FIDELE15,164.73,False,True,164.73,declare_verifie,True,False,False,False,False,False,UC003440,True,True
 CMD-2026-009260,C002343,2026-09-15 00:00:00,magasin,M01,achat_en_boutique,livree,,238.8,False,False,238.8,declare_verifie,True,False,False,False,False,False,UC002343,True,True
@@ -9336,7 +9336,7 @@ CMD-2026-009334,C002470,2026-09-20 10:37:00,magasin,M03,achat_en_boutique,livree
 CMD-2026-009335,C003382,2026-09-20 00:00:00,magasin,M03,achat_en_boutique,retournee,,27.9,False,False,27.9,declare_verifie,True,False,False,False,False,False,UC003382,True,True
 CMD-2026-009336,C000546,2026-09-20 15:19:00,magasin,M01,achat_en_boutique,livree,,65.9,False,False,65.9,declare_verifie,True,False,False,False,False,False,UC000546,True,True
 CMD-2026-009337,C002124,2026-09-20 00:00:00,web,,domicile,livree,,170.8,False,False,170.8,declare_verifie,True,False,False,False,False,False,UC002124,True,True
-CMD-2026-009338,C001119,2026-09-20 21:21:00,web,,domicile,retournee,,175.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001119,True,True
+CMD-2026-009338,C001119,2026-09-20 21:21:00,web,,domicile,retournee,,175.8,False,False,,non_verifiable,False,False,False,False,False,False,UC001119,True,False
 CMD-2026-009339,C001669,2026-09-21 00:00:00,magasin,M02,achat_en_boutique,livree,,57.9,False,False,57.9,declare_verifie,True,False,False,False,False,False,UC001669,True,True
 CMD-2026-009340,C000019,2026-09-21 00:00:00,magasin,M01,achat_en_boutique,livree,BIENVENUE10,89.91,False,True,89.91,declare_verifie,True,False,False,False,False,False,UC000019,True,True
 CMD-2026-009341,C000380,2026-09-21 00:00:00,web,,domicile,livree,,222.7,False,False,222.7,declare_verifie,True,False,False,False,False,False,UC000380,True,True
