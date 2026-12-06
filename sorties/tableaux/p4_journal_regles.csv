@@ -1,0 +1,27 @@
+﻿etape,regle,justification,volume,unite
+4.1,Commandes annulées exclues de la récence et de la fréquence,Commande jamais honorée : pas un achat,420,commandes
+4.1,Commandes retournées comptées dans la récence et la fréquence (0 € de montant) si le taux de retour du client ≤ 50%,Le client a reçu le produit : intérêt réel ; le retour est remboursé,486,commandes
+4.1,Commandes retournées écartées : client au taux de retour > 50%,Plus d'une commande sur deux renvoyée : intérêt non fiable (analyse 4.1.1),165,commandes
+4.2,Date de naissance remplacée par une tranche d'âge à la date de coupure,Variable utile au marketing sans donnée identifiante ; « inconnue » si la date manque,369,clients à âge inconnu
+4.2,"Ancienneté comptée depuis la date d'entrée (inscription ou premier achat, la plus ancienne)",Un client peut acheter avant de créer son compte,0,clients
+4.2,Clients inscrits après la date de coupure exclus de la table à cette date,Ils n'existaient pas encore (sert au jeu prédictif au 31/03/2026),386,clients au 31/03/2026
+4.3,"Récence vide, fréquence et montant à 0 pour les clients sans achat",Une ligne par client réel ; pas de valeur inventée pour la récence,368,clients
+4.3,Panier moyen = montant / commandes livrées,Un retour ne doit pas faire baisser le panier moyen ; il se lit dans taux_retour,3638,clients
+4.4,"Scores R et M par quintiles des acheteurs, F par seuils fixes (1, 2, 3, 4-5, 6+)",44 % des acheteurs n'ont qu'un achat : des quintiles de F seraient confondus,3638,clients notés
+4.4,Segment « Champions »,Règle lisible sur les scores R et F (tableau 4.4),353,clients
+4.4,Segment « Fidèles »,Règle lisible sur les scores R et F (tableau 4.4),447,clients
+4.4,Segment « Nouveaux »,Règle lisible sur les scores R et F (tableau 4.4),504,clients
+4.4,Segment « À risque »,Règle lisible sur les scores R et F (tableau 4.4),292,clients
+4.4,Segment « En sommeil »,Règle lisible sur les scores R et F (tableau 4.4),1160,clients
+4.4,Segment « Occasionnels »,Règle lisible sur les scores R et F (tableau 4.4),882,clients
+4.4,Segment « Sans achat »,Règle lisible sur les scores R et F (tableau 4.4),368,clients
+4.5,"Catégorie et matière préférées : la plus achetée en quantité (puis montant, puis ordre alphabétique)",Compter en montant favoriserait les produits chers,3633,clients
+4.5,Lignes hors catalogue ignorées pour la catégorie et la matière,Produit inconnu : ni catégorie ni matière,85,lignes
+4.5,Délai moyen entre achats vide pour les clients à un seul achat,Pas d'écart mesurable avec un seul achat,1612,clients
+4.6,"Marge brute estimée en HT (prix payé / 1,2 − coût de revient), sur les lignes des commandes livrées",Le coût de revient est hors taxe ; une commande retournée est remboursée,3638,clients
+4.6,Lignes sans coût de revient (produit hors catalogue) ignorées dans la marge,Pas de coût connu : on n'en invente pas,80,lignes
+4.6,"Taux de retour = retournées / (livrées + retournées), tous retours compris",Les annulées n'ont jamais été reçues ; vide si rien n'a été reçu,3769,clients
+4.7,"VIP : F ≥ 4, M = 5, dernier achat ≤ 365 jours, contactable","Fidèles, dépensiers et encore actifs",180,clients
+4.7,"Réactivation : dernier achat entre 181 et 365 jours, contactable, hors VIP",Définition de la fiche de cadrage ; liste exclusive,337,clients
+4.7,"Nouveau client : un seul achat dans les 90 derniers jours, contactable",Définition de la fiche de cadrage,112,clients
+4.7,Clients éligibles mais non contactables retirés des listes,Pas de campagne e-mail sans e-mail valide et opt-in (RGPD),547,clients

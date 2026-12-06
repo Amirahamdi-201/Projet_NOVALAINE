@@ -1,0 +1,6 @@
+﻿seuil,clients_au_dessus,retours_retires,clients_sans_achat_en_plus,commandes_achat,retenu
+25%,412,469,131,7779,False
+33%,303,347,131,7901,False
+50%,145,165,131,8083,True
+75%,131,135,131,8113,False
+100%,0,0,0,8248,False

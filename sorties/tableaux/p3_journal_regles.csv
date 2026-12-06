@@ -19,5 +19,5 @@
 3.5,Commande portée par deux fiches du même client : une seule ligne gardée,"Après fusion des fiches, les deux lignes sont identiques : c'est la même commande.",4,commandes
 3.5,Commandes orphelines gardées sans client réel (client_identifie = False),Pas de client_id (47) ou client_id absent de clients.csv (114  tous différents) : aucun moyen de retrouver le client. Pas de client créé  pour ne pas fausser la RFM. Exclues des commandes valides ; 21 688 € de commandes livrées vérifiées présentés à part dans le pont du CA.,161,commandes
 3.5,Commandes antérieures à l'inscription recalculées avec l'inscription du client réel,La règle de survie garde la première inscription : la plupart de ces écarts venaient de la seconde fiche.,1,commandes restantes
-3.7,Commandes valides identifiées (définition de la phase 0),"Unique, client réel, datée au plus tard le 30/09/2026, montant vérifié ou reconstitué.",8763,commandes
+3.7,Commandes valides identifiées (définition de la phase 0),"Unique, client réel, datée au plus tard le 30/09/2026, montant vérifié ou reconstitué.",8668,commandes
 3.7,Pont du CA : du CA déclaré brut au CA net des commandes valides livrées,CA net 1 275 984.57 € ; le pont boucle au centime.,10,étapes
