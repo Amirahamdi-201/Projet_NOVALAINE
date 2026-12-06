@@ -10,5 +10,5 @@ C08,Modalités dans les référentiels,OK,modalités hors référentiel : aucune
 C09,Contactabilité e-mail cohérente,OK,"2259 fiches contactables sur 4160, avant dédoublonnage"
 C10,Réconciliation du CA au centime,OK,écart du pont : 0.00 €
 C11,Un client réel = une ligne,OK,4006 clients réels pour 4160 fiches
-C12,Aucune donnée identifiante dans les tables finales,EN ATTENTE,clients_360 prêt ; attend dataset_rachat
-C13,Pas de fuite temporelle,EN ATTENTE,attend dataset_rachat (phase 5)
+C12,Aucune donnée identifiante dans les tables finales,OK,"colonnes identifiantes : {'clients_360': [], 'dataset_rachat': []}"
+C13,Pas de fuite temporelle,OK,"dates des variables ≤ 31/03/2026, cible binaire"

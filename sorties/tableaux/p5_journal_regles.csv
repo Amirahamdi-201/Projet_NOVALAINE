@@ -1,0 +1,5 @@
+﻿etape,regle,justification,volume,unite
+5.1,Jeu limité aux clients ayant au moins un achat au 31/03/2026,Un rachat suppose un premier achat,661,clients exclus
+5.1,rachat_6m = au moins une commande valide livrée ou retournée du 01/04 au 30/09/2026,Une commande annulée n'est pas un achat (cohérent avec la phase 4),504,clients à 1
+5.1,Colonnes cible_* retirées du jeu prédictif,"Listes de campagne, à ne pas confondre avec la cible",3,colonnes
+5.2,"Régression logistique (bonus) : 70 % apprentissage / 30 % test stratifiés, classes équilibrées",AUC test 0.686 contre 0.653 pour le segment RFM seul,888,clients de test
