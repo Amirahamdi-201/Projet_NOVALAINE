@@ -2,7 +2,7 @@
 
 Projet NOVALAINE, groupe 3. Ce journal suit le format demandé par le brief : pour chaque décision, les alternatives et la justification ; pour chaque prompt, l'outil, le texte, la réponse obtenue, ce qui a été corrigé ou rejeté et pourquoi.
 
-Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4) et segmentation K-means en bonus (section 4 bis). Les parties des autres membres et les phases 5 à 7 restent à ajouter.
+Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4), segmentation K-means en bonus (section 4 bis), jeu prédictif du rachat à 6 mois avec un modèle de référence et dictionnaire des données (phase 5). Les parties des autres membres et les phases 6 et 7 restent à ajouter.
 
 Outils utilisés :
 - **Claude (Anthropic), dans l'application Claude** : revue de code, écriture et exécution du code pandas des phases 2 et 3, rédaction des tickets Jira et des notes. Le code a été exécuté et vérifié à chaque étape avant d'être intégré au notebook principal.
@@ -37,6 +37,10 @@ Outils utilisés :
 | D23 | VIP : F ≥ 4, M = 5 et dernier achat il y a un an au plus. Listes cibles exclusives, priorité VIP, puis réactivation, puis nouveau client, contactables seulement | VIP sans condition de récence (468 éligibles) ; top 10 % du montant ; listes qui se recoupent | Un client absent depuis deux ans n'est plus un VIP. Un client ne reçoit qu'une campagne et le budget se répartit sans double compte | 180 VIP, 337 réactivation, 112 nouveaux clients |
 | D24 | Réactivation selon la fiche de cadrage (181 à 365 jours) ; les clients « À risque » sont présentés dans les recommandations | Élargir la fenêtre de réactivation | Respecter la définition votée par le groupe ; les À risque (292 clients, 190 028 € de CA) méritent une campagne de reconquête à part | 292 clients |
 | D25 | Segmentation K-means en bonus, hors de clients_360 ; essais à 4 et 6 groupes, sur R, F, M puis sur R, F, M et comportement | Remplacer la règle par le K-means ; ajouter une colonne de groupe à clients_360 | La règle est lisible et stable d'un export à l'autre ; les groupes du K-means changent à chaque export. Le K-means enrichi à 4 groupes est instable et n'est pas interprété | 3 638 acheteurs |
+| D26 | Jeu prédictif limité aux clients ayant au moins un achat au 31/03/2026. Écart assumé avec le brief, qui parle de « une ligne par client réel connu au 31/03/2026 » | Suivre le brief à la lettre : tous les clients connus, avec un indicateur « déjà acheteur » | Un rachat suppose un premier achat ; pour un client sans achat, la question serait celle d'un premier achat, et ses variables de comportement sont vides. Écart relevé en relisant le brief au moment du dictionnaire, et maintenu par l'équipe, avec la justification écrite dans le notebook | 2 959 clients gardés, 661 exclus |
+| D27 | rachat_6m = au moins une commande valide livrée ou retournée du 01/04 au 30/09/2026 | Toutes les commandes valides, annulées comprises (17,7 % de rachats) ; livrées seulement (16,0 %) | Cohérent avec la phase 4 : une commande annulée n'est pas un achat. Pas de seuil de retour ici : un retour pendant la période cible montre que le client est revenu acheter | 504 clients à 1 (17,0 %) |
+| D28 | Régression logistique (bonus) sans le montant total, la marge, le nombre de commandes livrées ni le pays ; classes équilibrées | Garder toutes les variables | Le montant est presque exactement la fréquence multipliée par le panier moyen : avec les trois, les coefficients se compensaient et devenaient illisibles. 96 % des clients sont en France | AUC test 0,69 (0,65 pour le segment seul) |
+| D29 | Dictionnaire des données généré par le notebook : définitions écrites à la main, type et valeurs possibles calculés sur les tables | Dictionnaire rédigé entièrement à la main | Il reste juste si les données ou les règles changent ; le notebook s'arrête si une colonne n'a pas de définition | 34 variables, 3 tables |
 
 ## 2. Prompts et analyse critique
 
@@ -155,6 +159,21 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - **Réponse** : les fichiers étaient écrits par le notebook exécuté dans l'environnement de Claude, mais seul le notebook avait été copié sur le PC.
 - **Corrigé** : les sorties sont copiées à chaque étape, en plus du notebook.
 
+### P16. Ce qui reste dans la phase 5
+
+- **Outil** : Claude
+- **Prompt** : « Ok donc tout ce qui reste pour la phase 5 c'est la régression logistique, rachat_6m et dataset_rachat_6m.csv, c'est ça ? »
+- **Réponse** : Claude a distingué ce que le brief exige (cible, jeu de données, contrôles) du bonus (régression logistique), puis a posé deux décisions : quelles commandes comptent comme un rachat, et quels clients mettre dans le jeu.
+- **Analyse** : relire le brief avant de coder a évité de traiter un bonus comme une obligation et a fait apparaître deux choix de définition qui changent la cible.
+
+### P17. Régression logistique sur rachat_6m (bonus)
+
+- **Outil** : Claude
+- **Prompt** : validation du plan proposé (découpage 70/30 stratifié, variables, AUC, comparaison avec le segment RFM, coefficients).
+- **Réponse** : AUC 0,69 sur le test contre 0,65 pour le segment seul ; la récence et le canal d'acquisition pèsent le plus.
+- **Corrigé ou rejeté** : la première version gardait le montant, la fréquence et le panier moyen ensemble. Les coefficients se compensaient (montant fortement positif, fréquence et panier négatifs) : ils étaient illisibles. Le montant, la marge, le nombre de commandes livrées et le pays ont été retirés ; l'AUC est passée de 0,70 à 0,69, mais les coefficients ont retrouvé un sens.
+- **Analyse** : un modèle peut bien prédire avec des coefficients absurdes. Pour l'interpréter, il faut retirer les variables redondantes, même au prix d'un point d'AUC.
+
 ## 3. Erreurs de l'IA relevées
 
 - Lecture des années à deux chiffres (ChatGPT, audit) : 91 dates fausses.
@@ -169,6 +188,7 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - Sorties de la phase 4 produites dans l'environnement de l'IA mais pas copiées sur le PC.
 - Tableau de scores affiché sans titre ; même erreur de format qu'en phase 3 (remplacement de virgules qui supprimait une virgule dans un texte), répétée une fois.
 
+- Régression logistique avec des variables redondantes (montant = fréquence × panier) : coefficients de signe trompeur dans la première version.
 Toutes ont été repérées par une relecture humaine, une question de l'équipe ou un contrôle chiffré, puis corrigées.
 
 ## 4. Revue de code croisée

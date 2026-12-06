@@ -1,0 +1,25 @@
+﻿variable,coefficient,rapport_de_chances
+recence_jours,-0.599,0.55
+canal_acquisition_Google Ads,0.474,1.61
+canal_acquisition_Newsletter,0.459,1.58
+anciennete_jours,-0.275,0.76
+tranche_age_25-34,0.265,1.3
+tranche_age_65 et +,0.217,1.24
+frequence,0.185,1.2
+taux_retour,0.173,1.19
+tranche_age_35-44,-0.168,0.85
+delai_moyen_entre_achats,0.139,1.15
+tranche_age_55-64,0.138,1.15
+part_commandes_web,0.115,1.12
+canal_acquisition_Marketplace,0.113,1.12
+nb_categories_distinctes,-0.106,0.9
+canal_acquisition_Direct,0.1,1.11
+canal_acquisition_Instagram,0.087,1.09
+a_utilise_code_bienvenue,0.083,1.09
+panier_moyen,-0.078,0.92
+part_commandes_promo,-0.072,0.93
+opt_in_email,0.067,1.07
+email_valide,-0.046,0.96
+tranche_age_inconnue,-0.031,0.97
+canal_acquisition_Parrainage,0.013,1.01
+tranche_age_45-54,0.003,1.0

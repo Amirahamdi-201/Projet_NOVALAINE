@@ -106,6 +106,20 @@ Du CA déclaré dans l'export brut au CA net des commandes valides livrées, en 
 - Test de non-fuite : au 31/03/2026, retirer les 2 394 commandes postérieures à la coupure ne change aucune valeur de la table. C'est la preuve que la fonction peut servir telle quelle pour le jeu prédictif (phase 5). Bonne démonstration pour la soutenance.
 - Journal de la phase 4 : 26 règles (p4_journal_regles.csv). Figure p4_segments.png : part des clients et du CA par segment.
 
+## Phase 5 : jeu prédictif du rachat à 6 mois
+
+- Clients du jeu : les 2 959 clients qui avaient au moins un achat au 31/03/2026 (sur 3 620 clients connus à cette date). Les 661 sans achat sont exclus : pour eux, la question serait celle d'un premier achat, pas d'un rachat.
+- Écart avec le brief à assumer devant le jury : le brief parle d'« une ligne par client réel connu au 31/03/2026 ». Choix maintenu : prédire un rachat n'a de sens que pour un client qui a déjà acheté, et les 661 non-acheteurs n'ont ni récence, ni fréquence, ni panier. Les mélanger reviendrait à prédire deux phénomènes différents (premier achat et rachat) avec un seul modèle. Justification écrite dans le notebook (5.1) et dans le journal IA (D26).
+- Variables : les mêmes que clients_360, calculées au 31/03/2026 par construire_features avec les seules commandes antérieures (test de non-fuite).
+- Cible rachat_6m : au moins une commande valide livrée ou retournée entre le 01/04 et le 30/09/2026. Une commande annulée n'est pas un rachat, comme en phase 4. Effet du choix : 504 clients à 1 (17,0 %) ; en comptant les annulées, 523 (17,7 %) ; avec les seules livrées, 472 (16,0 %).
+- Taux de rachat selon le segment au 31/03/2026 : Champions 33,7 %, Fidèles 25,6 %, Nouveaux 22,2 %, Occasionnels 21,0 %, En sommeil 7,3 %, À risque 7,0 %. Les À risque rachètent aussi peu que les En sommeil, malgré leur passé de bons clients : sans action, ils ne reviennent pas. Argument chiffré pour la campagne de reconquête.
+- Contrôles : 13 sur 13 passent avec le jeu prédictif (C12 : aucune donnée identifiante dans clients_360 ni dans dataset_rachat ; C13 : toutes les dates de dernière commande au plus tard le 31/03/2026, cible binaire).
+- Bonus 5.2, régression logistique sur rachat_6m (70 % apprentissage, 30 % test, stratifié, graine fixée) : AUC 0,69 sur le test, contre 0,65 pour la référence « taux de rachat du segment RFM ». En ciblant les 20 % de clients au score le plus haut, on touche 36 % des racheteurs (32 % avec le segment, 20 % au hasard). Gain réel mais modeste : à présenter honnêtement.
+- Variables les plus fortes : la récence (plus le dernier achat est ancien, moins le client rachète) ; le canal d'acquisition (clients venus par Google Ads ou la newsletter : environ 1,6 fois plus de chances de racheter que ceux venus par la boutique) ; la fréquence, plus faiblement. L'âge joue peu, comme dans le K-means.
+- Choix de méthode à savoir défendre : montant total, marge et nombre de commandes livrées retirés, car le montant est presque exactement fréquence × panier moyen. Dans une première version avec les trois, les coefficients se compensaient (montant fortement positif, panier et fréquence négatifs), ce qui les rendait illisibles. Pays retiré (96 % de France, autres pays trop petits).
+- Limite : apprentissage et test sur la même date de coupure ; le modèle décrit des associations, pas des causes.
+- Dictionnaire des données (livrable) : généré par le notebook (section 5.3) pour les trois tables livrées, 34 variables. Définitions et formules écrites à la main ; type et valeurs possibles calculés sur les tables, donc toujours à jour. Le notebook s'arrête si une colonne n'a pas de définition. Exporté en sorties/dictionnaire_donnees.md et .xlsx.
+
 ## Bonus 4 bis : K-means comparé aux segments par règles
 
 - K-means sur R, F et M des 3 638 acheteurs (log1p puis standardisation, sinon quelques très gros clients décident seuls des groupes). Coude à 4 groupes ; silhouette faible partout (0,30 à 0,38) : les clients ne forment pas de groupes naturellement séparés, la RFM est plutôt un continuum. Argument pour une règle par seuils.
