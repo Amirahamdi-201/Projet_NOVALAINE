@@ -1,0 +1,23 @@
+﻿etape,regle,justification,volume,unite
+3.2,R1 : paires de fiches rapprochées,"Même e-mail valide et même prénom + nom : un e-mail est personnel, le nom évite de fusionner une adresse partagée.",146,paires
+3.2,R2 : paires de fiches rapprochées,"Même prénom + nom + date de naissance : le nom seul ne suffit pas, la date de naissance rend la clé discriminante.",80,paires
+3.2,R3 : paires de fiches rapprochées,Même commande portée par deux fiches : une commande n'a qu'un seul acheteur.,4,paires
+3.2,"Exclusion : paires aux dates de naissance connues et différentes, non fusionnées",Deux personnes distinctes qui partagent une adresse ; isolées comme cas ambigus.,1,paires
+3.2,"Paires retenues pour la fusion (au moins une règle, sans exclusion)",Une seule règle suffit ; les règles se recoupent mais chacune apporte des paires.,154,paires
+3.3,Fiches réunies en groupes (composantes connexes des paires retenues),Deux fiches reliées directement ou par une fiche intermédiaire désignent le même client.,154,fiches fusionnées
+3.3,Groupes de plus de 2 fiches signalés pour vérification,Un enchaînement de règles peut relier deux personnes différentes.,0,groupes
+3.3,Identifiant client_unique_id attribué,U + plus petit client_id du groupe : déterministe.,4006,clients réels
+3.4,"Survie, prénom : écriture avec majuscule initiale gardée",Règle de survie (voir tableau 3.4.2).,64,clients
+3.4,"Survie, date de naissance : date connue d'un seul côté reprise",Règle de survie (voir tableau 3.4.2).,57,clients
+3.4,"Survie, date d'inscription : inscription la plus ancienne gardée",Règle de survie (voir tableau 3.4.2).,154,clients
+3.4,"Survie, date d'inscription : inscription future remplacée par la date de la première fiche",Règle de survie (voir tableau 3.4.2).,7,clients
+3.4,"Survie, opt-in e-mail : refus gardé face à un consentement",Règle de survie (voir tableau 3.4.2).,0,clients
+3.4,"Survie, e-mail : adresse valide gardée face à une adresse absente ou invalide",Règle de survie (voir tableau 3.4.2).,0,clients
+3.5,Table de correspondance construite (une ligne par fiche d'origine),"Lien entre chaque ancien identifiant et l'identifiant unique, livrable du brief.",4160,fiches
+3.5,Commandes rattachées au client réel,Via la table de correspondance.,9332,commandes
+3.5,Commandes réparties sur deux fiches réunies sous un même client,Les deux fiches désignent la même personne.,53,clients
+3.5,Commande portée par deux fiches du même client : une seule ligne gardée,"Après fusion des fiches, les deux lignes sont identiques : c'est la même commande.",4,commandes
+3.5,Commandes orphelines gardées sans client réel (client_identifie = False),Pas de client_id (47) ou client_id absent de clients.csv (114  tous différents) : aucun moyen de retrouver le client. Pas de client créé  pour ne pas fausser la RFM. Exclues des commandes valides ; 21 688 € de commandes livrées vérifiées présentés à part dans le pont du CA.,161,commandes
+3.5,Commandes antérieures à l'inscription recalculées avec l'inscription du client réel,La règle de survie garde la première inscription : la plupart de ces écarts venaient de la seconde fiche.,1,commandes restantes
+3.7,Commandes valides identifiées (définition de la phase 0),"Unique, client réel, datée au plus tard le 30/09/2026, montant vérifié ou reconstitué.",8763,commandes
+3.7,Pont du CA : du CA déclaré brut au CA net des commandes valides livrées,CA net 1 275 984.57 € ; le pont boucle au centime.,10,étapes
