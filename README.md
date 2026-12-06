@@ -30,9 +30,30 @@ Projet_NOVALAINE/
 | 4. Vue client 360 | intégrée au notebook principal | `sorties/donnees/clients_360.csv` (livrable), `sorties/tableaux/p4_journal_regles.csv`, `p4_analyse_seuil_retour.csv`, `sorties/figures/p4_segments.png` |
 | 4 bis. Segmentation K-means (bonus) | intégrée au notebook principal, section optionnelle | `sorties/tableaux/p4bis_comparaison_segments.csv`, `p4bis_poids_axes.csv`, `sorties/figures/p4bis_*.png` (5 figures) |
 | 5. Jeu prédictif et contrôles | intégrée au notebook principal, 13 contrôles sur 13 passent | `sorties/donnees/dataset_rachat_6m.csv` (livrable), `sorties/dictionnaire_donnees.md` et `.xlsx` (livrable), `sorties/tableaux/p5_rapport_controles.csv`, `p5_journal_regles.csv`, `p5_evaluation_modele.csv`, `p5_coefficients_modele.csv`, `sorties/figures/p5_modele_rachat.png` |
-| 6 et 7 | à faire (listes cibles déjà faites en 4.7) | |
+| 6. Restitution | intégrée au notebook principal | `sorties/synthese_ce_que_dit_la_base.pdf` (livrable, une page) et `.png`, `sorties/donnees/listes_cibles.csv` (livrable, 629 clients contactables), `sorties/tableaux/p6_poids_promotions.csv`, `p6_retours_categorie.csv`, `p6_recommandations.csv`, `sorties/figures/p6_promotions_retours.png` |
+| 7. Industrialisation | intégrée au notebook principal : fonction `executer_pipeline(dossier_brut, dossier_sortie, date_coupure)` | mêmes tables livrables, dans le dossier choisi ; vérifications de reproductibilité ci-dessous |
 
 Le notebook de travail de la phase 1 est conservé dans `Archives/Notebook_Auditrice_Qualite_NOVALAINE_v2.ipynb`. Celui de la phase 2 est dans `Archives/p2_nettoyage_pierre.ipynb`. Celui de la phase 3 est dans `Archives/p3_dedoublonnage_pierre.ipynb`. Ceux de la phase 4 sont dans `Archives/p4_features_pierre.ipynb` et `Archives/p4bis_kmeans_pierre.ipynb`, celui de la phase 5 dans `Archives/p5_rachat_pierre.ipynb`.
+
+## Relancer le pipeline sur un nouvel export
+
+Exécuter le notebook jusqu'à la phase 7, puis :
+
+```python
+executer_pipeline("sources_de_donnees", "sorties_2026T4", "2026-12-31")
+```
+
+`date_coupure` est la date de l'export (le 30/09/2026 dans le notebook). `clients_360` (RFM, segments, listes cibles) est calculée à cette date : c'est la photo qui sert aux campagnes. Le jeu prédictif sert à apprendre, il lui faut une période dont on connaît la suite : variables six mois avant `date_coupure`, cible sur les six mois jusqu'à `date_coupure`. La fonction enchaîne nettoyage, dédoublonnage, pont du CA, vue client 360, jeu prédictif, listes cibles et contrôles, s'arrête si un contrôle échoue, puis écrit les tables et le journal des volumes. Les analyses ponctuelles (audit de la phase 1, K-means, régression logistique, figures) n'en font pas partie.
+
+## Reproductibilité
+
+Vérifié le 06/12/2026 :
+
+- `executer_pipeline` lancée au 30/09/2026 redonne exactement les tables calculées pas à pas dans le notebook, et des fichiers identiques octet par octet (section 7.1, vérification refaite à chaque exécution).
+- Trois exécutions complètes depuis un noyau vide (« Restart & Run All ») : les 58 fichiers de `sorties/` sont identiques d'une exécution à l'autre avec pandas 3.1, et 57 sur 58 entre pandas 3.1 et pandas 2.2 (seul le dictionnaire Excel diffère, par la façon dont pandas écrit le fichier).
+- Le PDF et le fichier Excel enregistraient leur heure de création : le PDF est maintenant écrit sans date et le fichier Excel porte la date de l'export.
+
+Avant de pousser le notebook sur GitHub : Kernel > Restart & Clear Output, pour ne pas versionner les sorties.
 
 ## Installer le projet sur sa machine
 

@@ -1,0 +1,630 @@
+﻿client_unique_id,liste,segment_rfm,recence_jours,frequence,montant_total_ttc,categorie_preferee
+UC000010,VIP,Fidèles,363.0,7,1394.31,Pantalons
+UC000033,VIP,Fidèles,357.0,6,1104.3,Accessoires
+UC000045,VIP,Fidèles,245.0,4,634.51,Robes
+UC000078,VIP,Champions,2.0,8,929.15,Pantalons
+UC000080,VIP,Champions,148.0,5,588.32,Pulls
+UC000081,VIP,Champions,79.0,5,794.76,Robes
+UC000100,VIP,Fidèles,275.0,4,768.42,Accessoires
+UC000123,VIP,Champions,118.0,11,1771.74,Écharpes et bonnets
+UC000130,VIP,Champions,7.0,9,896.88,Accessoires
+UC000167,VIP,Champions,153.0,4,839.12,Pantalons
+UC000194,VIP,Fidèles,352.0,4,633.4,Gilets
+UC000211,VIP,Champions,159.0,4,786.93,Gilets
+UC000214,VIP,Champions,41.0,6,1281.33,Pantalons
+UC000228,VIP,Fidèles,336.0,6,1009.84,Accessoires
+UC000240,VIP,Champions,135.0,4,693.14,Robes
+UC000244,VIP,Champions,242.0,7,1120.65,Écharpes et bonnets
+UC000284,VIP,Fidèles,350.0,7,942.12,Accessoires
+UC000297,VIP,Champions,23.0,4,1249.81,Robes
+UC000315,VIP,Champions,161.0,4,1064.8,Gilets
+UC000326,VIP,Champions,4.0,13,1709.54,Écharpes et bonnets
+UC000334,VIP,Champions,30.0,5,1069.5,Écharpes et bonnets
+UC000336,VIP,Champions,206.0,4,727.44,Accessoires
+UC000352,VIP,Champions,158.0,5,676.1,Accessoires
+UC000395,VIP,Champions,51.0,4,615.32,Pulls
+UC000434,VIP,Champions,140.0,5,970.9,Pantalons
+UC000474,VIP,Champions,37.0,5,562.88,Accessoires
+UC000508,VIP,Champions,169.0,5,742.86,Robes
+UC000529,VIP,Champions,47.0,4,830.13,Écharpes et bonnets
+UC000531,VIP,Champions,51.0,5,1081.6,Écharpes et bonnets
+UC000540,VIP,Champions,16.0,6,1193.5,Pantalons
+UC000596,VIP,Champions,183.0,7,1251.34,Robes
+UC000613,VIP,Fidèles,259.0,5,601.93,Gilets
+UC000636,VIP,Champions,39.0,4,684.1,Gilets
+UC000712,VIP,Champions,186.0,4,894.24,Gilets
+UC000786,VIP,Fidèles,353.0,7,1122.48,Robes
+UC000825,VIP,Champions,39.0,6,1472.4,Pulls
+UC000828,VIP,Champions,38.0,5,862.8,Accessoires
+UC000829,VIP,Champions,4.0,5,1097.31,Pantalons
+UC000848,VIP,Champions,59.0,4,686.2,Pulls
+UC000852,VIP,Champions,159.0,5,1089.6,Écharpes et bonnets
+UC000893,VIP,Fidèles,332.0,5,703.3,Robes
+UC000904,VIP,Champions,37.0,5,1514.6,Pulls
+UC000907,VIP,Fidèles,308.0,4,581.2,Accessoires
+UC000909,VIP,Fidèles,365.0,4,880.25,Gilets
+UC000915,VIP,Fidèles,267.0,6,850.14,Écharpes et bonnets
+UC000920,VIP,Champions,219.0,7,1147.43,Robes
+UC000924,VIP,Champions,213.0,9,1560.7,Accessoires
+UC000941,VIP,Champions,103.0,4,1002.0,Pulls
+UC000943,VIP,Champions,11.0,6,692.0,Écharpes et bonnets
+UC000958,VIP,Champions,94.0,5,985.82,Gilets
+UC000974,VIP,Fidèles,257.0,6,614.21,Écharpes et bonnets
+UC000980,VIP,Champions,85.0,4,613.9,Robes
+UC000989,VIP,Champions,61.0,4,575.2,Accessoires
+UC001015,VIP,Champions,196.0,5,955.1,Gilets
+UC001069,VIP,Fidèles,319.0,5,1139.5,Accessoires
+UC001094,VIP,Champions,22.0,4,612.3,Gilets
+UC001158,VIP,Champions,176.0,4,1008.0,Robes
+UC001165,VIP,Champions,161.0,4,764.2,Pulls
+UC001200,VIP,Champions,208.0,4,806.71,Pulls
+UC001201,VIP,Fidèles,335.0,4,593.4,Pantalons
+UC001204,VIP,Champions,42.0,6,1393.3,Écharpes et bonnets
+UC001211,VIP,Champions,66.0,5,1386.6,Robes
+UC001302,VIP,Champions,110.0,4,841.43,Pantalons
+UC001303,VIP,Champions,45.0,5,793.2,Écharpes et bonnets
+UC001325,VIP,Champions,170.0,5,661.16,Accessoires
+UC001355,VIP,Champions,170.0,5,811.98,Écharpes et bonnets
+UC001359,VIP,Fidèles,251.0,18,2347.26,Accessoires
+UC001387,VIP,Champions,23.0,7,928.83,Accessoires
+UC001397,VIP,Champions,158.0,4,602.4,Pulls
+UC001398,VIP,Champions,125.0,6,785.42,Pantalons
+UC001400,VIP,Fidèles,341.0,9,1086.26,Pantalons
+UC001402,VIP,Champions,153.0,7,1201.32,Écharpes et bonnets
+UC001423,VIP,Champions,116.0,4,538.3,Accessoires
+UC001444,VIP,Champions,27.0,4,873.88,Pulls
+UC001502,VIP,Champions,60.0,6,724.54,Pantalons
+UC001524,VIP,Champions,14.0,7,921.52,Écharpes et bonnets
+UC001526,VIP,Champions,29.0,4,538.4,Pulls
+UC001537,VIP,Fidèles,273.0,6,947.7,Gilets
+UC001559,VIP,Champions,13.0,9,1406.7,Pantalons
+UC001622,VIP,Champions,127.0,5,891.83,Accessoires
+UC001672,VIP,Champions,15.0,4,637.02,Pantalons
+UC001677,VIP,Champions,72.0,5,592.69,Accessoires
+UC001678,VIP,Fidèles,279.0,7,1002.51,Pantalons
+UC001680,VIP,Champions,139.0,4,688.44,Écharpes et bonnets
+UC001692,VIP,Champions,63.0,7,1105.88,Robes
+UC001705,VIP,Champions,119.0,5,938.66,Gilets
+UC001739,VIP,Champions,134.0,5,791.1,Pantalons
+UC001743,VIP,Champions,24.0,5,1485.5,Robes
+UC001748,VIP,Champions,108.0,6,859.8,Écharpes et bonnets
+UC001778,VIP,Champions,5.0,4,873.02,Écharpes et bonnets
+UC001785,VIP,Champions,43.0,5,989.18,Accessoires
+UC001796,VIP,Champions,224.0,7,1183.1,Pantalons
+UC001806,VIP,Champions,43.0,4,764.9,Pantalons
+UC001814,VIP,Champions,197.0,8,960.28,Écharpes et bonnets
+UC001818,VIP,Champions,18.0,5,670.52,Écharpes et bonnets
+UC001825,VIP,Champions,34.0,6,1184.35,Robes
+UC001859,VIP,Champions,211.0,7,626.96,Accessoires
+UC001900,VIP,Champions,223.0,5,710.97,Gilets
+UC001915,VIP,Champions,58.0,11,1861.66,Gilets
+UC001935,VIP,Champions,57.0,4,691.21,Écharpes et bonnets
+UC001966,VIP,Champions,119.0,6,711.3,Accessoires
+UC001973,VIP,Champions,36.0,7,612.22,Accessoires
+UC001993,VIP,Champions,233.0,4,821.2,Robes
+UC001996,VIP,Champions,33.0,7,763.0,Écharpes et bonnets
+UC002000,VIP,Fidèles,247.0,12,1754.1,Pantalons
+UC002037,VIP,Champions,86.0,5,635.1,Accessoires
+UC002080,VIP,Champions,16.0,8,1018.52,Écharpes et bonnets
+UC002082,VIP,Fidèles,268.0,4,813.55,Robes
+UC002084,VIP,Fidèles,350.0,4,964.9,Pulls
+UC002086,VIP,Champions,32.0,4,596.52,Écharpes et bonnets
+UC002165,VIP,Fidèles,250.0,4,952.56,Pulls
+UC002192,VIP,Champions,121.0,4,560.42,Écharpes et bonnets
+UC002199,VIP,Champions,112.0,6,535.21,Robes
+UC002205,VIP,Champions,8.0,10,1870.83,Accessoires
+UC002231,VIP,Champions,158.0,6,1116.1,Accessoires
+UC002232,VIP,Champions,178.0,5,1015.9,Pantalons
+UC002309,VIP,Champions,223.0,5,1254.03,Robes
+UC002340,VIP,Champions,27.0,7,1111.64,Accessoires
+UC002345,VIP,Champions,226.0,4,892.73,Pulls
+UC002357,VIP,Champions,19.0,4,678.3,Robes
+UC002368,VIP,Champions,130.0,5,1548.6,Robes
+UC002401,VIP,Champions,41.0,6,663.7,Accessoires
+UC002408,VIP,Champions,98.0,8,1398.0,Accessoires
+UC002448,VIP,Champions,62.0,4,821.42,Écharpes et bonnets
+UC002479,VIP,Champions,16.0,7,1196.32,Gilets
+UC002508,VIP,Champions,86.0,6,711.23,Robes
+UC002577,VIP,Champions,46.0,5,1242.6,Robes
+UC002578,VIP,Champions,172.0,6,685.11,Pulls
+UC002591,VIP,Champions,103.0,8,1769.05,Accessoires
+UC002604,VIP,Champions,3.0,5,1074.8,Écharpes et bonnets
+UC002621,VIP,Champions,54.0,7,1101.38,Accessoires
+UC002641,VIP,Champions,114.0,6,1031.7,Écharpes et bonnets
+UC002669,VIP,Champions,75.0,4,691.62,Écharpes et bonnets
+UC002701,VIP,Champions,113.0,4,788.13,Accessoires
+UC002705,VIP,Champions,27.0,6,851.18,Pantalons
+UC002772,VIP,Champions,172.0,4,633.84,Gilets
+UC002794,VIP,Champions,223.0,5,959.82,Pantalons
+UC002819,VIP,Champions,19.0,7,1207.12,Accessoires
+UC002820,VIP,Champions,175.0,5,605.2,Écharpes et bonnets
+UC002828,VIP,Fidèles,257.0,6,1513.76,Robes
+UC002840,VIP,Champions,118.0,6,1240.41,Robes
+UC002878,VIP,Champions,82.0,5,763.96,Pantalons
+UC002904,VIP,Champions,45.0,6,1003.1,Pulls
+UC002906,VIP,Champions,38.0,6,841.07,Robes
+UC002927,VIP,Champions,50.0,8,662.2,Robes
+UC002940,VIP,Champions,10.0,5,946.0,Robes
+UC002946,VIP,Champions,53.0,4,663.08,Accessoires
+UC002976,VIP,Champions,30.0,6,779.9,Accessoires
+UC003012,VIP,Champions,120.0,4,564.3,Gilets
+UC003075,VIP,Fidèles,348.0,4,807.1,Accessoires
+UC003136,VIP,Champions,5.0,5,591.66,Écharpes et bonnets
+UC003160,VIP,Champions,95.0,4,783.58,Gilets
+UC003161,VIP,Champions,7.0,5,684.01,Pulls
+UC003190,VIP,Champions,18.0,4,881.03,Gilets
+UC003213,VIP,Champions,191.0,12,2006.59,Pulls
+UC003220,VIP,Champions,125.0,5,674.14,Pantalons
+UC003285,VIP,Champions,178.0,5,835.0,Accessoires
+UC003364,VIP,Fidèles,291.0,4,922.1,Gilets
+UC003441,VIP,Fidèles,269.0,4,813.66,Pantalons
+UC003462,VIP,Champions,30.0,5,636.01,Pulls
+UC003463,VIP,Fidèles,263.0,4,604.33,Écharpes et bonnets
+UC003489,VIP,Champions,135.0,4,759.91,Robes
+UC003523,VIP,Fidèles,300.0,5,765.66,Robes
+UC003584,VIP,Champions,21.0,7,1708.37,Accessoires
+UC003585,VIP,Fidèles,304.0,6,544.73,Accessoires
+UC003673,VIP,Champions,170.0,10,2089.08,Robes
+UC003687,VIP,Fidèles,256.0,5,1225.33,Pulls
+UC003754,VIP,Champions,22.0,5,1384.4,Accessoires
+UC003765,VIP,Champions,26.0,7,1165.22,Pulls
+UC003787,VIP,Champions,6.0,4,721.31,Écharpes et bonnets
+UC003795,VIP,Champions,93.0,7,1624.98,Pulls
+UC003802,VIP,Champions,151.0,6,609.17,Gilets
+UC003808,VIP,Champions,149.0,6,689.0,Robes
+UC003880,VIP,Champions,39.0,4,670.83,Gilets
+UC003900,VIP,Champions,6.0,6,817.8,Gilets
+UC003902,VIP,Champions,16.0,7,1366.86,Écharpes et bonnets
+UC003904,VIP,Champions,30.0,4,708.73,Pulls
+UC003911,VIP,Champions,28.0,5,1018.04,Robes
+UC003983,VIP,Champions,54.0,4,1091.0,Gilets
+UC003986,VIP,Champions,211.0,4,938.36,Accessoires
+UC000062,Réactivation,Occasionnels,340.0,2,219.7,Pantalons
+UC000067,Réactivation,Occasionnels,320.0,2,382.7,Gilets
+UC000077,Réactivation,Occasionnels,227.0,2,251.22,Pulls
+UC000082,Réactivation,Occasionnels,341.0,2,245.33,Accessoires
+UC000106,Réactivation,Occasionnels,330.0,1,30.01,Accessoires
+UC000109,Réactivation,Occasionnels,355.0,1,296.7,Gilets
+UC000111,Réactivation,Occasionnels,353.0,2,355.5,Pantalons
+UC000133,Réactivation,Fidèles,188.0,3,325.11,Accessoires
+UC000141,Réactivation,Occasionnels,265.0,1,50.9,Accessoires
+UC000151,Réactivation,Fidèles,296.0,4,515.24,Pulls
+UC000153,Réactivation,Occasionnels,257.0,2,323.96,Robes
+UC000195,Réactivation,Occasionnels,344.0,1,35.8,Accessoires
+UC000201,Réactivation,Occasionnels,254.0,1,72.8,Écharpes et bonnets
+UC000224,Réactivation,Nouveaux,218.0,1,27.81,Accessoires
+UC000242,Réactivation,Occasionnels,266.0,1,212.8,Pulls
+UC000248,Réactivation,Nouveaux,189.0,1,163.8,Écharpes et bonnets
+UC000253,Réactivation,Occasionnels,351.0,1,125.82,Gilets
+UC000257,Réactivation,Champions,195.0,4,459.36,Accessoires
+UC000301,Réactivation,Fidèles,202.0,3,423.92,Gilets
+UC000302,Réactivation,Occasionnels,324.0,2,296.6,Gilets
+UC000319,Réactivation,Nouveaux,191.0,1,175.8,Pulls
+UC000321,Réactivation,Occasionnels,293.0,2,542.91,Pulls
+UC000337,Réactivation,Occasionnels,250.0,1,128.9,Pulls
+UC000359,Réactivation,Fidèles,292.0,3,591.4,Gilets
+UC000363,Réactivation,Occasionnels,268.0,2,391.7,Robes
+UC000370,Réactivation,Occasionnels,263.0,1,97.9,Gilets
+UC000376,Réactivation,Occasionnels,258.0,1,97.9,Gilets
+UC000377,Réactivation,Occasionnels,284.0,1,433.4,Écharpes et bonnets
+UC000400,Réactivation,Fidèles,348.0,3,659.1,Accessoires
+UC000402,Réactivation,Occasionnels,225.0,2,276.6,Écharpes et bonnets
+UC000407,Réactivation,Fidèles,233.0,3,572.66,Accessoires
+UC000409,Réactivation,Occasionnels,317.0,1,78.7,Accessoires
+UC000443,Réactivation,Occasionnels,311.0,2,476.45,Accessoires
+UC000476,Réactivation,Occasionnels,348.0,1,83.8,Pantalons
+UC000485,Réactivation,Nouveaux,185.0,1,187.8,Pantalons
+UC000487,Réactivation,Occasionnels,358.0,1,83.8,Écharpes et bonnets
+UC000488,Réactivation,Occasionnels,266.0,2,223.84,Gilets
+UC000493,Réactivation,Occasionnels,327.0,2,634.72,Gilets
+UC000514,Réactivation,Occasionnels,231.0,2,241.6,Robes
+UC000519,Réactivation,Occasionnels,273.0,1,151.7,Accessoires
+UC000532,Réactivation,Occasionnels,358.0,2,156.9,Robes
+UC000533,Réactivation,Nouveaux,238.0,1,502.5,Accessoires
+UC000553,Réactivation,Occasionnels,280.0,1,183.42,Robes
+UC000567,Réactivation,Fidèles,255.0,3,357.46,Pantalons
+UC000621,Réactivation,Occasionnels,233.0,2,26.8,Robes
+UC000623,Réactivation,Nouveaux,219.0,1,255.33,Écharpes et bonnets
+UC000640,Réactivation,Occasionnels,261.0,1,58.8,Accessoires
+UC000651,Réactivation,Fidèles,199.0,3,594.22,Pantalons
+UC000652,Réactivation,Occasionnels,293.0,2,416.65,Accessoires
+UC000658,Réactivation,Fidèles,271.0,3,240.86,Gilets
+UC000672,Réactivation,Occasionnels,244.0,1,97.9,Gilets
+UC000679,Réactivation,Occasionnels,288.0,2,246.18,Robes
+UC000684,Réactivation,Occasionnels,359.0,1,299.7,Pantalons
+UC000705,Réactivation,Nouveaux,189.0,1,102.9,Gilets
+UC000707,Réactivation,Occasionnels,356.0,2,300.52,Accessoires
+UC000709,Réactivation,Occasionnels,306.0,1,325.53,Robes
+UC000721,Réactivation,Occasionnels,211.0,2,304.23,Robes
+UC000730,Réactivation,Fidèles,199.0,3,230.7,Gilets
+UC000731,Réactivation,Nouveaux,236.0,1,608.5,Pulls
+UC000741,Réactivation,Occasionnels,281.0,2,239.92,Pulls
+UC000752,Réactivation,Nouveaux,224.0,1,145.9,Robes
+UC000757,Réactivation,Nouveaux,187.0,1,101.52,Gilets
+UC000762,Réactivation,Occasionnels,300.0,2,253.23,Gilets
+UC000765,Réactivation,Occasionnels,291.0,1,36.31,Accessoires
+UC000769,Réactivation,Occasionnels,330.0,2,279.8,Gilets
+UC000793,Réactivation,Fidèles,334.0,4,463.86,Écharpes et bonnets
+UC000797,Réactivation,Fidèles,288.0,3,565.75,Écharpes et bonnets
+UC000804,Réactivation,Nouveaux,223.0,1,120.9,Pulls
+UC000808,Réactivation,Occasionnels,213.0,2,634.5,Robes
+UC000820,Réactivation,Occasionnels,193.0,2,642.82,Gilets
+UC000821,Réactivation,Occasionnels,361.0,1,244.7,Accessoires
+UC000823,Réactivation,Fidèles,299.0,3,254.41,Accessoires
+UC000838,Réactivation,Fidèles,259.0,3,395.13,Écharpes et bonnets
+UC000843,Réactivation,Nouveaux,207.0,1,101.8,Pantalons
+UC000874,Réactivation,Occasionnels,275.0,1,472.5,Gilets
+UC000894,Réactivation,Occasionnels,292.0,1,53.41,Accessoires
+UC000902,Réactivation,Nouveaux,217.0,1,206.8,Gilets
+UC000912,Réactivation,Fidèles,184.0,3,212.6,Robes
+UC000926,Réactivation,Occasionnels,323.0,2,263.7,Gilets
+UC000927,Réactivation,Occasionnels,294.0,1,97.92,Accessoires
+UC000932,Réactivation,Occasionnels,300.0,2,561.93,Écharpes et bonnets
+UC000952,Réactivation,Fidèles,338.0,3,292.08,Accessoires
+UC000969,Réactivation,Occasionnels,207.0,2,253.7,Robes
+UC000977,Réactivation,Fidèles,225.0,3,430.46,Écharpes et bonnets
+UC000981,Réactivation,Occasionnels,259.0,1,243.8,Robes
+UC001035,Réactivation,Nouveaux,233.0,1,144.8,Pantalons
+UC001036,Réactivation,Occasionnels,249.0,2,174.22,Pantalons
+UC001058,Réactivation,Fidèles,224.0,3,301.21,Écharpes et bonnets
+UC001059,Réactivation,Nouveaux,219.0,1,166.8,Gilets
+UC001063,Réactivation,Fidèles,196.0,3,676.2,Écharpes et bonnets
+UC001067,Réactivation,Occasionnels,355.0,1,316.7,Pulls
+UC001086,Réactivation,Nouveaux,202.0,1,462.5,Écharpes et bonnets
+UC001117,Réactivation,Occasionnels,249.0,1,203.8,Pantalons
+UC001123,Réactivation,Occasionnels,350.0,1,205.8,Pulls
+UC001138,Réactivation,Occasionnels,319.0,1,432.6,Gilets
+UC001159,Réactivation,Occasionnels,272.0,2,147.62,Pantalons
+UC001168,Réactivation,Occasionnels,296.0,1,120.9,Pantalons
+UC001179,Réactivation,Occasionnels,327.0,1,446.7,Robes
+UC001182,Réactivation,Occasionnels,185.0,2,245.4,Accessoires
+UC001212,Réactivation,Occasionnels,328.0,1,121.8,Pantalons
+UC001219,Réactivation,Nouveaux,220.0,1,435.6,Pulls
+UC001235,Réactivation,Occasionnels,365.0,2,161.7,Gilets
+UC001250,Réactivation,Nouveaux,193.0,1,188.82,Gilets
+UC001253,Réactivation,Occasionnels,203.0,2,345.82,Pulls
+UC001263,Réactivation,Occasionnels,246.0,1,338.6,Pulls
+UC001286,Réactivation,Fidèles,204.0,3,483.82,Écharpes et bonnets
+UC001293,Réactivation,Nouveaux,213.0,1,163.8,Pantalons
+UC001310,Réactivation,Occasionnels,219.0,2,624.5,Robes
+UC001333,Réactivation,Occasionnels,190.0,2,313.5,Pantalons
+UC001339,Réactivation,Occasionnels,265.0,1,77.71,Écharpes et bonnets
+UC001360,Réactivation,Occasionnels,223.0,2,194.22,Gilets
+UC001361,Réactivation,Occasionnels,332.0,2,461.15,Écharpes et bonnets
+UC001378,Réactivation,Occasionnels,342.0,2,46.8,Robes
+UC001380,Réactivation,Occasionnels,269.0,1,173.52,Robes
+UC001384,Réactivation,Nouveaux,225.0,1,57.9,Accessoires
+UC001390,Réactivation,Nouveaux,199.0,1,117.9,Pulls
+UC001430,Réactivation,Nouveaux,183.0,1,42.8,Écharpes et bonnets
+UC001449,Réactivation,Occasionnels,281.0,1,327.06,Écharpes et bonnets
+UC001456,Réactivation,Occasionnels,224.0,2,311.5,Écharpes et bonnets
+UC001471,Réactivation,Nouveaux,183.0,1,387.6,Pantalons
+UC001476,Réactivation,Nouveaux,189.0,1,40.41,Accessoires
+UC001487,Réactivation,Fidèles,290.0,4,455.4,Accessoires
+UC001488,Réactivation,Occasionnels,355.0,1,127.8,Pantalons
+UC001492,Réactivation,Occasionnels,189.0,2,412.5,Accessoires
+UC001494,Réactivation,Occasionnels,299.0,2,230.8,Pantalons
+UC001503,Réactivation,Occasionnels,255.0,1,131.9,Pulls
+UC001505,Réactivation,Fidèles,250.0,3,828.77,Robes
+UC001515,Réactivation,Occasionnels,334.0,2,136.8,Gilets
+UC001520,Réactivation,Occasionnels,350.0,2,228.7,Robes
+UC001536,Réactivation,Occasionnels,300.0,1,150.9,Gilets
+UC001556,Réactivation,Fidèles,261.0,3,514.1,Accessoires
+UC001565,Réactivation,Fidèles,351.0,3,777.2,Pantalons
+UC001570,Réactivation,Occasionnels,324.0,1,268.8,Gilets
+UC001585,Réactivation,Nouveaux,199.0,1,82.7,Écharpes et bonnets
+UC001586,Réactivation,Occasionnels,353.0,1,240.7,Accessoires
+UC001588,Réactivation,Nouveaux,225.0,1,91.8,Pulls
+UC001596,Réactivation,Occasionnels,315.0,2,856.3,Gilets
+UC001597,Réactivation,Occasionnels,259.0,1,73.8,Écharpes et bonnets
+UC001604,Réactivation,Occasionnels,363.0,1,411.84,Pulls
+UC001611,Réactivation,Fidèles,220.0,3,269.3,Accessoires
+UC001629,Réactivation,Occasionnels,349.0,1,145.8,Gilets
+UC001632,Réactivation,Occasionnels,258.0,2,408.82,Gilets
+UC001636,Réactivation,Champions,184.0,4,392.04,Accessoires
+UC001641,Réactivation,Nouveaux,213.0,1,263.43,Pantalons
+UC001673,Réactivation,Fidèles,325.0,3,1164.8,Pantalons
+UC001689,Réactivation,Occasionnels,306.0,1,223.83,Gilets
+UC001691,Réactivation,Fidèles,201.0,3,446.91,Pulls
+UC001698,Réactivation,Occasionnels,363.0,1,43.51,Accessoires
+UC001706,Réactivation,Fidèles,278.0,3,707.1,Robes
+UC001712,Réactivation,Nouveaux,218.0,1,99.9,Pantalons
+UC001747,Réactivation,Fidèles,292.0,3,536.32,Accessoires
+UC001759,Réactivation,Fidèles,193.0,3,269.72,Accessoires
+UC001779,Réactivation,Occasionnels,240.0,2,349.04,Pulls
+UC001781,Réactivation,Occasionnels,282.0,2,302.6,Gilets
+UC001800,Réactivation,Occasionnels,296.0,1,94.6,Écharpes et bonnets
+UC001805,Réactivation,Fidèles,239.0,3,288.6,Pulls
+UC001813,Réactivation,Occasionnels,326.0,1,138.8,Gilets
+UC001823,Réactivation,Occasionnels,210.0,2,291.6,Accessoires
+UC001826,Réactivation,Champions,217.0,4,381.92,Gilets
+UC001833,Réactivation,Occasionnels,254.0,1,127.8,Pantalons
+UC001843,Réactivation,Occasionnels,295.0,2,206.8,Écharpes et bonnets
+UC001853,Réactivation,Occasionnels,297.0,1,354.6,Pulls
+UC001867,Réactivation,Occasionnels,306.0,1,128.9,Pulls
+UC001877,Réactivation,Occasionnels,254.0,1,68.02,Pantalons
+UC001881,Réactivation,Nouveaux,197.0,1,83.11,Pulls
+UC001920,Réactivation,Occasionnels,215.0,2,207.6,Accessoires
+UC001930,Réactivation,Nouveaux,213.0,1,127.62,Pulls
+UC001943,Réactivation,Occasionnels,322.0,2,472.4,Pantalons
+UC001956,Réactivation,Occasionnels,345.0,1,145.9,Robes
+UC001959,Réactivation,Occasionnels,276.0,1,141.9,Gilets
+UC001970,Réactivation,Fidèles,289.0,3,651.44,Accessoires
+UC001982,Réactivation,Occasionnels,315.0,1,120.9,Pantalons
+UC001984,Réactivation,Occasionnels,243.0,2,562.5,Gilets
+UC001999,Réactivation,Occasionnels,182.0,2,152.7,Accessoires
+UC002001,Réactivation,Occasionnels,253.0,2,288.7,Pantalons
+UC002011,Réactivation,Occasionnels,183.0,2,315.6,Gilets
+UC002013,Réactivation,Occasionnels,278.0,1,86.8,Écharpes et bonnets
+UC002026,Réactivation,Occasionnels,222.0,2,436.83,Accessoires
+UC002041,Réactivation,Fidèles,284.0,4,441.3,Accessoires
+UC002065,Réactivation,Fidèles,271.0,3,1005.0,Pulls
+UC002079,Réactivation,Fidèles,286.0,3,644.4,Robes
+UC002083,Réactivation,Occasionnels,321.0,1,133.8,Pantalons
+UC002103,Réactivation,Fidèles,358.0,3,276.31,Écharpes et bonnets
+UC002104,Réactivation,Occasionnels,215.0,2,323.5,Gilets
+UC002123,Réactivation,Occasionnels,198.0,2,202.4,Accessoires
+UC002136,Réactivation,Occasionnels,300.0,2,401.5,Robes
+UC002140,Réactivation,Occasionnels,258.0,1,92.61,Gilets
+UC002146,Réactivation,Occasionnels,285.0,2,420.03,Gilets
+UC002167,Réactivation,Fidèles,223.0,3,522.4,Écharpes et bonnets
+UC002168,Réactivation,Occasionnels,330.0,1,110.7,Accessoires
+UC002189,Réactivation,Occasionnels,362.0,1,122.9,Robes
+UC002218,Réactivation,Fidèles,330.0,3,90.7,Écharpes et bonnets
+UC002221,Réactivation,Occasionnels,326.0,2,197.8,Accessoires
+UC002256,Réactivation,Fidèles,202.0,3,204.5,Accessoires
+UC002262,Réactivation,Occasionnels,307.0,2,257.7,Accessoires
+UC002278,Réactivation,Nouveaux,217.0,1,45.81,Accessoires
+UC002279,Réactivation,Fidèles,276.0,3,726.2,Robes
+UC002281,Réactivation,Occasionnels,329.0,1,243.7,Gilets
+UC002293,Réactivation,Occasionnels,248.0,1,105.9,Robes
+UC002328,Réactivation,Occasionnels,271.0,1,134.8,Pantalons
+UC002334,Réactivation,Occasionnels,269.0,2,357.14,Robes
+UC002337,Réactivation,Nouveaux,205.0,1,66.42,Accessoires
+UC002346,Réactivation,Fidèles,221.0,3,533.23,Robes
+UC002359,Réactivation,Occasionnels,259.0,1,84.82,Gilets
+UC002383,Réactivation,Occasionnels,309.0,2,99.9,Gilets
+UC002388,Réactivation,Occasionnels,273.0,2,231.8,Pantalons
+UC002400,Réactivation,Occasionnels,345.0,2,249.7,Pulls
+UC002402,Réactivation,Nouveaux,197.0,1,139.32,Robes
+UC002405,Réactivation,Occasionnels,312.0,1,172.62,Robes
+UC002418,Réactivation,Fidèles,257.0,3,259.6,Pulls
+UC002425,Réactivation,Fidèles,347.0,3,442.4,Écharpes et bonnets
+UC002430,Réactivation,Occasionnels,311.0,1,342.98,Écharpes et bonnets
+UC002447,Réactivation,Occasionnels,269.0,1,109.44,Écharpes et bonnets
+UC002477,Réactivation,Occasionnels,335.0,2,708.02,Gilets
+UC002483,Réactivation,Nouveaux,221.0,1,47.8,Accessoires
+UC002506,Réactivation,Occasionnels,333.0,2,385.6,Pulls
+UC002522,Réactivation,Occasionnels,256.0,1,250.5,Accessoires
+UC002527,Réactivation,Occasionnels,336.0,2,312.6,Écharpes et bonnets
+UC002559,Réactivation,Occasionnels,329.0,1,79.8,Écharpes et bonnets
+UC002567,Réactivation,Fidèles,325.0,4,485.2,Accessoires
+UC002574,Réactivation,Occasionnels,244.0,1,279.63,Gilets
+UC002576,Réactivation,Fidèles,356.0,3,262.22,Robes
+UC002611,Réactivation,Nouveaux,218.0,1,262.8,Robes
+UC002643,Réactivation,Occasionnels,287.0,1,151.8,Pulls
+UC002645,Réactivation,Occasionnels,351.0,2,179.52,Accessoires
+UC002646,Réactivation,Nouveaux,235.0,1,194.22,Pulls
+UC002717,Réactivation,Occasionnels,281.0,2,127.8,Gilets
+UC002728,Réactivation,Occasionnels,232.0,2,271.6,Écharpes et bonnets
+UC002735,Réactivation,Occasionnels,338.0,2,357.33,Pantalons
+UC002757,Réactivation,Nouveaux,200.0,1,32.71,Accessoires
+UC002764,Réactivation,Fidèles,284.0,3,244.5,Écharpes et bonnets
+UC002771,Réactivation,Fidèles,239.0,3,172.6,Accessoires
+UC002781,Réactivation,Nouveaux,232.0,1,93.01,Pantalons
+UC002789,Réactivation,Occasionnels,206.0,2,186.5,Écharpes et bonnets
+UC002799,Réactivation,Fidèles,212.0,3,1061.61,Robes
+UC002804,Réactivation,Nouveaux,181.0,1,119.8,Gilets
+UC002816,Réactivation,Occasionnels,188.0,2,400.6,Pantalons
+UC002826,Réactivation,Fidèles,259.0,3,328.3,Écharpes et bonnets
+UC002850,Réactivation,Occasionnels,213.0,2,397.6,Robes
+UC002891,Réactivation,Occasionnels,321.0,2,448.4,Pulls
+UC002902,Réactivation,Occasionnels,330.0,1,81.9,Pantalons
+UC002914,Réactivation,Fidèles,246.0,3,589.89,Pulls
+UC002920,Réactivation,Occasionnels,260.0,1,54.31,Accessoires
+UC002924,Réactivation,Occasionnels,300.0,2,374.16,Écharpes et bonnets
+UC002933,Réactivation,Nouveaux,233.0,1,138.42,Pantalons
+UC002936,Réactivation,Occasionnels,350.0,2,271.5,Accessoires
+UC002945,Réactivation,Occasionnels,223.0,2,94.71,Accessoires
+UC002955,Réactivation,Occasionnels,237.0,2,351.5,Écharpes et bonnets
+UC002970,Réactivation,Occasionnels,332.0,2,103.7,Écharpes et bonnets
+UC002973,Réactivation,Nouveaux,235.0,1,100.71,Pantalons
+UC002990,Réactivation,Occasionnels,248.0,1,41.62,Accessoires
+UC003016,Réactivation,Occasionnels,255.0,1,61.11,Écharpes et bonnets
+UC003025,Réactivation,Occasionnels,258.0,1,225.8,Pulls
+UC003032,Réactivation,Fidèles,247.0,3,526.85,Pulls
+UC003044,Réactivation,Occasionnels,241.0,2,337.22,Accessoires
+UC003048,Réactivation,Occasionnels,251.0,2,448.94,Robes
+UC003050,Réactivation,Nouveaux,208.0,1,241.8,Pantalons
+UC003068,Réactivation,Occasionnels,356.0,1,408.5,Pantalons
+UC003070,Réactivation,Occasionnels,301.0,1,59.8,Accessoires
+UC003082,Réactivation,Nouveaux,235.0,1,94.41,Gilets
+UC003099,Réactivation,Nouveaux,234.0,1,163.9,Robes
+UC003102,Réactivation,Fidèles,185.0,3,553.4,Pantalons
+UC003114,Réactivation,Occasionnels,359.0,1,84.8,Écharpes et bonnets
+UC003116,Réactivation,Occasionnels,270.0,1,124.8,Pantalons
+UC003140,Réactivation,Occasionnels,291.0,2,379.56,Gilets
+UC003146,Réactivation,Occasionnels,244.0,1,256.56,Pulls
+UC003147,Réactivation,Occasionnels,279.0,1,132.7,Accessoires
+UC003148,Réactivation,Occasionnels,243.0,1,128.9,Pulls
+UC003152,Réactivation,Occasionnels,315.0,1,166.7,Accessoires
+UC003158,Réactivation,Occasionnels,346.0,2,340.5,Accessoires
+UC003166,Réactivation,Occasionnels,361.0,1,273.6,Accessoires
+UC003175,Réactivation,Occasionnels,283.0,1,214.8,Pulls
+UC003177,Réactivation,Fidèles,200.0,3,541.5,Robes
+UC003181,Réactivation,Nouveaux,194.0,1,84.8,Accessoires
+UC003185,Réactivation,Fidèles,220.0,3,469.82,Robes
+UC003197,Réactivation,Occasionnels,187.0,2,40.82,Pulls
+UC003206,Réactivation,Occasionnels,252.0,1,221.13,Pantalons
+UC003209,Réactivation,Occasionnels,284.0,2,117.7,Pantalons
+UC003215,Réactivation,Occasionnels,320.0,1,246.33,Pantalons
+UC003236,Réactivation,Occasionnels,226.0,2,93.01,Gilets
+UC003238,Réactivation,Nouveaux,203.0,1,221.8,Pulls
+UC003243,Réactivation,Fidèles,259.0,3,475.32,Pantalons
+UC003253,Réactivation,Fidèles,280.0,3,698.42,Accessoires
+UC003276,Réactivation,Occasionnels,284.0,1,73.8,Écharpes et bonnets
+UC003279,Réactivation,Fidèles,274.0,3,222.5,Accessoires
+UC003326,Réactivation,Occasionnels,262.0,1,231.03,Gilets
+UC003355,Réactivation,Occasionnels,312.0,2,248.13,Accessoires
+UC003356,Réactivation,Occasionnels,275.0,1,452.7,Gilets
+UC003359,Réactivation,Fidèles,246.0,4,515.5,Accessoires
+UC003361,Réactivation,Occasionnels,304.0,1,55.8,Accessoires
+UC003362,Réactivation,Nouveaux,231.0,1,66.7,Accessoires
+UC003371,Réactivation,Occasionnels,265.0,1,371.7,Robes
+UC003381,Réactivation,Occasionnels,265.0,1,90.8,Écharpes et bonnets
+UC003393,Réactivation,Fidèles,250.0,3,258.03,Accessoires
+UC003399,Réactivation,Nouveaux,231.0,1,73.8,Écharpes et bonnets
+UC003417,Réactivation,Fidèles,241.0,3,989.54,Robes
+UC003465,Réactivation,Occasionnels,255.0,1,301.5,Robes
+UC003471,Réactivation,Fidèles,363.0,3,191.6,Pantalons
+UC003474,Réactivation,Occasionnels,205.0,2,307.8,Robes
+UC003490,Réactivation,Nouveaux,236.0,1,219.42,Pulls
+UC003498,Réactivation,Occasionnels,238.0,2,267.12,Gilets
+UC003500,Réactivation,Occasionnels,322.0,1,78.7,Accessoires
+UC003505,Réactivation,Occasionnels,224.0,2,361.61,Gilets
+UC003527,Réactivation,Occasionnels,262.0,2,296.26,Écharpes et bonnets
+UC003563,Réactivation,Fidèles,201.0,3,422.72,Gilets
+UC003582,Réactivation,Occasionnels,283.0,1,116.9,Pulls
+UC003606,Réactivation,Nouveaux,239.0,1,189.7,Accessoires
+UC003610,Réactivation,Occasionnels,277.0,1,201.7,Accessoires
+UC003631,Réactivation,Occasionnels,184.0,2,195.11,Pulls
+UC003651,Réactivation,Occasionnels,332.0,1,318.7,Pulls
+UC003669,Réactivation,Fidèles,339.0,3,455.5,Robes
+UC003679,Réactivation,Nouveaux,186.0,1,104.9,Gilets
+UC003682,Réactivation,Occasionnels,288.0,1,313.5,Écharpes et bonnets
+UC003686,Réactivation,Occasionnels,262.0,1,47.8,Accessoires
+UC003717,Réactivation,Occasionnels,288.0,1,148.32,Gilets
+UC003720,Réactivation,Occasionnels,193.0,2,281.5,Écharpes et bonnets
+UC003724,Réactivation,Occasionnels,301.0,2,464.6,Pulls
+UC003731,Réactivation,Nouveaux,203.0,1,88.42,Écharpes et bonnets
+UC003755,Réactivation,Occasionnels,181.0,2,643.62,Pantalons
+UC003760,Réactivation,Occasionnels,274.0,1,267.6,Accessoires
+UC003768,Réactivation,Nouveaux,223.0,1,98.8,Écharpes et bonnets
+UC003778,Réactivation,Occasionnels,308.0,1,192.7,Accessoires
+UC003780,Réactivation,Occasionnels,213.0,2,208.7,Accessoires
+UC003789,Réactivation,Occasionnels,248.0,1,32.82,Accessoires
+UC003794,Réactivation,Occasionnels,362.0,1,371.6,Écharpes et bonnets
+UC003800,Réactivation,Occasionnels,273.0,1,336.7,Robes
+UC003842,Réactivation,Fidèles,272.0,3,512.22,Pulls
+UC003856,Réactivation,Occasionnels,362.0,1,91.8,Pantalons
+UC003873,Réactivation,Occasionnels,293.0,1,348.3,Accessoires
+UC003887,Réactivation,Fidèles,197.0,3,461.26,Écharpes et bonnets
+UC003914,Réactivation,Occasionnels,334.0,1,321.5,Accessoires
+UC003934,Réactivation,Occasionnels,296.0,2,233.6,Accessoires
+UC003966,Réactivation,Occasionnels,261.0,2,207.93,Robes
+UC003971,Réactivation,Occasionnels,251.0,2,227.12,Pulls
+UC003979,Réactivation,Occasionnels,350.0,2,689.78,Robes
+UC003990,Réactivation,Fidèles,280.0,3,719.1,Accessoires
+UC003999,Réactivation,Nouveaux,192.0,1,135.9,Gilets
+UC000041,Nouveau client,Nouveaux,11.0,1,49.81,Accessoires
+UC000072,Nouveau client,Nouveaux,17.0,1,149.8,Gilets
+UC000124,Nouveau client,Nouveaux,4.0,1,146.8,Pantalons
+UC000138,Nouveau client,Nouveaux,17.0,1,305.8,Gilets
+UC000245,Nouveau client,Nouveaux,69.0,1,62.8,Accessoires
+UC000298,Nouveau client,Nouveaux,15.0,1,399.24,Robes
+UC000362,Nouveau client,Nouveaux,21.0,1,194.8,Pulls
+UC000373,Nouveau client,Nouveaux,6.0,1,341.7,Pantalons
+UC000454,Nouveau client,Nouveaux,16.0,1,461.7,Robes
+UC000506,Nouveau client,Nouveaux,14.0,1,135.9,Pulls
+UC000517,Nouveau client,Nouveaux,80.0,1,120.72,Gilets
+UC000554,Nouveau client,Nouveaux,81.0,1,116.01,Pulls
+UC000611,Nouveau client,Nouveaux,42.0,1,170.7,Accessoires
+UC000627,Nouveau client,Nouveaux,63.0,1,370.7,Pulls
+UC000629,Nouveau client,Nouveaux,12.0,1,107.01,Pantalons
+UC000637,Nouveau client,Nouveaux,6.0,1,254.8,Pulls
+UC000708,Nouveau client,Nouveaux,58.0,1,158.8,Robes
+UC000732,Nouveau client,Nouveaux,25.0,1,88.7,Écharpes et bonnets
+UC000747,Nouveau client,Nouveaux,55.0,1,745.4,Robes
+UC000753,Nouveau client,Nouveaux,63.0,1,260.8,Pantalons
+UC000790,Nouveau client,Nouveaux,24.0,1,111.51,Robes
+UC000807,Nouveau client,Nouveaux,67.0,1,112.8,Pulls
+UC000865,Nouveau client,Nouveaux,15.0,1,243.72,Robes
+UC001042,Nouveau client,Nouveaux,5.0,1,81.9,Pantalons
+UC001046,Nouveau client,Nouveaux,56.0,1,324.45,Écharpes et bonnets
+UC001096,Nouveau client,Nouveaux,33.0,1,91.8,Pantalons
+UC001101,Nouveau client,Nouveaux,45.0,1,44.7,Accessoires
+UC001133,Nouveau client,Nouveaux,8.0,1,170.82,Pulls
+UC001142,Nouveau client,Nouveaux,19.0,1,56.7,Accessoires
+UC001149,Nouveau client,Nouveaux,42.0,1,73.8,Écharpes et bonnets
+UC001177,Nouveau client,Nouveaux,61.0,1,520.74,Robes
+UC001184,Nouveau client,Nouveaux,20.0,1,106.8,Pantalons
+UC001223,Nouveau client,Nouveaux,9.0,1,146.8,Gilets
+UC001280,Nouveau client,Nouveaux,41.0,1,282.7,Pantalons
+UC001319,Nouveau client,Nouveaux,77.0,1,43.51,Écharpes et bonnets
+UC001403,Nouveau client,Nouveaux,28.0,1,135.9,Pantalons
+UC001406,Nouveau client,Nouveaux,39.0,1,431.6,Gilets
+UC001416,Nouveau client,Nouveaux,74.0,1,97.11,Pantalons
+UC001459,Nouveau client,Nouveaux,73.0,1,26.8,Accessoires
+UC001557,Nouveau client,Nouveaux,44.0,1,279.7,Robes
+UC001628,Nouveau client,Nouveaux,67.0,1,230.8,Gilets
+UC001769,Nouveau client,Nouveaux,24.0,1,99.9,Pantalons
+UC001774,Nouveau client,Nouveaux,65.0,1,46.9,Écharpes et bonnets
+UC001782,Nouveau client,Nouveaux,29.0,1,191.6,Accessoires
+UC001799,Nouveau client,Nouveaux,35.0,1,215.73,Pulls
+UC001883,Nouveau client,Nouveaux,77.0,1,59.31,Écharpes et bonnets
+UC001929,Nouveau client,Nouveaux,39.0,1,223.83,Écharpes et bonnets
+UC001974,Nouveau client,Nouveaux,75.0,1,16.72,Accessoires
+UC001991,Nouveau client,Nouveaux,49.0,1,265.7,Pantalons
+UC001997,Nouveau client,Nouveaux,36.0,1,105.9,Robes
+UC002091,Nouveau client,Nouveaux,14.0,1,83.11,Pantalons
+UC002099,Nouveau client,Nouveaux,11.0,1,140.13,Accessoires
+UC002107,Nouveau client,Nouveaux,36.0,1,211.7,Gilets
+UC002110,Nouveau client,Nouveaux,72.0,1,49.8,Accessoires
+UC002113,Nouveau client,Nouveaux,88.0,1,211.7,Accessoires
+UC002138,Nouveau client,Nouveaux,59.0,1,105.8,Pantalons
+UC002169,Nouveau client,Nouveaux,2.0,1,188.8,Robes
+UC002217,Nouveau client,Nouveaux,56.0,1,93.9,Pantalons
+UC002229,Nouveau client,Nouveaux,30.0,1,280.6,Écharpes et bonnets
+UC002234,Nouveau client,Nouveaux,13.0,1,110.61,Pantalons
+UC002239,Nouveau client,Nouveaux,80.0,1,203.22,Robes
+UC002260,Nouveau client,Nouveaux,52.0,1,38.8,Accessoires
+UC002435,Nouveau client,Nouveaux,33.0,1,66.33,Accessoires
+UC002470,Nouveau client,Nouveaux,10.0,1,124.9,Pulls
+UC002538,Nouveau client,Nouveaux,46.0,1,143.8,Robes
+UC002565,Nouveau client,Nouveaux,69.0,1,42.61,Accessoires
+UC002572,Nouveau client,Nouveaux,86.0,1,46.9,Écharpes et bonnets
+UC002592,Nouveau client,Nouveaux,34.0,1,107.01,Pantalons
+UC002609,Nouveau client,Nouveaux,88.0,1,92.9,Pulls
+UC002629,Nouveau client,Nouveaux,73.0,1,67.94,Accessoires
+UC002632,Nouveau client,Nouveaux,6.0,1,159.12,Gilets
+UC002638,Nouveau client,Nouveaux,61.0,1,88.6,Accessoires
+UC002644,Nouveau client,Nouveaux,5.0,1,335.6,Écharpes et bonnets
+UC002647,Nouveau client,Nouveaux,20.0,1,94.8,Écharpes et bonnets
+UC002656,Nouveau client,Nouveaux,80.0,1,57.01,Accessoires
+UC002724,Nouveau client,Nouveaux,34.0,1,181.62,Robes
+UC002725,Nouveau client,Nouveaux,76.0,1,115.76,Pulls
+UC002733,Nouveau client,Nouveaux,12.0,1,427.5,Écharpes et bonnets
+UC002734,Nouveau client,Nouveaux,23.0,1,98.01,Pantalons
+UC002747,Nouveau client,Nouveaux,56.0,1,24.8,Accessoires
+UC002750,Nouveau client,Nouveaux,79.0,1,115.8,Accessoires
+UC002793,Nouveau client,Nouveaux,9.0,1,145.8,Pulls
+UC002879,Nouveau client,Nouveaux,28.0,1,84.7,Accessoires
+UC002930,Nouveau client,Nouveaux,18.0,1,157.8,Gilets
+UC002980,Nouveau client,Nouveaux,3.0,1,52.7,Accessoires
+UC002983,Nouveau client,Nouveaux,41.0,1,118.9,Pantalons
+UC003058,Nouveau client,Nouveaux,17.0,1,95.8,Écharpes et bonnets
+UC003078,Nouveau client,Nouveaux,33.0,1,366.03,Robes
+UC003088,Nouveau client,Nouveaux,26.0,1,100.6,Accessoires
+UC003106,Nouveau client,Nouveaux,36.0,1,204.93,Pantalons
+UC003134,Nouveau client,Nouveaux,90.0,1,283.76,Robes
+UC003165,Nouveau client,Nouveaux,35.0,1,207.8,Gilets
+UC003174,Nouveau client,Nouveaux,58.0,1,185.8,Gilets
+UC003179,Nouveau client,Nouveaux,24.0,1,371.25,Accessoires
+UC003229,Nouveau client,Nouveaux,49.0,1,135.9,Gilets
+UC003250,Nouveau client,Nouveaux,76.0,1,88.11,Pantalons
+UC003274,Nouveau client,Nouveaux,47.0,1,317.7,Robes
+UC003284,Nouveau client,Nouveaux,21.0,1,117.9,Pulls
+UC003292,Nouveau client,Nouveaux,62.0,1,83.7,Accessoires
+UC003309,Nouveau client,Nouveaux,36.0,1,120.9,Pantalons
+UC003426,Nouveau client,Nouveaux,39.0,1,122.9,Pantalons
+UC003536,Nouveau client,Nouveaux,18.0,1,177.8,Gilets
+UC003541,Nouveau client,Nouveaux,17.0,1,312.7,Robes
+UC003552,Nouveau client,Nouveaux,12.0,1,140.8,Robes
+UC003620,Nouveau client,Nouveaux,36.0,1,123.9,Robes
+UC003665,Nouveau client,Nouveaux,3.0,1,85.8,Écharpes et bonnets
+UC003785,Nouveau client,Nouveaux,17.0,1,124.9,Pulls
+UC003823,Nouveau client,Nouveaux,45.0,1,214.02,Pulls
+UC003831,Nouveau client,Nouveaux,27.0,1,143.8,Gilets
+UC003843,Nouveau client,Nouveaux,41.0,1,193.7,Écharpes et bonnets
+UC003850,Nouveau client,Nouveaux,66.0,1,191.8,Pantalons
+UC003889,Nouveau client,Nouveaux,11.0,1,256.8,Pulls

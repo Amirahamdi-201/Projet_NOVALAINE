@@ -1,3 +1,3 @@
 ﻿modele,auc_test,precision_seuil_0_5,rappel_seuil_0_5,part_rachats_top20
 régression logistique,0.686,0.262,0.629,0.358
-référence : taux du segment RFM,0.653,,,0.325
+référence : taux du segment RFM,0.653,,,0.331
