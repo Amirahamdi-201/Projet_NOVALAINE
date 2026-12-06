@@ -2,7 +2,7 @@
 
 Projet NOVALAINE, groupe 3. Ce journal suit le format demandé par le brief : pour chaque décision, les alternatives et la justification ; pour chaque prompt, l'outil, le texte, la réponse obtenue, ce qui a été corrigé ou rejeté et pourquoi.
 
-Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4), segmentation K-means en bonus (section 4 bis), jeu prédictif du rachat à 6 mois avec un modèle de référence et dictionnaire des données (phase 5). Les parties des autres membres et les phases 6 et 7 restent à ajouter.
+Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4), segmentation K-means en bonus (section 4 bis), jeu prédictif du rachat à 6 mois avec un modèle de référence et dictionnaire des données (phase 5), restitution (phase 6) et industrialisation (phase 7). Les parties des autres membres restent à ajouter.
 
 Outils utilisés :
 - **Claude (Anthropic), dans l'application Claude** : revue de code, écriture et exécution du code pandas des phases 2 et 3, rédaction des tickets Jira et des notes. Le code a été exécuté et vérifié à chaque étape avant d'être intégré au notebook principal.
@@ -41,6 +41,11 @@ Outils utilisés :
 | D27 | rachat_6m = au moins une commande valide livrée ou retournée du 01/04 au 30/09/2026 | Toutes les commandes valides, annulées comprises (17,7 % de rachats) ; livrées seulement (16,0 %) | Cohérent avec la phase 4 : une commande annulée n'est pas un achat. Pas de seuil de retour ici : un retour pendant la période cible montre que le client est revenu acheter | 504 clients à 1 (17,0 %) |
 | D28 | Régression logistique (bonus) sans le montant total, la marge, le nombre de commandes livrées ni le pays ; classes équilibrées | Garder toutes les variables | Le montant est presque exactement la fréquence multipliée par le panier moyen : avec les trois, les coefficients se compensaient et devenaient illisibles. 96 % des clients sont en France | AUC test 0,69 (0,65 pour le segment seul) |
 | D29 | Dictionnaire des données généré par le notebook : définitions écrites à la main, type et valeurs possibles calculés sur les tables | Dictionnaire rédigé entièrement à la main | Il reste juste si les données ou les règles changent ; le notebook s'arrête si une colonne n'a pas de définition | 34 variables, 3 tables |
+| D30 | Trois recommandations : reconquête des À risque, VIP sans remise, deuxième achat sous 90 jours | Recommandations par segment pour les sept segments | Trois actions chiffrées et réalisables valent mieux qu'une liste ; chacune s'appuie sur un chiffre des phases 4 à 6 | 292, 180 et 112 clients |
+| D31 | `executer_pipeline` enchaîne seulement la production (tables livrables, contrôles, journal des volumes) | Tout relancer, audit, K-means, régression et figures compris | Les analyses servent à décider une fois ; ce qu'on relance chaque trimestre, ce sont les tables. La fonction reste rapide et lisible | 9 étapes |
+| D32 | `date_coupure` = date de l'export, celle où clients_360 et son RFM sont calculés ; jeu prédictif six mois avant, cible sur les six mois jusqu'à l'export | `date_coupure` = date des variables du jeu prédictif (31/03) ; trois dates à saisir | La table qui sert à agir est celle de la date de l'export ; prédire une période déjà connue ne sert qu'à apprendre le modèle. Une seule date à saisir évite les incohérences | 30/09/2026 donne 31/03/2026 |
+| D33 | La fonction réutilise les fonctions des phases 2 à 6 en remplaçant temporairement les variables du notebook qu'elles lisent | Réécrire toutes les fonctions avec la date en paramètre | Le code validé phase par phase n'est pas réécrit ; les valeurs d'origine sont remises même en cas d'erreur | aucune fonction réécrite |
+| D34 | Date de création figée dans le PDF (aucune) et dans le fichier Excel (date de l'export) | Exclure ces deux fichiers de la comparaison | Deux exécutions donnent alors exactement les mêmes 58 fichiers | 58 sur 58 |
 
 ## 2. Prompts et analyse critique
 
@@ -174,6 +179,22 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - **Corrigé ou rejeté** : la première version gardait le montant, la fréquence et le panier moyen ensemble. Les coefficients se compensaient (montant fortement positif, fréquence et panier négatifs) : ils étaient illisibles. Le montant, la marge, le nombre de commandes livrées et le pays ont été retirés ; l'AUC est passée de 0,70 à 0,69, mais les coefficients ont retrouvé un sens.
 - **Analyse** : un modèle peut bien prédire avec des coefficients absurdes. Pour l'interpréter, il faut retirer les variables redondantes, même au prix d'un point d'AUC.
 
+### P18. Restitution (phase 6)
+
+- **Outil** : Claude
+- **Prompt** : « Oui on attaque la phase 6, on peut le faire directement sur le notebook principal pour le reste, on veillera juste à supprimer les sorties avant de push sur le git », puis validation des trois recommandations.
+- **Réponse** : analyse des codes promo et des retours par catégorie, trois recommandations chiffrées, page de synthèse en PDF.
+- **Corrigé ou rejeté** : étiquettes de graphes qui se chevauchaient et mise en page de la synthèse, corrigées après relecture des images.
+- **Analyse** : travailler directement dans le notebook principal fait gagner du temps, à condition de vider les sorties avant chaque commit.
+
+### P19. Fonction de relance et vérifications (phase 7)
+
+- **Outil** : Claude
+- **Prompt** : « le choix 2 oui date_coupure est une variable de la fonction qui a le même rôle que le 30/09/2026 ce sera la date de coupure que quelqu'un rentrera dans la fonction pour une prochaine analyse, et tu peux faire les 2 verifs du choix 3 ? »
+- **Réponse** : fonction `executer_pipeline`, comparaison de ses tables avec celles du notebook, trois exécutions complètes et comparaison des empreintes des fichiers.
+- **Corrigé ou rejeté** : (0) une version intermédiaire a donné à `date_coupure` le sens de date des variables du jeu prédictif (31/03). Rejetée par Pierre : le RFM de clients_360 est calculé à la date de l'export, et prédire sur une période déjà connue ne sert qu'à apprendre ; retour à la date de l'export. (1) le tableau des listes cibles de la phase 6 portait le même nom qu'une fonction de la phase 4 et l'écrasait ; repéré par l'erreur à la première exécution, renommé. (2) À la relance un trimestre plus tôt, le contrôle C11 échouait : il exigeait tous les clients réels dans clients_360, y compris ceux inscrits après la date. Règle corrigée. (3) Le PDF et le fichier Excel changeaient à chaque exécution à cause de leur date de création ; date figée.
+- **Analyse** : relancer à une autre date a servi de test. Deux défauts invisibles au 30/09/2026 sont apparus dès qu'on a changé la date.
+
 ## 3. Erreurs de l'IA relevées
 
 - Lecture des années à deux chiffres (ChatGPT, audit) : 91 dates fausses.
@@ -189,6 +210,7 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - Tableau de scores affiché sans titre ; même erreur de format qu'en phase 3 (remplacement de virgules qui supprimait une virgule dans un texte), répétée une fois.
 
 - Régression logistique avec des variables redondantes (montant = fréquence × panier) : coefficients de signe trompeur dans la première version.
+- Phase 7 : variable de la phase 6 qui écrasait une fonction de la phase 4 du même nom ; contrôle C11 trop strict pour une relance à une date antérieure.
 Toutes ont été repérées par une relecture humaine, une question de l'équipe ou un contrôle chiffré, puis corrigées.
 
 ## 4. Revue de code croisée

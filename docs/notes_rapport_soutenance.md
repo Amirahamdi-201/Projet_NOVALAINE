@@ -120,6 +120,30 @@ Du CA déclaré dans l'export brut au CA net des commandes valides livrées, en 
 - Limite : apprentissage et test sur la même date de coupure ; le modèle décrit des associations, pas des causes.
 - Dictionnaire des données (livrable) : généré par le notebook (section 5.3) pour les trois tables livrées, 34 variables. Définitions et formules écrites à la main ; type et valeurs possibles calculés sur les tables, donc toujours à jour. Le notebook s'arrête si une colonne n'a pas de définition. Exporté en sorties/dictionnaire_donnees.md et .xlsx.
 
+## Phase 6 : restitution
+
+- Codes promo : 24,5 % des commandes et 21,8 % du CA net. Panier moyen de 150 € avec un code contre 174 € sans (−14 %). BIENVENUE10 pèse le plus (1 074 commandes, 12 % du CA).
+- Taux de retour par catégorie très proche partout (7,2 % pour les accessoires à 8,3 % pour les pantalons) : les retours ne viennent pas d'une catégorie en particulier. Ils sont un peu plus fréquents avec un code (8,9 % avec SOLDES20, 13 % avec ETE30 sur 46 commandes seulement) que sans (7,8 %).
+- Trois recommandations, chacune avec ses chiffres :
+  1. Reconquérir les « À risque » par une campagne dédiée : 292 anciens bons clients, 155 contactables, 190 028 € de CA historique ; sans action, 7 % rachètent en six mois contre 34 % des Champions.
+  2. Fidéliser les VIP sans remise (avant-premières, nouvelle collection dans leur matière préférée) : 180 VIP contactables, 171 120 € de CA ; une remise fait baisser le panier de 14 %.
+  3. Déclencher un deuxième achat sous 90 jours au lieu d'une newsletter unique : 112 nouveaux clients contactables ; 44 % des acheteurs n'ont jamais racheté ; seuls 54 % des clients peuvent recevoir un e-mail.
+- Livrables : synthèse d'une page « Ce que dit la base » (PDF), listes cibles (629 clients contactables, une seule liste par client).
+
+## Phase 7 : industrialisation
+
+- Une fonction `executer_pipeline(dossier_brut, dossier_sortie, date_coupure)` enchaîne la production : chargement, nettoyage, dédoublonnage, pont du CA, vue client 360, jeu prédictif, listes cibles, contrôles, exports. Elle s'arrête si un contrôle échoue.
+- Choix : la fonction ne relance pas les analyses ponctuelles (audit de la phase 1, K-means, régression logistique, figures). Elles servent à décider une fois ; ce qu'on relance chaque trimestre, ce sont les tables.
+- `date_coupure` = date de l'export (30/09/2026 dans le projet), date à laquelle clients_360 et son RFM sont calculés. Le jeu prédictif en découle : variables au 31/03/2026, cible du 01/04 au 30/09. Argument à savoir défendre : prédire sur une période déjà connue ne sert qu'à apprendre et évaluer le modèle ; la table utile pour agir est celle de la date de l'export.
+- Pour réutiliser les fonctions des phases 2 à 6 sans les réécrire, la fonction remplace le temps de son exécution les variables du notebook qu'elles lisent (date de référence, journaux), puis remet les valeurs d'origine.
+- Vérification 1 (dans le notebook, section 7.1) : au 30/09/2026, la fonction redonne exactement les six tables calculées pas à pas, et neuf fichiers identiques octet par octet.
+- Vérification 2 (hors du notebook) : deux « Restart & Run All » complets donnent les 58 fichiers de sorties/ identiques ; 57 sur 58 entre pandas 3.1 et 2.2. Il a fallu figer la date de création écrite dans le PDF et dans le fichier Excel.
+- Démonstration utile en soutenance (7.2) : la même fonction lancée au 30/06/2026 donne 3 811 clients connus, 3 255 acheteurs, 1 099 782 € de CA net, et un jeu prédictif de 2 634 clients dont 455 rachètent.
+- Effet de bord trouvé grâce à cette relance : le contrôle C11 exigeait que clients_360 contienne tous les clients réels. À une date antérieure, ceux inscrits après la date en sont absents à raison ; C11 vérifie maintenant que les seuls absents sont des clients inscrits après la date.
+
+- Question probable du jury : « en relançant, vous nettoyez tout à nouveau ? » Non. Chaque règle repère d'abord l'anomalie dans les données brutes et ne corrige que les lignes concernées ; les lignes propres passent sans changement. Le journal des règles, réécrit à chaque relance, donne le nombre de lignes touchées par règle : sur cet export, plusieurs sont à 0 (espaces dans les noms, prix nuls avec prix catalogue, naissances avant 1910, codes postaux de mauvaise longueur, écarts de montant non expliqués). Les règles d'harmonisation (civilité, pays, statut, canal) passent sur toutes les lignes mais laissent une valeur déjà correcte telle quelle. Seule la suppression des doublons exacts retire des lignes (86), et C03 vérifie qu'aucune autre ligne n'est perdue.
+- Limite à assumer : les règles viennent des anomalies de cet export (8 domaines d'e-mail, 4 pays, 7 canaux, deux formats de date). Une anomalie d'un type nouveau n'est pas corrigée. Protection : les contrôles vérifient le résultat, pas les règles ; un canal ou un pays inconnu fait échouer C08 et la fonction s'arrête. L'audit de la phase 1 ne fait pas partie de la relance : à chaque nouvel export, comparer les volumes du journal des règles avec le trimestre précédent, et relancer l'audit si un volume change fortement.
+
 ## Bonus 4 bis : K-means comparé aux segments par règles
 
 - K-means sur R, F et M des 3 638 acheteurs (log1p puis standardisation, sinon quelques très gros clients décident seuls des groupes). Coude à 4 groupes ; silhouette faible partout (0,30 à 0,38) : les clients ne forment pas de groupes naturellement séparés, la RFM est plutôt un continuum. Argument pour une règle par seuils.
