@@ -1,0 +1,12 @@
+﻿etape,montant,commandes
+"CA déclaré dans l'export brut (toutes commandes, tous statuts)",1844676.48,9583
+Doublons exacts de commandes supprimés,-11791.47,-86
+Correction des montants multipliés par 100,-309104.73,18
+Correction des montants négatifs (inversion de signe),7175.86,26
+Montants manquants reconstitués à partir des lignes,32921.85,176
+"Commandes partagées par deux fiches, comptées une fois",-704.9,-4
+Commandes annulées ou retournées (valent 0),-191711.27,-1166
+Commandes datées après le 30/09/2026,-7904.62,-43
+Commandes au montant non vérifiable (dont P083 et P092),-65884.49,-553
+Commandes sans client réel (orphelines),-21688.14,-134
+CA net des commandes valides livrées,1275984.57,7597

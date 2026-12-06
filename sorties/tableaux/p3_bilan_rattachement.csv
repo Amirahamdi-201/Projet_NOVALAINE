@@ -1,0 +1,11 @@
+﻿mesure,volume
+Fiches dans la table de correspondance,4 160
+Clients réels,4 006
+Commandes rattachées à un client réel,9 332
+Clients dont les commandes étaient réparties sur deux fiches,53
+"Commandes portées par deux fiches, réunies en une seule",4
+Commandes orphelines sans client_id,47
+Commandes orphelines à client_id inconnu,114
+Montant des orphelines livrées au montant vérifié (€),21 688.14
+Commandes antérieures à l'inscription (avant le dédoublonnage),43
+"Commandes antérieures à l'inscription (après, inscription du client réel)",1
