@@ -2,11 +2,11 @@
 
 Projet NOVALAINE, groupe 3. Ce journal suit le format demandé par le brief : pour chaque décision, les alternatives et la justification ; pour chaque prompt, l'outil, le texte, la réponse obtenue, ce qui a été corrigé ou rejeté et pourquoi.
 
-Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4), segmentation K-means en bonus (section 4 bis), jeu prédictif du rachat à 6 mois avec un modèle de référence et dictionnaire des données (phase 5), restitution (phase 6) et industrialisation (phase 7). Les parties des autres membres restent à ajouter.
+Cette version couvre le travail fait du 28/11 au 06/12/2026 : revue de l'audit (phase 1), nettoyage (phase 2), contrôles automatiques, dédoublonnage avec réconciliation du CA (phase 3), vue client 360 (phase 4), segmentation K-means en bonus (section 4 bis), jeu prédictif du rachat à 6 mois avec un modèle de référence et dictionnaire des données (phase 5), restitution (phase 6) et industrialisation (phase 7), ainsi que les prompts de l'audit de la phase 1 (P20 à P24, ajoutés le 07/12/2026).
 
 Outils utilisés :
 - **Claude (Anthropic), dans l'application Claude** : revue de code, écriture et exécution du code pandas des phases 2 et 3, rédaction des tickets Jira et des notes. Le code a été exécuté et vérifié à chaque étape avant d'être intégré au notebook principal.
-- **ChatGPT** : notebook d'audit de la phase 1 (Hayat). Les chemins `/mnt/data` et `/home/oai` dans ses sorties le montrent. Les prompts exacts de cette partie sont à ajouter par Hayat.
+- **ChatGPT** : notebook d'audit de la phase 1 (Hayat). Les chemins `/mnt/data` et `/home/oai` dans ses sorties le montrent. L'historique de cette conversation n'a pas été conservé : les prompts de cette partie sont reconstitués (P20 à P24).
 
 ## 1. Décisions
 
@@ -194,6 +194,50 @@ Les prompts sont cités tels que Pierre les a écrits dans l'application Claude.
 - **Réponse** : fonction `executer_pipeline`, comparaison de ses tables avec celles du notebook, trois exécutions complètes et comparaison des empreintes des fichiers.
 - **Corrigé ou rejeté** : (0) une version intermédiaire a donné à `date_coupure` le sens de date des variables du jeu prédictif (31/03). Rejetée par Pierre : le RFM de clients_360 est calculé à la date de l'export, et prédire sur une période déjà connue ne sert qu'à apprendre ; retour à la date de l'export. (1) le tableau des listes cibles de la phase 6 portait le même nom qu'une fonction de la phase 4 et l'écrasait ; repéré par l'erreur à la première exécution, renommé. (2) À la relance un trimestre plus tôt, le contrôle C11 échouait : il exigeait tous les clients réels dans clients_360, y compris ceux inscrits après la date. Règle corrigée. (3) Le PDF et le fichier Excel changeaient à chaque exécution à cause de leur date de création ; date figée.
 - **Analyse** : relancer à une autre date a servi de test. Deux défauts invisibles au 30/09/2026 sont apparus dès qu'on a changé la date.
+
+### Prompts de l'audit qualité (phase 1, ChatGPT)
+
+Les formulations des prompts P20 à P24 sont reconstituées à partir du notebook d’audit, des livrables et des demandes de travail disponibles. Elles décrivent les objectifs et les opérations réalisées, mais ne sont pas présentées comme des citations mot à mot d’un historique de conversation.
+
+### P20. Construire le notebook d’audit des quatre fichiers
+
+- **Outil** : ChatGPT
+- **Prompt (reconstitué)** : « À partir du brief NOVALAINE et des quatre fichiers clients.csv, commandes.csv, lignes_commande.csv et produits.csv, construis un notebook Python/pandas d’audit qualité. Commence par charger les données sans modifier les sources, contrôler les volumes, les types, les valeurs manquantes et les doublons. Organise le notebook en sections claires et rends les chemins de fichiers faciles à adapter. »
+- **Réponse** : Le notebook charge les quatre tables, conserve les fichiers bruts et produit les premières analyses de volumétrie, de complétude, d’unicité et de cohérence.
+- **Corrigé ou rejeté** : Les chemins dépendants de l’environnement d’exécution et certaines interprétations de dates ont dû être revus. Le notebook a été adapté à l’arborescence du projet et relu par Pierre. Le principe de travailler sur des copies a été conservé.
+- **Analyse** : L’IA accélère la mise en place de la structure, mais un notebook n’est reproductible que si les chemins et les fichiers d’entrée sont vérifiés dans l’environnement partagé.
+
+### P21. Mesurer les anomalies et l’intégrité référentielle
+
+- **Outil** : ChatGPT
+- **Prompt (reconstitué)** : « Réalise un audit détaillé des quatre fichiers : valeurs manquantes, doublons exacts, identifiants absents ou inconnus, dates incohérentes, e-mails invalides, prix et quantités aberrants. Pour chaque anomalie, indique le fichier, la colonne, le volume, le pourcentage, la gravité et un traitement prudent. Ne supprime pas une ligne sans justification métier. »
+- **Réponse** : Le notebook établit les tableaux de volumétrie, de valeurs manquantes, d’intégrité référentielle, de validité et une synthèse des anomalies.
+- **Corrigé ou rejeté** : Les 81 lignes de commande exactement répétées ont été conservées, car elles correspondent à de véritables articles achetés plusieurs fois dans 74 commandes. Les 86 doublons exacts d’en-têtes de commandes ont, eux, été supprimés dans le nettoyage. Les commandes sans client et les produits inconnus sont signalés plutôt que supprimés arbitrairement.
+- **Analyse** : La détection technique d’une répétition ne suffit pas à conclure à un doublon métier. La décision dépend de la granularité de la table et de la réconciliation avec les montants.
+
+### P22. Fiabiliser l’interprétation des dates de naissance
+
+- **Outil** : ChatGPT
+- **Prompt (reconstitué)** : « Analyse les dates de naissance avec les formats présents dans le fichier. Distingue les formats jour/mois/année et jour-mois-année à deux chiffres. Pour les années à deux chiffres, évite de transformer automatiquement une naissance en date future : explicite la règle de siècle et signale les valeurs impossibles ou bouchons sans inventer de date. »
+- **Réponse** : Une première interprétation automatique a fait apparaître 102 naissances futures. La revue a établi que 91 cas venaient de l’interprétation d’années à deux chiffres (par exemple 21-07-60 lu comme 2060). Après parsing explicite, 11 dates restent futures, toutes au 12/05/2031. Les 39 valeurs bouchons (01/01/1900 et 03/03/1850) sont mises en manquant.
+- **Corrigé ou rejeté** : La lecture par défaut / mixed utilisée dans une première version a été rejetée. Le code final traite explicitement les formats ; les 11 dates futures restantes au 12/05/2031 sont mises en manquant comme valeurs bouchons, et les fiches sont conservées.
+- **Analyse** : C’est un exemple important d’erreur possible de l’IA : le code pouvait s’exécuter sans erreur tout en produisant une interprétation erronée. La validation métier et la revue croisée ont été indispensables.
+
+### P23. Vérifier la cohérence des montants et mesurer l’impact sur le CA
+
+- **Outil** : ChatGPT
+- **Prompt (reconstitué)** : « Recalcule le montant théorique de chaque commande à partir des lignes : quantité × prix unitaire × (1 − remise), puis ajoute 4,90 € de livraison pour les commandes web ou marketplace dont le sous-total est inférieur à 90 €. Compare ce montant au montant TTC déclaré, repère les montants multipliés par 100, négatifs ou manquants, et distingue les commandes livrées, annulées et retournées. Justifie chaque correction et mesure son impact sur le chiffre d’affaires. »
+- **Réponse** : Le contrôle a identifié 18 montants multipliés par 100, des montants négatifs et manquants, ainsi que des commandes dont le total ne pouvait pas être reconstitué faute de lignes complètes. Le pont final fourni par l’équipe part de 1 844 676,48 € et aboutit à 1 275 984,57 € de CA net des commandes valides livrées.
+- **Corrigé ou rejeté** : La première logique qui soustrayait les commandes retournées a été corrigée : une commande retournée n’apparaît qu’une fois avec son statut final et contribue à 0 € au CA net. Le montant des retours est informatif et n’est pas soustrait une seconde fois. Le pont final tient aussi compte des exclusions et corrections des phases suivantes.
+- **Analyse** : La définition métier du CA doit être fixée avant le calcul. Il faut éviter le double comptage des retours et expliquer chaque étape du pont jusqu’à l’écart nul au centime.
+
+### P24. Produire des livrables d’audit vérifiables
+
+- **Outil** : ChatGPT
+- **Prompt (reconstitué)** : « À partir des résultats d’audit, prépare une synthèse exploitable par l’équipe : un tableau des anomalies avec volume, pourcentage, gravité et traitement proposé ; des tableaux de réconciliation et d’impact ; des exports CSV séparés ; et une conclusion qui distingue les corrections certaines des anomalies restant à arbitrer. Ne modifie jamais les fichiers sources. »
+- **Réponse** : Le notebook produit neuf tableaux de phase 1, quatre tables auditées et une figure. La revue de code a demandé de compléter les colonnes de l’audit et de clarifier la différence entre comptages d’anomalies et contrôles automatiques.
+- **Corrigé ou rejeté** : Le tableau de comptage d’anomalies a été nommé p1_comptage_anomalies.csv pour éviter de le confondre avec les assertions automatiques de phase 5. Les contrôles finaux sont documentés séparément : les 13 contrôles C01 à C13 sont au statut OK dans le rapport fourni.
+- **Analyse** : Un livrable doit être vérifiable indépendamment : conserver les CSV, documenter les règles et distinguer un comptage descriptif d’un contrôle automatisé qui peut faire échouer le pipeline.
 
 ## 3. Erreurs de l'IA relevées
 
